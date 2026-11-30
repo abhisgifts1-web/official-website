@@ -7,6 +7,8 @@ import { Order } from '@/types';
 import { calculateCustomDimensions } from '@/lib/utils/customSize';
 import { sendAdminOrderNotificationEmail } from '@/lib/email';
 
+import { checkPermission } from '@/lib/security/rbac';
+
 export const dynamic = 'force-dynamic';
 
 export async function GET(req: NextRequest) {
@@ -302,14 +304,31 @@ export async function DELETE(req: NextRequest) {
   try {
     const admin = await getAuthenticatedAdmin();
     if (!admin) {
-      return NextResponse.json({ success: false, error: 'Unauthorized' }, { status: 401 });
+      return NextResponse.json({ success: false, error: 'Unauthorized: Admin session required.' }, { status: 401 });
     }
 
     const { searchParams } = new URL(req.url);
     const orderId = searchParams.get('id') || searchParams.get('orderId');
     const action = searchParams.get('action');
 
+    // 1. Destructive reset: strictly require superadmin role and confirmation header
     if (action === 'reset') {
+      const permCheck = checkPermission(admin, 'system_reset');
+      if (!permCheck.authorized) {
+        return NextResponse.json(
+          { success: false, error: 'Access Denied: Only Super Administrators can reset all orders.' },
+          { status: 403 }
+        );
+      }
+
+      const confirmHeader = req.headers.get('x-admin-confirm');
+      if (confirmHeader !== 'RESET_ALL_ORDERS_PERMANENTLY') {
+        return NextResponse.json(
+          { success: false, error: 'Confirmation required: Header "x-admin-confirm: RESET_ALL_ORDERS_PERMANENTLY" is required.' },
+          { status: 400 }
+        );
+      }
+
       try {
         const conn = await connectToDatabase();
         if (conn) {
@@ -327,24 +346,35 @@ export async function DELETE(req: NextRequest) {
       return NextResponse.json({ success: true, message: 'All orders permanently reset' });
     }
 
-    if (!orderId) {
+    // 2. Individual order delete: require delete_orders permission (superadmin or admin)
+    const deletePerm = checkPermission(admin, 'delete_orders');
+    if (!deletePerm.authorized) {
+      return NextResponse.json(
+        { success: false, error: 'Access Denied: Insufficient permissions to delete orders.' },
+        { status: 403 }
+      );
+    }
+
+    if (!orderId || !orderId.trim()) {
       return NextResponse.json({ success: false, error: 'Order ID is required' }, { status: 400 });
     }
+
+    const cleanOrderId = orderId.trim();
 
     try {
       const conn = await connectToDatabase();
       if (conn) {
-        await OrderModel.deleteMany({ $or: [{ orderId }, { id: orderId }] });
+        await OrderModel.deleteMany({ $or: [{ orderId: cleanOrderId }, { id: cleanOrderId }] });
         if (conn.connection?.db) {
-          await conn.connection.db.collection('orders').deleteMany({ $or: [{ orderId }, { id: orderId }] });
+          await conn.connection.db.collection('orders').deleteMany({ $or: [{ orderId: cleanOrderId }, { id: cleanOrderId }] });
         }
       }
     } catch (e) {
       console.warn('Delete order notice:', e);
     }
 
-    deleteOrder(orderId);
-    return NextResponse.json({ success: true, message: `Order #${orderId} permanently deleted.` });
+    deleteOrder(cleanOrderId);
+    return NextResponse.json({ success: true, message: `Order #${cleanOrderId} permanently deleted.` });
   } catch (err: any) {
     return NextResponse.json({ success: false, error: err.message }, { status: 500 });
   }

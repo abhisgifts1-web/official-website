@@ -3,6 +3,8 @@ import { getAllCoupons, createCoupon, updateCoupon, deleteCoupon } from '@/lib/s
 import { getAuthenticatedAdmin } from '@/lib/auth';
 import { connectToDatabase } from '@/lib/db/mongodb';
 import { CouponModel } from '@/lib/db/models/Coupon';
+import { checkPermission } from '@/lib/security/rbac';
+import { escapeRegex } from '@/lib/security/sanitize';
 
 export const dynamic = 'force-dynamic';
 
@@ -36,8 +38,9 @@ export async function GET() {
 export async function POST(req: NextRequest) {
   try {
     const admin = await getAuthenticatedAdmin();
-    if (!admin) {
-      return NextResponse.json({ success: false, error: 'Unauthorized: Admin session required.' }, { status: 401 });
+    const permCheck = checkPermission(admin, 'manage_coupons');
+    if (!permCheck.authorized) {
+      return NextResponse.json({ success: false, error: permCheck.error }, { status: permCheck.status || 401 });
     }
 
     const body = await req.json();
@@ -48,12 +51,13 @@ export async function POST(req: NextRequest) {
       if (!targetCode) {
         return NextResponse.json({ success: false, error: 'Coupon code is required.' }, { status: 400 });
       }
+      const safeTarget = escapeRegex(targetCode);
       const deleted = deleteCoupon(targetCode);
       try {
         const conn = await connectToDatabase();
         if (conn) {
           await CouponModel.deleteMany({
-            code: { $regex: new RegExp(`^${targetCode}$`, 'i') },
+            code: { $regex: new RegExp(`^${safeTarget}$`, 'i') },
           });
         }
       } catch (dbErr) {
@@ -123,8 +127,9 @@ export async function POST(req: NextRequest) {
 export async function PUT(req: NextRequest) {
   try {
     const admin = await getAuthenticatedAdmin();
-    if (!admin) {
-      return NextResponse.json({ success: false, error: 'Unauthorized: Admin session required.' }, { status: 401 });
+    const permCheck = checkPermission(admin, 'manage_coupons');
+    if (!permCheck.authorized) {
+      return NextResponse.json({ success: false, error: permCheck.error }, { status: permCheck.status || 401 });
     }
 
     const body = await req.json();
@@ -176,8 +181,9 @@ export async function PUT(req: NextRequest) {
 export async function DELETE(req: NextRequest) {
   try {
     const admin = await getAuthenticatedAdmin();
-    if (!admin) {
-      return NextResponse.json({ success: false, error: 'Unauthorized: Admin session required.' }, { status: 401 });
+    const permCheck = checkPermission(admin, 'manage_coupons');
+    if (!permCheck.authorized) {
+      return NextResponse.json({ success: false, error: permCheck.error }, { status: permCheck.status || 401 });
     }
 
     const { searchParams } = new URL(req.url);
@@ -199,13 +205,14 @@ export async function DELETE(req: NextRequest) {
     }
 
     const cleanCode = code.trim().toUpperCase();
+    const safeCleanCode = escapeRegex(cleanCode);
     const deleted = deleteCoupon(cleanCode);
 
     try {
       const conn = await connectToDatabase();
       if (conn) {
         await CouponModel.deleteMany({
-          code: { $regex: new RegExp(`^${cleanCode}$`, 'i') },
+          code: { $regex: new RegExp(`^${safeCleanCode}$`, 'i') },
         });
       }
     } catch (dbErr) {

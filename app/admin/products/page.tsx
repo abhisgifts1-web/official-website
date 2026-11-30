@@ -134,7 +134,7 @@ function AdminProductsContent() {
   const [editingSlug, setEditingSlug] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
   const [viewMode, setViewMode] = useState<'table' | 'grid'>('table');
-  const [filterTab, setFilterTab] = useState<'all' | 'led' | 'acrylic' | 'trending' | 'low-stock'>('all');
+  const [filterTab, setFilterTab] = useState<'all' | 'led' | 'acrylic' | 'trending' | 'new-arrivals' | 'low-stock'>('all');
   const [expandedSizesSlug, setExpandedSizesSlug] = useState<string | null>(null);
   // Frame Stock Availability Settings
   const [frameStock, setFrameStock] = useState<FrameStockSettings>(
@@ -787,6 +787,7 @@ function AdminProductsContent() {
     enableFrameOptions: true,
     isFeatured: true,
     isBestseller: false,
+    isNewArrival: false,
     shortDescription: '',
     description: '',
     imageUrl: '/images/collections/custom-portrait-frame.jpg',
@@ -882,6 +883,7 @@ function AdminProductsContent() {
       enableFrameOptions: prod.enableFrameOptions !== undefined ? Boolean(prod.enableFrameOptions) : (prod.categorySlug !== '360-rotating-photo-lamps' && prod.categorySlug !== 'glitter-photo-frames'),
       isFeatured: Boolean(prod.isFeatured),
       isBestseller: Boolean(prod.isBestseller),
+      isNewArrival: Boolean(prod.isNewArrival),
       shortDescription: prod.shortDescription || '',
       description: prod.description || '',
       imageUrl: (prod.images && prod.images[0]) || '',
@@ -1107,7 +1109,7 @@ function AdminProductsContent() {
         tags: formData.tags.split(',').map((t) => t.trim()),
         isFeatured: formData.isFeatured,
         isBestseller: formData.isBestseller,
-        isNewArrival: true,
+        isNewArrival: Boolean(formData.isNewArrival),
         hasLedBacklight: formData.hasLedBacklight,
         enableFrameOptions: formData.enableFrameOptions !== false,
         basePrice: primaryBasePrice,
@@ -1230,6 +1232,7 @@ function AdminProductsContent() {
     if (filterTab === 'led') matchesTab = Boolean(p.hasLedBacklight);
     else if (filterTab === 'acrylic') matchesTab = !p.hasLedBacklight;
     else if (filterTab === 'trending') matchesTab = Boolean(p.isBestseller || p.isFeatured || p.models?.some((m) => m.isPopular));
+    else if (filterTab === 'new-arrivals') matchesTab = Boolean(p.isNewArrival);
     else if (filterTab === 'low-stock') {
       const vars = p.variants && p.variants.length > 0 ? p.variants : getDefault4Variants(p.basePrice, p.baseMrp);
       matchesTab = vars.some((v) => (v.stockCount || 0) <= 5);
@@ -1895,6 +1898,7 @@ function AdminProductsContent() {
               { id: 'led', label: `✨ Ambient LED (${totalLedProducts})` },
               { id: 'acrylic', label: `Pure Acrylic (${products.length - totalLedProducts})` },
               { id: 'trending', label: `🔥 Trending / Bestsellers` },
+              { id: 'new-arrivals', label: `✨ New Arrivals (${products.filter((p) => p.isNewArrival).length})` },
               { id: 'low-stock', label: `⚠️ Low Stock` },
             ].map((tab) => (
               <button
@@ -2014,6 +2018,12 @@ function AdminProductsContent() {
                                   <span>{prod.models?.length || 25} Models</span>
                                   <span className="text-amber-500">🔥</span>
                                 </span>
+                                {prod.isNewArrival && (
+                                  <span className="text-emerald-800 font-bold bg-emerald-50 border border-emerald-200 px-1.5 py-0.2 rounded text-[10px] flex items-center gap-0.5 shadow-2xs">
+                                    <Sparkles className="w-2.5 h-2.5 text-emerald-600" />
+                                    <span>New Arrival</span>
+                                  </span>
+                                )}
                                 <span className="font-mono text-[10px] text-stone-400 truncate max-w-[140px]" title={prod.slug}>
                                   {prod.slug}
                                 </span>
@@ -2210,7 +2220,13 @@ function AdminProductsContent() {
                     </div>
 
                     {/* Models Count Badge */}
-                    <div className="absolute top-2 right-2">
+                    <div className="absolute top-2 right-2 flex items-center gap-1">
+                      {prod.isNewArrival && (
+                        <span className="bg-emerald-600 text-white font-extrabold text-[10px] px-2 py-0.5 rounded-full shadow-xs flex items-center gap-0.5">
+                          <Sparkles className="w-2.5 h-2.5" />
+                          <span>New</span>
+                        </span>
+                      )}
                       <span className="bg-black/75 backdrop-blur-xs text-amber-400 font-extrabold text-[10px] px-2 py-0.5 rounded-full shadow-xs flex items-center gap-0.5">
                         <span>{prod.models?.length || 25} Models</span>
                         <span>🔥</span>
@@ -3054,6 +3070,21 @@ function AdminProductsContent() {
                         className="rounded text-amber-600 accent-amber-500"
                       />
                       <span className="font-semibold text-stone-900">Bestseller Badge</span>
+                    </label>
+
+                    <label className="flex items-center gap-2 cursor-pointer text-xs text-stone-800">
+                      <input
+                        type="checkbox"
+                        checked={Boolean(formData.isNewArrival)}
+                        onChange={(e) => setFormData({ ...formData, isNewArrival: e.target.checked })}
+                        className="rounded text-emerald-600 accent-emerald-500"
+                      />
+                      <span className="font-semibold text-stone-900 flex items-center gap-1.5">
+                        <span>New Arrival Badge</span>
+                        <span className="text-[10px] px-1.5 py-0.2 rounded bg-emerald-100 text-emerald-800 font-bold border border-emerald-300">
+                          Shows in New Arrivals section
+                        </span>
+                      </span>
                     </label>
                   </div>
                 </div>

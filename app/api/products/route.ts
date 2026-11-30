@@ -13,6 +13,7 @@ import { connectToDatabase } from '@/lib/db/mongodb';
 import { ProductModel } from '@/lib/db/models/Product';
 import { Product } from '@/types';
 import { filterProductsByCategory } from '@/lib/categoryRules';
+import { checkPermission } from '@/lib/security/rbac';
 
 export const dynamic = 'force-dynamic';
 
@@ -163,6 +164,11 @@ export async function POST(req: NextRequest) {
     }
     if (!admin) {
       return NextResponse.json({ success: false, error: 'Unauthorized: Admin session required' }, { status: 401 });
+    }
+
+    const permCheck = checkPermission(admin, 'manage_products');
+    if (!permCheck.authorized) {
+      return NextResponse.json({ success: false, error: permCheck.error }, { status: permCheck.status || 403 });
     }
 
     const body = await req.json();

@@ -8,7 +8,28 @@ const COOKIE_NAME = 'abhi_gifts_admin_token';
 export async function middleware(req: NextRequest) {
   const { pathname } = req.nextUrl;
 
-  // Protect all /admin routes except /admin/login
+  // 1. API Admin Protection: Block unauthenticated access to /api/admin/* (except /api/admin/login)
+  if (pathname.startsWith('/api/admin') && pathname !== '/api/admin/login') {
+    const token = req.cookies.get(COOKIE_NAME)?.value;
+    if (!token) {
+      return NextResponse.json(
+        { success: false, error: 'Unauthorized: Admin authentication required.' },
+        { status: 401 }
+      );
+    }
+
+    try {
+      await jwtVerify(token, secretKey);
+      return NextResponse.next();
+    } catch {
+      return NextResponse.json(
+        { success: false, error: 'Unauthorized: Session expired or invalid.' },
+        { status: 401 }
+      );
+    }
+  }
+
+  // 2. Admin Portal UI Protection: Protect all /admin routes except /admin/login
   if (pathname.startsWith('/admin') && pathname !== '/admin/login') {
     const token = req.cookies.get(COOKIE_NAME)?.value;
 
@@ -36,7 +57,7 @@ export async function middleware(req: NextRequest) {
     }
   }
 
-  // If already logged in and visiting /admin/login, redirect to /admin
+  // 3. If already logged in and visiting /admin/login, redirect to /admin
   if (pathname === '/admin/login') {
     const token = req.cookies.get(COOKIE_NAME)?.value;
     if (token) {
@@ -53,5 +74,5 @@ export async function middleware(req: NextRequest) {
 }
 
 export const config = {
-  matcher: ['/admin/:path*'],
+  matcher: ['/admin/:path*', '/api/admin/:path*'],
 };

@@ -4,6 +4,7 @@ import { getAuthenticatedAdmin } from '@/lib/auth';
 import { connectToDatabase } from '@/lib/db/mongodb';
 import { OrderModel } from '@/lib/db/models/Order';
 import { Order } from '@/types';
+import { checkPermission } from '@/lib/security/rbac';
 
 export const dynamic = 'force-dynamic';
 
@@ -70,8 +71,9 @@ export async function PUT(
 ) {
   try {
     const admin = await getAuthenticatedAdmin();
-    if (!admin) {
-      return NextResponse.json({ success: false, error: 'Unauthorized' }, { status: 401 });
+    const permCheck = checkPermission(admin, 'manage_orders');
+    if (!permCheck.authorized) {
+      return NextResponse.json({ success: false, error: permCheck.error }, { status: permCheck.status || 401 });
     }
 
     const body = await req.json();
@@ -123,11 +125,12 @@ export async function DELETE(
 ) {
   try {
     const admin = await getAuthenticatedAdmin();
-    if (!admin) {
-      return NextResponse.json({ success: false, error: 'Unauthorized' }, { status: 401 });
+    const permCheck = checkPermission(admin, 'delete_orders');
+    if (!permCheck.authorized) {
+      return NextResponse.json({ success: false, error: permCheck.error }, { status: permCheck.status || 401 });
     }
 
-    const orderId = params.id;
+    const orderId = params.id?.trim();
     if (!orderId) {
       return NextResponse.json({ success: false, error: 'Order ID is required' }, { status: 400 });
     }

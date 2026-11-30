@@ -18,10 +18,16 @@ export async function GET(
   { params }: { params: { filename: string } }
 ) {
   try {
-    const filename = params.filename;
+    const rawFilename = params.filename;
 
-    if (!filename) {
+    if (!rawFilename) {
       return new Response('File not specified', { status: 400 });
+    }
+
+    // Path Traversal Defense: Strip all directory components
+    const filename = path.basename(rawFilename);
+    if (!filename || filename === '.' || filename.includes('..')) {
+      return new Response('Invalid filename', { status: 400 });
     }
 
     // 1. Check Memory Cache
@@ -31,14 +37,18 @@ export async function GET(
         headers: {
           'Content-Type': memCached.mimeType || 'image/jpeg',
           'Cache-Control': 'public, max-age=31536000, immutable',
+          'X-Content-Type-Options': 'nosniff',
         },
       });
     }
 
     // 2. Check Local Filesystem (if writable / persistent)
     try {
-      const localPath = path.join(process.cwd(), 'public', 'uploads', 'custom-photos', filename);
-      if (fs.existsSync(localPath)) {
+      const uploadDir = path.join(process.cwd(), 'public', 'uploads', 'custom-photos');
+      const localPath = path.join(uploadDir, filename);
+
+      // Verify resolved path stays strictly within the intended upload directory
+      if (localPath.startsWith(uploadDir) && fs.existsSync(localPath)) {
         const fileBuffer = fs.readFileSync(localPath);
         const ext = path.extname(filename).toLowerCase().replace('.', '');
         const mime = ext === 'png' ? 'image/png' : ext === 'webp' ? 'image/webp' : 'image/jpeg';
@@ -46,6 +56,7 @@ export async function GET(
           headers: {
             'Content-Type': mime,
             'Cache-Control': 'public, max-age=31536000, immutable',
+            'X-Content-Type-Options': 'nosniff',
           },
         });
       }
@@ -66,6 +77,7 @@ export async function GET(
             'Content-Type': (doc as any).mimeType || 'image/jpeg',
             'Cache-Control': 'public, max-age=31536000, immutable',
             'Content-Disposition': `inline; filename="${filename}"`,
+            'X-Content-Type-Options': 'nosniff',
           },
         });
       }

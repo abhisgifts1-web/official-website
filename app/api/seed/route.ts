@@ -1,4 +1,5 @@
-import { NextResponse } from 'next/server';
+import { NextRequest, NextResponse } from 'next/server';
+import { getAuthenticatedAdmin } from '@/lib/auth';
 import { connectToDatabase } from '@/lib/db/mongodb';
 import { ProductModel } from '@/lib/db/models/Product';
 import { CategoryModel } from '@/lib/db/models/Category';
@@ -11,8 +12,44 @@ import { INITIAL_ORDERS } from '@/lib/data/mockOrders';
 import { INITIAL_COUPONS } from '@/lib/data/coupons';
 import { DEFAULT_ADMIN } from '@/lib/auth';
 
-export async function POST() {
+export const dynamic = 'force-dynamic';
+
+/**
+ * POST /api/seed
+ * RESTRICTED: Development / Superadmin Only Seeding Route.
+ * Protected against unauthenticated or accidental database wipes.
+ */
+export async function POST(req: NextRequest) {
   try {
+    // 1. In production, require both Superadmin session AND explicit seed confirmation header
+    const admin = await getAuthenticatedAdmin();
+    const seedHeader = req.headers.get('x-admin-seed-token');
+    const isProduction = process.env.NODE_ENV === 'production';
+
+    if (isProduction) {
+      const configuredSecret = process.env.ADMIN_SEED_SECRET;
+      if (!configuredSecret || seedHeader !== configuredSecret || !admin || admin.role !== 'superadmin') {
+        return NextResponse.json(
+          {
+            success: false,
+            error: 'Forbidden: Seeding is strictly disabled in production environment.',
+          },
+          { status: 403 }
+        );
+      }
+    } else {
+      // In development/local, still require superadmin authentication
+      if (!admin || admin.role !== 'superadmin') {
+        return NextResponse.json(
+          {
+            success: false,
+            error: 'Forbidden: Only authenticated Superadmins can seed catalog data.',
+          },
+          { status: 403 }
+        );
+      }
+    }
+
     const conn = await connectToDatabase();
 
     if (!conn) {
@@ -22,7 +59,7 @@ export async function POST() {
       });
     }
 
-    // If MongoDB is connected, populate collections
+    // Populate collections
     await ProductModel.deleteMany({});
     await CategoryModel.deleteMany({});
     await OrderModel.deleteMany({});
@@ -49,6 +86,15 @@ export async function POST() {
   }
 }
 
+/**
+ * GET requests to /api/seed are strictly rejected to prevent accidental web crawler / bot execution.
+ */
 export async function GET() {
-  return POST();
+  return NextResponse.json(
+    {
+      success: false,
+      error: 'Method Not Allowed: Database seeding cannot be triggered via GET requests.',
+    },
+    { status: 405 }
+  );
 }

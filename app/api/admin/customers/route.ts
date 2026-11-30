@@ -5,6 +5,8 @@ import { OrderModel } from '@/lib/db/models/Order';
 import { getAllOrders, resetCustomerActivity, deleteCustomerData, loadDeletedOrderIds, recordDeletedOrderId } from '@/lib/store';
 import { CouponModel } from '@/lib/db/models/Coupon';
 import { Order } from '@/types';
+import { checkPermission } from '@/lib/security/rbac';
+import { escapeRegex } from '@/lib/security/sanitize';
 
 export const dynamic = 'force-dynamic';
 
@@ -33,12 +35,13 @@ export interface CustomerAggregated {
 export async function GET(req: NextRequest) {
   try {
     const admin = await getAuthenticatedAdmin();
-    if (!admin) {
-      return NextResponse.json({ success: false, error: 'Unauthorized' }, { status: 401 });
+    const permCheck = checkPermission(admin, 'view_customers');
+    if (!permCheck.authorized) {
+      return NextResponse.json({ success: false, error: permCheck.error }, { status: permCheck.status || 401 });
     }
 
     const { searchParams } = new URL(req.url);
-    const search = searchParams.get('search')?.toLowerCase() || '';
+    const search = (searchParams.get('search') || '').trim().toLowerCase();
     const tier = searchParams.get('tier') || '';
 
     // 1. Gather all orders from MongoDB Atlas or fallback store
@@ -190,15 +193,21 @@ export async function DELETE(req: NextRequest) {
   try {
     const admin = await getAuthenticatedAdmin();
     if (!admin) {
-      return NextResponse.json({ success: false, error: 'Unauthorized' }, { status: 401 });
+      return NextResponse.json({ success: false, error: 'Unauthorized: Admin session required.' }, { status: 401 });
     }
 
     const { searchParams } = new URL(req.url);
     const mobile = searchParams.get('mobile');
     const email = searchParams.get('email');
+    const action = searchParams.get('action');
 
-    // Individual customer deletion
+    // 1. Individual customer deletion (GDPR / Data Privacy compliance)
     if (mobile || email) {
+      const permCheck = checkPermission(admin, 'manage_customers');
+      if (!permCheck.authorized) {
+        return NextResponse.json({ success: false, error: permCheck.error }, { status: 403 });
+      }
+
       const cleanMobile = (mobile || '').replace(/[^0-9]/g, '');
       const cleanEmail = (email || '').trim().toLowerCase();
 
@@ -208,14 +217,16 @@ export async function DELETE(req: NextRequest) {
           const orConditions: any[] = [];
           if (cleanMobile) {
             const tenDigits = cleanMobile.slice(-10);
+            const safeDigits = escapeRegex(tenDigits);
             orConditions.push(
-              { 'customer.mobile': new RegExp(tenDigits, 'i') },
+              { 'customer.mobile': new RegExp(safeDigits, 'i') },
               { 'customer.mobile': cleanMobile },
               { 'customer.mobile': mobile }
             );
           }
           if (cleanEmail) {
-            orConditions.push({ 'customer.email': new RegExp(`^${cleanEmail}$`, 'i') });
+            const safeEmail = escapeRegex(cleanEmail);
+            orConditions.push({ 'customer.email': new RegExp(`^${safeEmail}$`, 'i') });
           }
           if (orConditions.length > 0) {
             const matchingDocs = await OrderModel.find({ $or: orConditions }).select('orderId id').lean();
@@ -241,34 +252,67 @@ export async function DELETE(req: NextRequest) {
       });
     }
 
-    // Reset all customers
-    try {
-      const conn = await connectToDatabase();
-      if (conn) {
-        const allDbOrders = await OrderModel.find({}).select('orderId id').lean();
-        allDbOrders.forEach((d: any) => {
-          recordDeletedOrderId(d.orderId || d.id || String(d._id));
-        });
-
-        await OrderModel.deleteMany({});
-        await CouponModel.updateMany({}, { $set: { usageCount: 0, totalDiscountGiven: 0, usedBy: [] } });
-        if (conn.connection?.db) {
-          try {
-            await conn.connection.db.collection('orders').deleteMany({});
-            await conn.connection.db.collection('customphotos').deleteMany({});
-          } catch (e) {}
-        }
+    // 2. Global Reset: Strictly require SUPERADMIN role AND explicit confirmation header
+    if (action === 'reset') {
+      const permCheck = checkPermission(admin, 'system_reset');
+      if (!permCheck.authorized) {
+        return NextResponse.json(
+          {
+            success: false,
+            error: 'Access Denied: Only Super Administrators can perform a customer activity reset.',
+          },
+          { status: 403 }
+        );
       }
-    } catch (dbErr) {
-      console.warn('MongoDB customer reset notice:', dbErr);
+
+      const confirmHeader = req.headers.get('x-admin-confirm');
+      if (confirmHeader !== 'RESET_ALL_CUSTOMERS_PERMANENTLY') {
+        return NextResponse.json(
+          {
+            success: false,
+            error: 'Confirmation required: Must provide header "x-admin-confirm: RESET_ALL_CUSTOMERS_PERMANENTLY".',
+          },
+          { status: 400 }
+        );
+      }
+
+      try {
+        const conn = await connectToDatabase();
+        if (conn) {
+          const allDbOrders = await OrderModel.find({}).select('orderId id').lean();
+          allDbOrders.forEach((d: any) => {
+            recordDeletedOrderId(d.orderId || d.id || String(d._id));
+          });
+
+          await OrderModel.deleteMany({});
+          await CouponModel.updateMany({}, { $set: { usageCount: 0, totalDiscountGiven: 0, usedBy: [] } });
+          if (conn.connection?.db) {
+            try {
+              await conn.connection.db.collection('orders').deleteMany({});
+              await conn.connection.db.collection('customphotos').deleteMany({});
+            } catch (e) {}
+          }
+        }
+      } catch (dbErr) {
+        console.warn('MongoDB customer reset notice:', dbErr);
+      }
+
+      resetCustomerActivity();
+
+      return NextResponse.json({
+        success: true,
+        message: 'All customer activity, orders, and test histories have been reset successfully.',
+      });
     }
 
-    resetCustomerActivity();
-
-    return NextResponse.json({
-      success: true,
-      message: 'All customer activity, orders, and test histories have been reset successfully.',
-    });
+    // 3. If neither individual target nor valid reset action was provided, reject with 400 Bad Request
+    return NextResponse.json(
+      {
+        success: false,
+        error: 'Bad Request: Please specify a customer mobile or email to delete.',
+      },
+      { status: 400 }
+    );
   } catch (err: any) {
     return NextResponse.json({ success: false, error: err.message }, { status: 500 });
   }
@@ -276,8 +320,11 @@ export async function DELETE(req: NextRequest) {
 
 export async function POST(req: NextRequest) {
   const { searchParams } = new URL(req.url);
-  if (searchParams.get('action') === 'reset' || req.headers.get('x-admin-action') === 'reset') {
+  if (searchParams.get('action') === 'reset') {
     return DELETE(req);
   }
-  return DELETE(req);
+  return NextResponse.json(
+    { success: false, error: 'Method Not Allowed' },
+    { status: 405 }
+  );
 }

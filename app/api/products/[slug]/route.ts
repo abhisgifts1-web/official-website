@@ -12,6 +12,7 @@ import { getAuthenticatedAdmin, ADMIN_COOKIE_NAME, verifyAdminToken } from '@/li
 import { connectToDatabase } from '@/lib/db/mongodb';
 import { ProductModel } from '@/lib/db/models/Product';
 import { Product } from '@/types';
+import { checkPermission } from '@/lib/security/rbac';
 
 export const dynamic = 'force-dynamic';
 
@@ -50,10 +51,10 @@ export async function GET(
         }
       }
     } catch (dbErr) {
-      console.warn('MongoDB single product fetch error:', dbErr);
+      console.warn('MongoDB single product fetch error, falling back to cache:', dbErr);
     }
 
-    // 2. Fallback to in-memory/persisted store if MongoDB is offline or item not in DB
+    // 2. Fallback to in-memory/JSON store
     if (!product) {
       product = getProductBySlug(decodedSlug) || getProductBySlug(rawSlug);
     }
@@ -91,6 +92,11 @@ export async function PUT(
     }
     if (!admin) {
       return NextResponse.json({ success: false, error: 'Unauthorized: Admin session required' }, { status: 401 });
+    }
+
+    const permCheck = checkPermission(admin, 'manage_products');
+    if (!permCheck.authorized) {
+      return NextResponse.json({ success: false, error: permCheck.error }, { status: permCheck.status || 403 });
     }
 
     const rawSlug = params.slug;
@@ -172,6 +178,11 @@ export async function DELETE(
     }
     if (!admin) {
       return NextResponse.json({ success: false, error: 'Unauthorized: Admin session required' }, { status: 401 });
+    }
+
+    const permCheck = checkPermission(admin, 'manage_products');
+    if (!permCheck.authorized) {
+      return NextResponse.json({ success: false, error: permCheck.error }, { status: permCheck.status || 403 });
     }
 
     const rawSlug = params.slug;

@@ -6,6 +6,7 @@ import { connectToDatabase } from '@/lib/db/mongodb';
 import { CategoryModel } from '@/lib/db/models/Category';
 import { Category } from '@/types';
 import { INITIAL_CATEGORIES } from '@/lib/data/categories';
+import { checkPermission } from '@/lib/security/rbac';
 
 export const dynamic = 'force-dynamic';
 
@@ -79,8 +80,9 @@ export async function GET() {
 export async function POST(req: NextRequest) {
   try {
     const admin = await getAuthenticatedAdmin();
-    if (!admin) {
-      return NextResponse.json({ success: false, error: 'Unauthorized' }, { status: 401 });
+    const permCheck = checkPermission(admin, 'manage_categories');
+    if (!permCheck.authorized) {
+      return NextResponse.json({ success: false, error: permCheck.error }, { status: permCheck.status || 401 });
     }
 
     const body = await req.json();

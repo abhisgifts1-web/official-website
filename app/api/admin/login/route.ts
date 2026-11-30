@@ -3,19 +3,59 @@ import { DEFAULT_ADMIN, verifyPassword, createAdminToken, ADMIN_COOKIE_NAME } fr
 import { connectToDatabase } from '@/lib/db/mongodb';
 import { UserModel } from '@/lib/db/models/User';
 import { AdminUser } from '@/types';
+import { checkRateLimit, clearRateLimit, getClientIp } from '@/lib/security/rateLimit';
 
 export async function POST(req: NextRequest) {
   try {
-    const { email, password } = await req.json();
+    const ip = getClientIp(req);
 
-    if (!email || !password) {
+    // Rate Limiting: Max 5 failed attempts per 15 minutes (900,000 ms) per IP
+    const rateLimitCheck = checkRateLimit({
+      key: `login_ip_${ip}`,
+      limit: 5,
+      windowMs: 15 * 60 * 1000,
+    });
+
+    if (!rateLimitCheck.allowed) {
+      const waitMinutes = Math.ceil(rateLimitCheck.resetMs / (60 * 1000));
       return NextResponse.json(
-        { success: false, error: 'Email and password are required' },
+        {
+          success: false,
+          error: `Too many failed login attempts. For security, please wait ${waitMinutes} minute(s) before trying again.`,
+        },
+        {
+          status: 429,
+          headers: {
+            'Retry-After': String(Math.ceil(rateLimitCheck.resetMs / 1000)),
+          },
+        }
+      );
+    }
+
+    const body = await req.json().catch(() => null);
+    if (!body || typeof body !== 'object') {
+      return NextResponse.json(
+        { success: false, error: 'Invalid request payload' },
+        { status: 400 }
+      );
+    }
+
+    const { email, password } = body;
+
+    if (!email || !password || typeof email !== 'string' || typeof password !== 'string') {
+      return NextResponse.json(
+        { success: false, error: 'Email and password are required.' },
         { status: 400 }
       );
     }
 
     const cleanEmail = email.trim().toLowerCase();
+    if (!cleanEmail.includes('@') || cleanEmail.length > 120) {
+      return NextResponse.json(
+        { success: false, error: 'Invalid email address format.' },
+        { status: 400 }
+      );
+    }
 
     // Check database first for registered staff members
     let userRecord: AdminUser | null = null;
@@ -54,10 +94,13 @@ export async function POST(req: NextRequest) {
 
     if (!userRecord) {
       return NextResponse.json(
-        { success: false, error: 'Invalid admin credentials' },
+        { success: false, error: 'Invalid administrator credentials.' },
         { status: 401 }
       );
     }
+
+    // Login successful: reset rate limit for this IP
+    clearRateLimit(`login_ip_${ip}`);
 
     const token = await createAdminToken(userRecord);
 

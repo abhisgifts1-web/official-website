@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { revalidatePath } from 'next/cache';
 import { getSiteSettings, updateSiteSettings, fetchLiveSettings } from '@/lib/store';
 import { getAuthenticatedAdmin, ADMIN_COOKIE_NAME, verifyAdminToken } from '@/lib/auth';
+import { checkPermission } from '@/lib/security/rbac';
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
@@ -49,6 +50,11 @@ export async function PUT(req: NextRequest) {
         { success: false, error: 'Unauthorized: Admin session expired. Please log in again.' },
         { status: 401 }
       );
+    }
+
+    const permCheck = checkPermission(admin, 'manage_settings');
+    if (!permCheck.authorized) {
+      return NextResponse.json({ success: false, error: permCheck.error }, { status: permCheck.status || 403 });
     }
 
     const body = await req.json();

@@ -5,6 +5,7 @@ import { randomUUID } from 'crypto';
 import { connectToDatabase } from '@/lib/db/mongodb';
 import CustomPhoto from '@/lib/db/models/CustomPhoto';
 import { uploadToCloudinary } from '@/lib/cloudinary';
+import { checkRateLimit, getClientIp } from '@/lib/security/rateLimit';
 
 // Global memory cache for instant serving across serverless warm instances
 declare global {
@@ -17,6 +18,22 @@ if (!global.photoMemoryCache) {
 
 export async function POST(req: NextRequest) {
   try {
+    const ip = getClientIp(req);
+
+    // Rate Limiting: Max 30 uploads per minute per IP
+    const rateCheck = checkRateLimit({
+      key: `upload_photo_${ip}`,
+      limit: 30,
+      windowMs: 60 * 1000,
+    });
+
+    if (!rateCheck.allowed) {
+      return NextResponse.json(
+        { error: 'Upload rate limit exceeded. Please wait a moment before uploading more photos.' },
+        { status: 429 }
+      );
+    }
+
     const body = await req.json();
     const image = body?.image;
     const folder = body?.folder || 'abhi-gifts/uploads';
@@ -57,7 +74,7 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: 'Unsupported file format. Please upload a valid JPG, PNG, or WEBP image.' }, { status: 415 });
     }
 
-    const ext = mimeType.split('/')[1]?.replace('jpeg', 'jpg').replace('svg+xml', 'svg') || 'jpg';
+    const ext = mimeType.split('/')[1]?.replace('jpeg', 'jpg').replace('svg+xml', 'jpg') || 'jpg';
     const filename = `custom-${Date.now()}-${randomUUID().slice(0, 8)}.${ext}`;
 
     // 1. Primary: Upload to Cloudinary (Permanent High-Speed CDN Storage)

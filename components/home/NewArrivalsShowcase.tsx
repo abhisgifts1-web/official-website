@@ -25,12 +25,7 @@ export default function NewArrivalsShowcase() {
   }, []);
 
   const newArrivals = useMemo(() => {
-    const arrivals = allProducts.filter((p) => p.isNewArrival);
-    if (arrivals.length >= 4) {
-      return arrivals;
-    }
-    // Fallback to latest added products or reversed list
-    return [...allProducts].reverse();
+    return allProducts.filter((p) => Boolean(p.isNewArrival));
   }, [allProducts]);
 
   const totalPages = Math.max(1, Math.ceil(newArrivals.length / ITEMS_PER_PAGE));
@@ -74,8 +69,23 @@ export default function NewArrivalsShowcase() {
 
       {/* Responsive Grid of Product Cards */}
       {paginatedProducts.length === 0 ? (
-        <div className="text-center py-12 text-stone-500 text-xs">
-          No new arrivals found.
+        <div className="text-center py-14 px-4 bg-stone-50 rounded-2xl border border-stone-200/80 max-w-xl mx-auto space-y-3">
+          <div className="w-10 h-10 rounded-full bg-amber-100 border border-amber-300 text-amber-800 flex items-center justify-center mx-auto">
+            <Sparkles className="w-5 h-5 text-amber-700" />
+          </div>
+          <p className="font-serif font-bold text-stone-900 text-sm sm:text-base">
+            No New Arrivals Currently Listed
+          </p>
+          <p className="text-xs text-stone-500 max-w-sm mx-auto">
+            Newly introduced atelier designs and custom frame creations will appear here when marked as new arrivals.
+          </p>
+          <Link
+            href="/shop"
+            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-stone-900 hover:bg-stone-800 text-white font-bold text-xs transition-colors shadow-2xs"
+          >
+            <span>Explore Store Collection</span>
+            <ArrowRight className="w-3.5 h-3.5 text-amber-400" />
+          </Link>
         </div>
       ) : (
         <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3 sm:gap-5">
