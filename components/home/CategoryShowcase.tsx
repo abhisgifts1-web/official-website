@@ -84,7 +84,8 @@ export default function CategoryShowcase() {
 
 
   return (
-    <section className="w-full max-w-[1760px] mx-auto px-4 sm:px-8 lg:px-12 xl:px-16 py-8 sm:py-10 lg:py-12 border-b border-stone-200/70 bg-gradient-to-b from-stone-50/50 to-white">
+    <section className="w-full bg-gradient-to-b from-stone-50/50 to-white border-b border-stone-200/70">
+      <div className="w-full max-w-[1760px] mx-auto px-4 sm:px-8 lg:px-12 xl:px-16 py-8 sm:py-10 lg:py-12">
       {/* Classical Section Header */}
       <div className="text-center mb-7 sm:mb-9">
         <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-amber-50/90 border border-amber-200 text-amber-900 text-xs font-semibold tracking-wider uppercase mb-2.5 shadow-2xs">
@@ -153,6 +154,7 @@ export default function CategoryShowcase() {
         </div>
 
 
+      </div>
       </div>
     </section>
   );

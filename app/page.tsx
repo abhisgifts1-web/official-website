@@ -11,27 +11,30 @@ import WhatsAppEnquirySection from '@/components/home/WhatsAppEnquirySection';
 
 export default function HomePage() {
   return (
-    <div className="space-y-6 sm:space-y-10 lg:space-y-12 pb-12 sm:pb-16 bg-white text-stone-900">
-      {/* 4. Hero banner */}
+    <div className="bg-white text-stone-900">
+      {/* 4. Hero banner - edge to edge with seamless backdrop */}
       <HeroShowcase />
 
-      {/* 5. Shop by category */}
-      <CategoryShowcase />
+      {/* Main page content sections */}
+      <div className="space-y-6 sm:space-y-10 lg:space-y-12 pb-12 sm:pb-16">
+        {/* 5. Shop by category */}
+        <CategoryShowcase />
 
-      {/* 6. Bestsellers */}
-      <BestsellersShowcase />
+        {/* 6. Bestsellers */}
+        <BestsellersShowcase />
 
-      {/* 7. New arrivals */}
-      <NewArrivalsShowcase />
+        {/* 7. New arrivals */}
+        <NewArrivalsShowcase />
 
-      {/* 8. Promotional banner */}
-      <PromotionalBanner />
+        {/* 8. Promotional banner */}
+        <PromotionalBanner />
 
-      {/* 10. Why choose us */}
-      <WhyChooseUsSection />
+        {/* 10. Why choose us */}
+        <WhyChooseUsSection />
 
-      {/* 11. WhatsApp Enquiry */}
-      <WhatsAppEnquirySection />
+        {/* 11. WhatsApp Enquiry */}
+        <WhatsAppEnquirySection />
+      </div>
     </div>
   );
 }

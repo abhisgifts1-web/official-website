@@ -29,7 +29,7 @@ export const FEATURED_ARTWORKS: FeaturedArtwork[] = [
     subtitle: 'Celestial Flute • LED Backlit Acrylic',
     tagline: 'Infuses unconditional affection, emotional healing & joyful tranquility into your home.',
     image: '/images/divine/radha-krishna.jpg',
-    frameMockup: '/images/mockups/radha-krishna-divine-bansuri-3d-led-acrylic-wall-art/primary-square.jpg',
+    frameMockup: '/images/divine/radha-krishna.jpg',
     slug: 'radha-krishna-divine-bansuri-3d-led-acrylic-wall-art',
     price: '₹2,799',
     originalPrice: '₹4,299',

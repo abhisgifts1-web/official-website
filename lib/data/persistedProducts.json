@@ -1,5 +1,465 @@
 [
   {
+    "artStyle": "High-Definition Cast Acrylic",
+    "baseMrp": 4999,
+    "basePrice": 2499,
+    "categoryName": "Acrylic Photo Frames",
+    "categorySlug": "acrylic-photo-frames",
+    "categorySlugs": [
+      "acrylic-photo-frames"
+    ],
+    "createdAt": "2026-11-30T12:07:05.251Z",
+    "customSpecifications": {
+      "techBadge": "Direct UV Technology",
+      "specBadge": "5MM Crystal Acrylic • Non-LED",
+      "techTitle": "Advanced Direct UV Printing Technology",
+      "techIntro1": "Our Acrylic Frames are produced using advanced Direct UV Printing Technology, where high-quality UV-curable inks are printed directly onto the acrylic surface.",
+      "techIntro2": "Unlike traditional paper prints or separately pasted photo sheets, the artwork is printed directly onto the acrylic, creating a clean, premium and seamless appearance. Combined with premium 5MM thick crystal-clear acrylic, this printing process gives your wall art a sophisticated and elegant appearance.",
+      "benefits": [
+        "Direct printing onto the acrylic surface.",
+        "High-definition image reproduction with sharp details.",
+        "Vibrant colours and rich visual depth.",
+        "Excellent colour reproduction.",
+        "Smooth and premium print finish.",
+        "UV-curable inks cured instantly using UV light.",
+        "No separate paper print or photo sheet required."
+      ],
+      "card1Title": "Precision Cut Smooth Edges",
+      "card1Desc": "Every Acrylic Frame features clean, precision cut smooth edges, maintaining a sharp and minimal geometric appearance that complements modern interiors.",
+      "card2Title": "Installation Studs Included",
+      "card2Points": [
+        "Premium Metal Mounting Studs Included.",
+        "Wall Mounting Hardware Provided with Every Frame.",
+        "No need to purchase mounting studs separately.",
+        "Easy, elegant floating-style wall installation."
+      ],
+      "sectionTitle": "Acrylic Specifications & Product Details",
+      "storyHeading": "Acrylic Product Description & Story",
+      "storySubheading": "Premium 5MM crystal clear acrylic, UV direct print & modern wall styling",
+      "storyCardTitle": "Premium 5MM Crystal Clear Acrylic Wall Art",
+      "storyParagraphs": [
+        "Upgrade your walls with our Premium 5MM Crystal Clear Acrylic Frames, designed to bring elegance, clarity, and a luxurious gallery appearance to your interiors.",
+        "Each frame is crafted using 5MM thick crystal-clear acrylic and advanced Direct UV Printing Technology. The artwork is printed directly onto the acrylic surface, delivering high-definition image quality, vibrant colours, and sharp details.",
+        "The premium glossy finish enhances the depth of the artwork, while precision cut smooth edges provide a clean, modern aesthetic.",
+        "Every frame comes with premium metal wall mounting studs included, making wall installation convenient and giving your artwork an elegant floating appearance."
+      ],
+      "storyBannerText": "Premium Quality • Advanced Direct UV Printing • Precision Cut Smooth Edges • Metal Studs Included",
+      "placementTitle": "Placement & Interior Styling Guidance",
+      "placementText": "Ideal for installation in living rooms, bedrooms, modern offices, gallery corridors, and pooja rooms to elevate your space with timeless elegance.",
+      "specs": [
+        {
+          "label": "Material",
+          "value": "Premium Crystal Clear Acrylic"
+        },
+        {
+          "label": "Thickness",
+          "value": "5MM Premium Acrylic"
+        },
+        {
+          "label": "Printing Technology",
+          "value": "Advanced Direct UV Printing"
+        },
+        {
+          "label": "Print Quality",
+          "value": "High-Definition UV Printing"
+        },
+        {
+          "label": "Print Method",
+          "value": "Direct Printing on Acrylic Surface (No Paper / Peeling)"
+        },
+        {
+          "label": "Colour Quality",
+          "value": "Vibrant Colours & Sharp Details"
+        },
+        {
+          "label": "Finish",
+          "value": "Premium Glossy Finish"
+        },
+        {
+          "label": "Edges",
+          "value": "Precision Cut Smooth Edges"
+        },
+        {
+          "label": "Mounting Hardware",
+          "value": "Premium Metal Wall Mounting Studs Included"
+        },
+        {
+          "label": "Wall Mounting",
+          "value": "Wall Plugs & Screws Included"
+        },
+        {
+          "label": "Lighting",
+          "value": "Non-LED Artwork"
+        },
+        {
+          "label": "Customization",
+          "value": "Multiple Custom Sizes Available"
+        },
+        {
+          "label": "Recommended Placement",
+          "value": "Living Room, Bedroom, Office, Home Decor and Pooja Room"
+        }
+      ],
+      "sizing": [
+        {
+          "size": "12 × 18 In",
+          "sqft": "1.5 sq.ft",
+          "placement": "Pooja Mandir or Entry Foyer",
+          "w": "w-10",
+          "h": "h-14"
+        },
+        {
+          "size": "16 × 24 In",
+          "sqft": "2.6 sq.ft",
+          "placement": "Corridor & Dining Wall",
+          "w": "w-12",
+          "h": "h-18"
+        },
+        {
+          "size": "20 × 30 In",
+          "sqft": "4.2 sq.ft",
+          "placement": "Above 3-Seater Sofa / Bed",
+          "w": "w-14",
+          "h": "h-20"
+        },
+        {
+          "size": "24 × 36 In",
+          "sqft": "6.0 sq.ft",
+          "placement": "Grand Living Room Centerpiece",
+          "w": "w-16",
+          "h": "h-22"
+        }
+      ],
+      "craftHighlights": [
+        {
+          "title": "5MM Premium Acrylic",
+          "desc": "Crafted exclusively with 5MM thick crystal-clear acrylic for rich visual depth and rigidity."
+        },
+        {
+          "title": "Advanced Direct UV Printing",
+          "desc": "High-definition UV-curable inks printed directly onto the acrylic surface with instant curing."
+        },
+        {
+          "title": "Precision Cut Smooth Edges",
+          "desc": "Clean, precision cut smooth edges maintaining a sharp, minimal geometric design."
+        },
+        {
+          "title": "Metal Installation Studs Included",
+          "desc": "Premium metal wall mounting studs and hardware included with every frame for a floating look."
+        }
+      ],
+      "mountSteps": [
+        {
+          "step": 1,
+          "title": "Mark & Drill",
+          "desc": "Align frame to your desired wall height and mark the drill hole positions accurately."
+        },
+        {
+          "step": 2,
+          "title": "Mount Stud Barrels",
+          "desc": "Fasten the metal mounting stud barrels firmly to the wall with included wall plugs and screws."
+        },
+        {
+          "step": 3,
+          "title": "Fasten & Float",
+          "desc": "Position acrylic frame onto studs and hand-tighten the screw caps for an elegant floating look."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is this paper pasted on acrylic or direct print?",
+          "a": "This is 100% Direct UV Printing directly on the acrylic surface with UV-cured inks. There is zero paper sheet or risk of peeling."
+        },
+        {
+          "q": "Are mounting studs provided in the box?",
+          "a": "Yes! All 4 stainless steel standoff studs, wall plugs, and screws are included inside the box for immediate installation."
+        },
+        {
+          "q": "How do I clean and maintain the frame?",
+          "a": "Simply wipe gently with a soft dry or slightly damp microfiber cloth. Avoid abrasive detergents or alcohol wipes."
+        },
+        {
+          "q": "Can I order custom dimensions?",
+          "a": "Yes! We craft frames from 12x18 inches up to 6x4 feet at our Dilsukhnagar workshop. WhatsApp us for custom sizes."
+        }
+      ]
+    },
+    "description": "ggggggggggggggggggggggggggggg",
+    "discountPercentage": 50,
+    "enableFrameOptions": true,
+    "hasLedBacklight": false,
+    "id": "prod-1796040425249-jv99",
+    "images": [
+      "/images/collections/custom-portrait-frame.jpg"
+    ],
+    "isBestseller": false,
+    "isFeatured": true,
+    "isNewArrival": true,
+    "materialAndCare": [
+      "Clean gently with dry microfiber cloth",
+      "Keep away from abrasive chemical cleaners"
+    ],
+    "models": [
+      {
+        "id": "1",
+        "name": "1",
+        "image": "/images/collections/custom-portrait-frame.jpg",
+        "isPopular": false,
+        "mockups": [],
+        "_id": "6b0d66e9995a4c55f8ed0a72"
+      }
+    ],
+    "orientation": "vertical",
+    "orientationVariants": {
+      "portrait": [
+        {
+          "id": "size-1",
+          "size": "12 x 18 inches",
+          "dimensionsCm": "1.5 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "No Lighting (Pure Art)",
+          "price": 2499,
+          "mrp": 4999,
+          "sku": "AG-SSSSSS-1",
+          "inStock": true,
+          "stockCount": 45,
+          "_id": "6b0d66e9995a4c55f8ed0a7b"
+        },
+        {
+          "id": "size-2",
+          "size": "18 x 24 inches",
+          "dimensionsCm": "3.0 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "No Lighting (Pure Art)",
+          "price": 3449,
+          "mrp": 6799,
+          "sku": "AG-SSSSSS-2",
+          "inStock": true,
+          "stockCount": 60,
+          "_id": "6b0d66e9995a4c55f8ed0a7c"
+        },
+        {
+          "id": "size-3",
+          "size": "24 x 36 inches",
+          "dimensionsCm": "6.0 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "No Lighting (Pure Art)",
+          "price": 5173,
+          "mrp": 9998,
+          "sku": "AG-SSSSSS-3",
+          "inStock": true,
+          "stockCount": 30,
+          "_id": "6b0d66e9995a4c55f8ed0a7d"
+        },
+        {
+          "id": "size-4",
+          "size": "30 x 48 inches (Grand Wall Size)",
+          "dimensionsCm": "10.0 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "No Lighting (Pure Art)",
+          "price": 7747,
+          "mrp": 14997,
+          "sku": "AG-SSSSSS-4",
+          "inStock": true,
+          "stockCount": 15,
+          "_id": "6b0d66e9995a4c55f8ed0a7e"
+        }
+      ],
+      "landscape": [
+        {
+          "id": "size-1",
+          "size": "12 x 18 inches",
+          "dimensionsCm": "1.5 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "No Lighting (Pure Art)",
+          "price": 2499,
+          "mrp": 4999,
+          "sku": "AG-SSSSSS-1",
+          "inStock": true,
+          "stockCount": 45,
+          "_id": "6b0d66e9995a4c55f8ed0a77"
+        },
+        {
+          "id": "size-2",
+          "size": "18 x 24 inches",
+          "dimensionsCm": "3.0 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "No Lighting (Pure Art)",
+          "price": 3449,
+          "mrp": 6799,
+          "sku": "AG-SSSSSS-2",
+          "inStock": true,
+          "stockCount": 60,
+          "_id": "6b0d66e9995a4c55f8ed0a78"
+        },
+        {
+          "id": "size-3",
+          "size": "24 x 36 inches",
+          "dimensionsCm": "6.0 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "No Lighting (Pure Art)",
+          "price": 5173,
+          "mrp": 9998,
+          "sku": "AG-SSSSSS-3",
+          "inStock": true,
+          "stockCount": 30,
+          "_id": "6b0d66e9995a4c55f8ed0a79"
+        },
+        {
+          "id": "size-4",
+          "size": "30 x 48 inches (Grand Wall Size)",
+          "dimensionsCm": "10.0 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "No Lighting (Pure Art)",
+          "price": 7747,
+          "mrp": 14997,
+          "sku": "AG-SSSSSS-4",
+          "inStock": true,
+          "stockCount": 15,
+          "_id": "6b0d66e9995a4c55f8ed0a7a"
+        }
+      ],
+      "square": [
+        {
+          "id": "size-1",
+          "size": "12 x 18 inches",
+          "dimensionsCm": "1.5 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "No Lighting (Pure Art)",
+          "price": 2499,
+          "mrp": 4999,
+          "sku": "AG-SSSSSS-1",
+          "inStock": true,
+          "stockCount": 45,
+          "_id": "6b0d66e9995a4c55f8ed0a73"
+        },
+        {
+          "id": "size-2",
+          "size": "18 x 24 inches",
+          "dimensionsCm": "3.0 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "No Lighting (Pure Art)",
+          "price": 3449,
+          "mrp": 6799,
+          "sku": "AG-SSSSSS-2",
+          "inStock": true,
+          "stockCount": 60,
+          "_id": "6b0d66e9995a4c55f8ed0a74"
+        },
+        {
+          "id": "size-3",
+          "size": "24 x 36 inches",
+          "dimensionsCm": "6.0 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "No Lighting (Pure Art)",
+          "price": 5173,
+          "mrp": 9998,
+          "sku": "AG-SSSSSS-3",
+          "inStock": true,
+          "stockCount": 30,
+          "_id": "6b0d66e9995a4c55f8ed0a75"
+        },
+        {
+          "id": "size-4",
+          "size": "30 x 48 inches (Grand Wall Size)",
+          "dimensionsCm": "10.0 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "No Lighting (Pure Art)",
+          "price": 7747,
+          "mrp": 14997,
+          "sku": "AG-SSSSSS-4",
+          "inStock": true,
+          "stockCount": 15,
+          "_id": "6b0d66e9995a4c55f8ed0a76"
+        }
+      ]
+    },
+    "rating": 0,
+    "reviewCount": 0,
+    "reviews": [],
+    "shape": "portrait",
+    "shippingHighlights": [
+      "Safe multi-layer packaging standard",
+      "Zero transit damage guarantee"
+    ],
+    "shortDescription": "ggggggggggggggggggggggggggggg",
+    "slug": "ssssssssssssss",
+    "specifications": [
+      {
+        "label": "Art Material",
+        "value": "Premium Acrylic with CNC Beveled Edges",
+        "_id": "6b0d66e9995a4c55f8ed0a7f"
+      },
+      {
+        "label": "Lighting Technology",
+        "value": "Non-Lit Museum Art",
+        "_id": "6b0d66e9995a4c55f8ed0a80"
+      }
+    ],
+    "subtitle": "Handcrafted Museum Grade Cast Acrylic",
+    "tags": [
+      "Acrylic Photo Frame",
+      "Hyderabad",
+      "Wall Decor"
+    ],
+    "title": "ssssssssssssss",
+    "updatedAt": "2026-11-30T12:07:05.251Z",
+    "variants": [
+      {
+        "id": "size-1",
+        "size": "12 x 18 inches",
+        "dimensionsCm": "1.5 sq.ft",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "No Lighting (Pure Art)",
+        "price": 2499,
+        "mrp": 4999,
+        "sku": "AG-SSSSSS-1",
+        "inStock": true,
+        "stockCount": 45,
+        "_id": "6b0d66e9995a4c55f8ed0a6e"
+      },
+      {
+        "id": "size-2",
+        "size": "18 x 24 inches",
+        "dimensionsCm": "3.0 sq.ft",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "No Lighting (Pure Art)",
+        "price": 3449,
+        "mrp": 6799,
+        "sku": "AG-SSSSSS-2",
+        "inStock": true,
+        "stockCount": 60,
+        "_id": "6b0d66e9995a4c55f8ed0a6f"
+      },
+      {
+        "id": "size-3",
+        "size": "24 x 36 inches",
+        "dimensionsCm": "6.0 sq.ft",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "No Lighting (Pure Art)",
+        "price": 5173,
+        "mrp": 9998,
+        "sku": "AG-SSSSSS-3",
+        "inStock": true,
+        "stockCount": 30,
+        "_id": "6b0d66e9995a4c55f8ed0a70"
+      },
+      {
+        "id": "size-4",
+        "size": "30 x 48 inches (Grand Wall Size)",
+        "dimensionsCm": "10.0 sq.ft",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "No Lighting (Pure Art)",
+        "price": 7747,
+        "mrp": 14997,
+        "sku": "AG-SSSSSS-4",
+        "inStock": true,
+        "stockCount": 15,
+        "_id": "6b0d66e9995a4c55f8ed0a71"
+      }
+    ]
+  },
+  {
     "slug": "custom-led-backlit-acrylic-photo-frame",
     "artStyle": "Custom Photo Frames",
     "baseMrp": 2499,
