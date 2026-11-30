@@ -1,6 +1,12 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { verifyRazorpaySignature } from '@/lib/razorpay';
 import { updateOrderPayment, getOrderById } from '@/lib/store';
+import { connectToDatabase } from '@/lib/db/mongodb';
+import { OrderModel } from '@/lib/db/models/Order';
+import { sendAdminOrderNotificationEmail } from '@/lib/email';
+import { Order } from '@/types';
+
+export const dynamic = 'force-dynamic';
 
 export async function POST(req: NextRequest) {
   try {
@@ -34,8 +40,8 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    // Update order status in store
-    const updatedOrder = updateOrderPayment(orderId, {
+    // 1. Update order status in memory store & persisted json
+    let updatedOrder = updateOrderPayment(orderId, {
       paymentStatus: 'Paid',
       paymentMethod: 'Razorpay',
       razorpayPaymentId,
@@ -43,12 +49,55 @@ export async function POST(req: NextRequest) {
       orderStatus: 'Confirmed',
     });
 
+    // 2. Explicitly commit to MongoDB Atlas so it appears in the Admin Dashboard instantly
+    try {
+      const conn = await connectToDatabase();
+      if (conn) {
+        const updateFields: any = {
+          paymentStatus: 'Paid',
+          paymentMethod: 'Razorpay',
+          razorpayPaymentId,
+          orderStatus: 'Confirmed',
+          updatedAt: new Date().toISOString(),
+        };
+        if (razorpayOrderId) updateFields.razorpayOrderId = razorpayOrderId;
+
+        const dbDoc = await OrderModel.findOneAndUpdate(
+          { $or: [{ orderId }, { id: orderId }] },
+          { $set: updateFields },
+          { new: true }
+        ).lean();
+
+        if (dbDoc && !updatedOrder) {
+          const { _id, __v, ...rest } = dbDoc as any;
+          updatedOrder = { ...rest, id: rest.orderId || rest.id || String(_id) } as Order;
+        }
+      }
+    } catch (dbErr) {
+      console.warn('MongoDB direct payment confirmation notice:', dbErr);
+    }
+
+    if (!updatedOrder) {
+      updatedOrder = getOrderById(orderId);
+    }
+
+    // 3. Dispatch Email Notification to Admin with Customer & Order Details
+    let emailResult = null;
+    if (updatedOrder) {
+      try {
+        emailResult = await sendAdminOrderNotificationEmail(updatedOrder);
+      } catch (mailErr: any) {
+        console.error('Failed to dispatch order notification email:', mailErr);
+      }
+    }
+
     return NextResponse.json(
       {
         success: true,
         verified: true,
         orderId,
         order: updatedOrder || undefined,
+        emailNotification: emailResult,
       },
       { status: 200 }
     );

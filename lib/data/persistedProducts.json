@@ -528,7 +528,7 @@
       "LED Photo Frame",
       "Backlit Acrylic",
       "Custom Frame",
-      "Copper Rose Gold Border",
+      "Rose Gold Border",
       "Night Light"
     ],
     "title": "Custom LED Backlit Night-Glow Acrylic Photo Frame",
@@ -583,7 +583,7 @@
   {
     "slug": "enchanted-liquid-gold-glitter-acrylic-photo-frame",
     "title": "Premium Glitter Photo Frames",
-    "subtitle": "Make your favourite memories shine with Premium Glitter Photo Frames from Abhi’s Gifts.",
+    "subtitle": "Handcrafted Museum Grade Cast Acrylic",
     "shortDescription": "Specially crafted using high-quality photo paper, a separate glitter sheet lamination and a sturdy MDF backing for a beautiful and attractive finish.",
     "description": "Make your favourite memories shine with Premium Glitter Photo Frames from Abhi’s Gifts.\n\nOur Glitter Frames are specially crafted using high-quality photo paper, a separate glitter sheet lamination and a sturdy MDF backing for a beautiful and attractive finish.\n\nProduct Features:\n• High-Quality Photo Paper Printing\n• Separate Glitter Sheet Lamination\n• Attractive Colourful Glitter Effect\n• Strong MDF Back Support\n• Premium Moulding Frame Finish\n• Multiple Sizes Available\n• Carefully Prepared for Safe Delivery\n\nManufacturing Process:\n1. Customer photos are printed on photo paper.\n2. A separate glitter sheet is laminated over the printed photo.\n3. The laminated photo is pasted onto an MDF backing sheet.\n4. The finished product is fitted into an available frame moulding.\n\nSpecial Combo Offer:\n2 Glitter Frames – ₹999\n\nPerfect for:\n• Birthday Gifts\n• Anniversary Gifts\n• Wedding Memories\n• Couple Photos\n• Family Photos\n• Home Decoration\n\nMoulding Note: Frames are finished using the moulding designs currently available at Abhi’s Gifts.\n\nAbhi’s Gifts – Frame Your Memories.",
     "categorySlug": "glitter-photo-frames",
@@ -613,16 +613,16 @@
     "isBestseller": true,
     "isNewArrival": true,
     "hasLedBacklight": false,
-    "basePrice": 999,
-    "baseMrp": 1999,
-    "discountPercentage": 50,
+    "basePrice": 1299,
+    "baseMrp": 2499,
+    "discountPercentage": 48,
     "rating": 4.9,
     "reviewCount": 48,
     "variants": [
       {
         "id": "var-glit-1",
         "size": "6 x 8 inches",
-        "dimensionsCm": "15 x 20 cm",
+        "dimensionsCm": "0.3 sq.ft",
         "finish": "Acrylic Ultra-Gloss",
         "lighting": "No Lighting (Pure Art)",
         "price": 1299,
@@ -630,12 +630,12 @@
         "sku": "AG-ENCHAN-1",
         "inStock": true,
         "stockCount": 45,
-        "_id": "6b01bf9d9c693ef07d9d0520"
+        "_id": "6b0a9d8f437e334ed0b54680"
       },
       {
         "id": "var-glit-2",
         "size": "8 x 10 inches",
-        "dimensionsCm": "20 x 25 cm",
+        "dimensionsCm": "0.6 sq.ft",
         "finish": "Acrylic Ultra-Gloss",
         "lighting": "No Lighting (Pure Art)",
         "price": 1699,
@@ -643,12 +643,12 @@
         "sku": "AG-ENCHAN-2",
         "inStock": true,
         "stockCount": 50,
-        "_id": "6b01bf9d9c693ef07d9d0521"
+        "_id": "6b0a9d8f437e334ed0b54681"
       },
       {
         "id": "var-glit-3",
         "size": "10 x 12 inches",
-        "dimensionsCm": "25 x 30 cm",
+        "dimensionsCm": "0.8 sq.ft",
         "finish": "Acrylic Ultra-Gloss",
         "lighting": "No Lighting (Pure Art)",
         "price": 2199,
@@ -656,12 +656,12 @@
         "sku": "AG-ENCHAN-3",
         "inStock": true,
         "stockCount": 35,
-        "_id": "6b01bf9d9c693ef07d9d0522"
+        "_id": "6b0a9d8f437e334ed0b54682"
       },
       {
         "id": "var-glit-4",
         "size": "12 x 18 inches",
-        "dimensionsCm": "30 x 45 cm",
+        "dimensionsCm": "1.5 sq.ft",
         "finish": "Acrylic Ultra-Gloss",
         "lighting": "No Lighting (Pure Art)",
         "price": 2999,
@@ -669,51 +669,32 @@
         "sku": "AG-ENCHAN-4",
         "inStock": true,
         "stockCount": 25,
-        "_id": "6b01bf9d9c693ef07d9d0523"
+        "_id": "6b0a9d8f437e334ed0b54683"
       }
     ],
     "specifications": [
       {
-        "label": "Print Medium",
-        "value": "High-Quality Photo Paper Printing"
+        "label": "Art Material",
+        "value": "Premium Acrylic with CNC Beveled Edges",
+        "_id": "6b0a9d8f437e334ed0b546a9"
       },
       {
-        "label": "Lamination",
-        "value": "Separate Glitter Sheet Lamination"
-      },
-      {
-        "label": "Glitter Effect",
-        "value": "Attractive Colourful Glitter Effect"
-      },
-      {
-        "label": "Back Support",
-        "value": "Strong MDF Back Support"
-      },
-      {
-        "label": "Frame Finish",
-        "value": "Premium Moulding Frame Finish"
-      },
-      {
-        "label": "Special Combo Offer",
-        "value": "2 Glitter Frames – ₹999"
-      },
-      {
-        "label": "Perfect For",
-        "value": "Birthday Gifts, Anniversary Gifts, Wedding Memories, Couple Photos, Family Photos, Home Decoration"
+        "label": "Lighting Technology",
+        "value": "Non-Lit Museum Art",
+        "_id": "6b0a9d8f437e334ed0b546aa"
       }
     ],
     "materialAndCare": [
-      "High-quality photo paper with separate glitter sheet lamination.",
-      "Sturdy MDF backing fitted with premium frame moulding.",
-      "Clean gently with a dry, soft microfiber cloth."
+      "Clean gently with dry microfiber cloth",
+      "Keep away from abrasive chemical cleaners"
     ],
     "shippingHighlights": [
-      "Carefully prepared and padded for safe delivery across India",
-      "Finished using moulding designs currently available at Abhi’s Gifts"
+      "Safe multi-layer packaging standard",
+      "Zero transit damage guarantee"
     ],
     "reviews": [],
     "createdAt": "2026-11-01T00:00:00.000Z",
-    "updatedAt": "2026-11-27T08:17:24.758Z",
+    "updatedAt": "2026-11-28T09:23:27.525Z",
     "models": [
       {
         "id": "M-18",
@@ -1021,7 +1002,7 @@
         {
           "id": "var-glit-1",
           "size": "6 x 8 inches",
-          "dimensionsCm": "15 x 20 cm",
+          "dimensionsCm": "0.3 sq.ft",
           "finish": "Acrylic Ultra-Gloss",
           "lighting": "No Lighting (Pure Art)",
           "price": 1299,
@@ -1029,12 +1010,12 @@
           "sku": "AG-ENCHAN-1",
           "inStock": true,
           "stockCount": 45,
-          "_id": "6b01bf9d9c693ef07d9d0545"
+          "_id": "6b0a9d8f437e334ed0b546a5"
         },
         {
           "id": "var-glit-2",
           "size": "8 x 10 inches",
-          "dimensionsCm": "20 x 25 cm",
+          "dimensionsCm": "0.6 sq.ft",
           "finish": "Acrylic Ultra-Gloss",
           "lighting": "No Lighting (Pure Art)",
           "price": 1699,
@@ -1042,12 +1023,12 @@
           "sku": "AG-ENCHAN-2",
           "inStock": true,
           "stockCount": 50,
-          "_id": "6b01bf9d9c693ef07d9d0546"
+          "_id": "6b0a9d8f437e334ed0b546a6"
         },
         {
           "id": "var-glit-3",
           "size": "10 x 12 inches",
-          "dimensionsCm": "25 x 30 cm",
+          "dimensionsCm": "0.8 sq.ft",
           "finish": "Acrylic Ultra-Gloss",
           "lighting": "No Lighting (Pure Art)",
           "price": 2199,
@@ -1055,12 +1036,12 @@
           "sku": "AG-ENCHAN-3",
           "inStock": true,
           "stockCount": 35,
-          "_id": "6b01bf9d9c693ef07d9d0547"
+          "_id": "6b0a9d8f437e334ed0b546a7"
         },
         {
           "id": "var-glit-4",
           "size": "12 x 18 inches",
-          "dimensionsCm": "30 x 45 cm",
+          "dimensionsCm": "1.5 sq.ft",
           "finish": "Acrylic Ultra-Gloss",
           "lighting": "No Lighting (Pure Art)",
           "price": 2999,
@@ -1068,14 +1049,14 @@
           "sku": "AG-ENCHAN-4",
           "inStock": true,
           "stockCount": 25,
-          "_id": "6b01bf9d9c693ef07d9d0548"
+          "_id": "6b0a9d8f437e334ed0b546a8"
         }
       ],
       "landscape": [
         {
           "id": "var-glit-1",
           "size": "6 x 8 inches",
-          "dimensionsCm": "15 x 20 cm",
+          "dimensionsCm": "0.3 sq.ft",
           "finish": "Acrylic Ultra-Gloss",
           "lighting": "No Lighting (Pure Art)",
           "price": 1299,
@@ -1083,12 +1064,12 @@
           "sku": "AG-ENCHAN-1",
           "inStock": true,
           "stockCount": 45,
-          "_id": "6b01bf9d9c693ef07d9d0541"
+          "_id": "6b0a9d8f437e334ed0b546a1"
         },
         {
           "id": "var-glit-2",
           "size": "8 x 10 inches",
-          "dimensionsCm": "20 x 25 cm",
+          "dimensionsCm": "0.6 sq.ft",
           "finish": "Acrylic Ultra-Gloss",
           "lighting": "No Lighting (Pure Art)",
           "price": 1699,
@@ -1096,12 +1077,12 @@
           "sku": "AG-ENCHAN-2",
           "inStock": true,
           "stockCount": 50,
-          "_id": "6b01bf9d9c693ef07d9d0542"
+          "_id": "6b0a9d8f437e334ed0b546a2"
         },
         {
           "id": "var-glit-3",
           "size": "10 x 12 inches",
-          "dimensionsCm": "25 x 30 cm",
+          "dimensionsCm": "0.8 sq.ft",
           "finish": "Acrylic Ultra-Gloss",
           "lighting": "No Lighting (Pure Art)",
           "price": 2199,
@@ -1109,12 +1090,12 @@
           "sku": "AG-ENCHAN-3",
           "inStock": true,
           "stockCount": 35,
-          "_id": "6b01bf9d9c693ef07d9d0543"
+          "_id": "6b0a9d8f437e334ed0b546a3"
         },
         {
           "id": "var-glit-4",
           "size": "12 x 18 inches",
-          "dimensionsCm": "30 x 45 cm",
+          "dimensionsCm": "1.5 sq.ft",
           "finish": "Acrylic Ultra-Gloss",
           "lighting": "No Lighting (Pure Art)",
           "price": 2999,
@@ -1122,14 +1103,14 @@
           "sku": "AG-ENCHAN-4",
           "inStock": true,
           "stockCount": 25,
-          "_id": "6b01bf9d9c693ef07d9d0544"
+          "_id": "6b0a9d8f437e334ed0b546a4"
         }
       ],
       "square": [
         {
           "id": "var-glit-1",
           "size": "6 x 8 inches",
-          "dimensionsCm": "15 x 20 cm",
+          "dimensionsCm": "0.3 sq.ft",
           "finish": "Acrylic Ultra-Gloss",
           "lighting": "No Lighting (Pure Art)",
           "price": 1299,
@@ -1137,12 +1118,12 @@
           "sku": "AG-ENCHAN-1",
           "inStock": true,
           "stockCount": 45,
-          "_id": "6b01bf9d9c693ef07d9d053d"
+          "_id": "6b0a9d8f437e334ed0b5469d"
         },
         {
           "id": "var-glit-2",
           "size": "8 x 10 inches",
-          "dimensionsCm": "20 x 25 cm",
+          "dimensionsCm": "0.6 sq.ft",
           "finish": "Acrylic Ultra-Gloss",
           "lighting": "No Lighting (Pure Art)",
           "price": 1699,
@@ -1150,12 +1131,12 @@
           "sku": "AG-ENCHAN-2",
           "inStock": true,
           "stockCount": 50,
-          "_id": "6b01bf9d9c693ef07d9d053e"
+          "_id": "6b0a9d8f437e334ed0b5469e"
         },
         {
           "id": "var-glit-3",
           "size": "10 x 12 inches",
-          "dimensionsCm": "25 x 30 cm",
+          "dimensionsCm": "0.8 sq.ft",
           "finish": "Acrylic Ultra-Gloss",
           "lighting": "No Lighting (Pure Art)",
           "price": 2199,
@@ -1163,12 +1144,12 @@
           "sku": "AG-ENCHAN-3",
           "inStock": true,
           "stockCount": 35,
-          "_id": "6b01bf9d9c693ef07d9d053f"
+          "_id": "6b0a9d8f437e334ed0b5469f"
         },
         {
           "id": "var-glit-4",
           "size": "12 x 18 inches",
-          "dimensionsCm": "30 x 45 cm",
+          "dimensionsCm": "1.5 sq.ft",
           "finish": "Acrylic Ultra-Gloss",
           "lighting": "No Lighting (Pure Art)",
           "price": 2999,
@@ -1176,11 +1157,16 @@
           "sku": "AG-ENCHAN-4",
           "inStock": true,
           "stockCount": 25,
-          "_id": "6b01bf9d9c693ef07d9d0540"
+          "_id": "6b0a9d8f437e334ed0b546a0"
         }
       ]
     },
-    "id": "6ae89187382113ccb9a542bc"
+    "categorySlugs": [
+      "glitter-photo-frames"
+    ],
+    "enableFrameOptions": true,
+    "id": "6ae89187382113ccb9a542bc",
+    "shape": "portrait"
   },
   {
     "slug": "motorized-360-rotating-led-cylinder-photo-lamp",
@@ -1663,123 +1649,6 @@
     "createdAt": "2026-09-05T00:00:00.000Z",
     "updatedAt": "2026-11-22T07:38:06.475Z",
     "id": "6ae89187382113ccb9a5423a"
-  },
-  {
-    "slug": "custom-personalised-photo-acrylic-wall-frame",
-    "title": "Custom Personalised High-Definition Acrylic Photo Frame",
-    "subtitle": "5MM Ultra-Gloss Crystal Clear Acrylic with Direct UV Printing",
-    "shortDescription": "Turn your wedding, family, or travel memories into crystal-clear frameless acrylic wall art.",
-    "description": "Transform your special moments into heirloom wall art. Upload your favorite high-resolution photo and let our studio print it directly onto diamond-polished crystal cast acrylic. The frameless design creates a clean, modern floating aesthetic where your memories look vibrant and lifelike from every angle.",
-    "categorySlug": "acrylic-photo-frames",
-    "categoryName": "Acrylic Photo Frames",
-    "artStyle": "Custom Photo Frames",
-    "orientation": "vertical",
-    "images": [
-      "/images/mockups/custom-personalised-photo-acrylic-wall-frame/primary-square.jpg",
-      "/images/mockups/custom-personalised-photo-acrylic-wall-frame/mockup-living-room.jpg",
-      "/images/mockups/custom-personalised-photo-acrylic-wall-frame/mockup-foyer.jpg",
-      "/images/mockups/custom-personalised-photo-acrylic-wall-frame/mockup-interior.jpg",
-      "/images/mockups/custom-personalised-photo-acrylic-wall-frame/mockup-detail.jpg",
-      "/images/mockups/custom-personalised-photo-acrylic-wall-frame/mockup-artistic.jpg"
-    ],
-    "tags": [
-      "Acrylic Photo Frame",
-      "5MM Acrylic",
-      "Custom Photo",
-      "Direct UV Printing",
-      "Wall Decor"
-    ],
-    "isFeatured": true,
-    "isBestseller": true,
-    "isNewArrival": true,
-    "hasLedBacklight": false,
-    "basePrice": 699,
-    "baseMrp": 1499,
-    "discountPercentage": 53,
-    "rating": 4.9,
-    "reviewCount": 48,
-    "variants": [
-      {
-        "id": "var-cp1",
-        "size": "8 x 12 inches",
-        "dimensionsCm": "20 x 30 cm",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "No Lighting (Pure Art)",
-        "price": 1499,
-        "mrp": 2999,
-        "sku": "AG-CUSTOM-812",
-        "inStock": true,
-        "stockCount": 150,
-        "_id": "6ae89187382113ccb9a54218"
-      },
-      {
-        "id": "var-cp2",
-        "size": "12 x 18 inches",
-        "dimensionsCm": "30 x 45 cm",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "No Lighting (Pure Art)",
-        "price": 2199,
-        "mrp": 4199,
-        "sku": "AG-CUSTOM-1218",
-        "inStock": true,
-        "stockCount": 120,
-        "_id": "6ae89187382113ccb9a54219"
-      },
-      {
-        "id": "var-cp3",
-        "size": "16 x 24 inches",
-        "dimensionsCm": "40 x 60 cm",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "No Lighting (Pure Art)",
-        "price": 3299,
-        "mrp": 5999,
-        "sku": "AG-CUSTOM-1624",
-        "inStock": true,
-        "stockCount": 90,
-        "_id": "6ae89187382113ccb9a5421a"
-      },
-      {
-        "id": "var-cp4",
-        "size": "20 x 30 inches",
-        "dimensionsCm": "50 x 75 cm",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "No Lighting (Pure Art)",
-        "price": 4499,
-        "mrp": 7999,
-        "sku": "AG-CUSTOM-2030",
-        "inStock": true,
-        "stockCount": 45,
-        "_id": "6ae89187382113ccb9a5421b"
-      }
-    ],
-    "specifications": [
-      {
-        "label": "Photo Enhancement",
-        "value": "Complimentary professional studio color correction & sharpness check",
-        "_id": "6ae89187382113ccb9a5421c"
-      },
-      {
-        "label": "Acrylic Thickness",
-        "value": "3mm / 5mm High Clarity Cast Acrylic",
-        "_id": "6ae89187382113ccb9a5421d"
-      },
-      {
-        "label": "Hanging Mount",
-        "value": "Floating standoff wall studs or concealed rear hook bracket",
-        "_id": "6ae89187382113ccb9a5421e"
-      }
-    ],
-    "materialAndCare": [
-      "Microfiber wipe",
-      "UV protected print that never yellows"
-    ],
-    "shippingHighlights": [
-      "Dispatched in 48 hours after customer preview confirmation"
-    ],
-    "reviews": [],
-    "createdAt": "2026-08-05T00:00:00.000Z",
-    "updatedAt": "2026-11-22T07:38:04.722Z",
-    "id": "6ae89187382113ccb9a54217"
   },
   {
     "slug": "tirupati-balaji-divine-led-backlit-acrylic-wall-art",

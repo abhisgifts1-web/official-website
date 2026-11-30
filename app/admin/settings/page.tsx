@@ -57,6 +57,32 @@ export default function AdminSettingsPage() {
   const [toggling, setToggling] = useState(false);
   const [savedMessage, setSavedMessage] = useState<string | null>(null);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
+  const [testingEmail, setTestingEmail] = useState(false);
+  const [testEmailResult, setTestEmailResult] = useState<{ success: boolean; message: string } | null>(null);
+
+  const handleTestEmail = async () => {
+    setTestingEmail(true);
+    setTestEmailResult(null);
+    try {
+      const res = await fetch('/api/admin/test-email', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: settings.supportEmail || 'admin@abhigifts.com' }),
+      });
+      const data = await res.json();
+      setTestEmailResult({
+        success: data.success && data.delivered,
+        message: data.message || (data.success ? 'Email dispatched successfully!' : 'Email test failed.'),
+      });
+    } catch (err: any) {
+      setTestEmailResult({
+        success: false,
+        message: err.message || 'Network error while testing email.',
+      });
+    } finally {
+      setTestingEmail(false);
+    }
+  };
 
   useEffect(() => {
     fetch(`/api/settings?t=${Date.now()}`, { cache: 'no-store' })
@@ -689,6 +715,102 @@ export default function AdminSettingsPage() {
                 onChange={(e) => setSettings({ ...settings, businessAddress: e.target.value })}
                 className="w-full px-3.5 py-2.5 bg-stone-50 border border-stone-300 rounded-xl outline-none focus:border-amber-500 text-stone-900"
               />
+            </div>
+          </div>
+
+          {/* ======================================================== */}
+          {/* SECTION 3: AUTOMATED ADMIN ORDER NOTIFICATIONS VIA EMAIL  */}
+          {/* ======================================================== */}
+          <div className="bg-white p-6 sm:p-8 rounded-3xl border border-stone-200 shadow-sm space-y-5">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-stone-150 pb-3">
+              <div className="space-y-1">
+                <div className="flex items-center gap-2">
+                  <Mail className="w-5 h-5 text-amber-600" />
+                  <h3 className="font-serif font-bold text-lg text-stone-900">
+                    Automated Admin Order Alert Emails
+                  </h3>
+                  <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-300">
+                    Active
+                  </span>
+                </div>
+                <p className="text-xs text-stone-500">
+                  Whenever a customer places an order and finishes payment, an immediate alert email with all customer contact details, delivery address, ordered frames, and photo links is sent to admin.
+                </p>
+              </div>
+
+              <button
+                type="button"
+                onClick={handleTestEmail}
+                disabled={testingEmail}
+                className="px-4 py-2 bg-stone-900 hover:bg-stone-800 disabled:opacity-50 text-[#FEE815] font-bold text-xs rounded-xl shadow-xs flex items-center justify-center gap-2 cursor-pointer transition-all self-start sm:self-auto shrink-0"
+              >
+                {testingEmail ? (
+                  <>
+                    <Loader2 className="w-3.5 h-3.5 animate-spin" />
+                    <span>Sending Test...</span>
+                  </>
+                ) : (
+                  <>
+                    <Zap className="w-3.5 h-3.5" />
+                    <span>Send Test Email</span>
+                  </>
+                )}
+              </button>
+            </div>
+
+            {testEmailResult && (
+              <div
+                className={`p-3.5 rounded-xl text-xs flex items-start gap-2.5 ${
+                  testEmailResult.success
+                    ? 'bg-emerald-50 text-emerald-800 border border-emerald-200'
+                    : 'bg-amber-50 text-amber-900 border border-amber-200'
+                }`}
+              >
+                {testEmailResult.success ? (
+                  <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                ) : (
+                  <AlertCircle className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
+                )}
+                <div className="space-y-0.5">
+                  <span className="font-bold">{testEmailResult.success ? 'Success!' : 'Email Notice'}</span>
+                  <p className="text-[11px] leading-relaxed">{testEmailResult.message}</p>
+                </div>
+              </div>
+            )}
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-1">
+              <div className="p-4 rounded-2xl bg-stone-50 border border-stone-200 space-y-2">
+                <span className="text-[11px] font-bold text-stone-700 uppercase tracking-wider block">
+                  Configured Notification Recipient
+                </span>
+                <div className="flex items-center gap-2 text-stone-900 font-mono text-xs font-semibold bg-white p-2.5 rounded-xl border border-stone-200">
+                  <Mail className="w-4 h-4 text-amber-600 shrink-0" />
+                  <span className="truncate">{settings.supportEmail || 'admin@abhigifts.com'}</span>
+                </div>
+                <span className="text-[10.5px] text-stone-500 block leading-tight">
+                  Configured in store settings above or override with <code className="bg-stone-200/80 px-1 py-0.5 rounded text-[10px]">ADMIN_NOTIFICATION_EMAIL</code> in <code className="bg-stone-200/80 px-1 py-0.5 rounded text-[10px]">.env.local</code>.
+                </span>
+              </div>
+
+              <div className="p-4 rounded-2xl bg-stone-50 border border-stone-200 space-y-2">
+                <span className="text-[11px] font-bold text-stone-700 uppercase tracking-wider block">
+                  Order Storage &amp; Sync Status
+                </span>
+                <div className="space-y-1.5 text-xs text-stone-700">
+                  <div className="flex items-center gap-1.5 text-emerald-700 font-semibold">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
+                    <span>Real-time Admin Dashboard Order Sync</span>
+                  </div>
+                  <div className="flex items-center gap-1.5 text-emerald-700 font-semibold">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
+                    <span>Direct MongoDB Database Commitment</span>
+                  </div>
+                  <div className="flex items-center gap-1.5 text-emerald-700 font-semibold">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
+                    <span>Automatic Customer Details &amp; Uploaded Photo Links</span>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
 

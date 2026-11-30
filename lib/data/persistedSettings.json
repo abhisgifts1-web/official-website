@@ -18,10 +18,10 @@
   "promotionalOffer": {
     "isActive": false,
     "tag": "Direct Hyderabad Workshop Special",
-    "title": "Flat 50% OFF on Handcrafted Acrylic Photo Frames",
-    "highlightedText": "50% OFF",
+    "title": "Flat 5% OFF on Handcrafted Acrylic Photo Frames",
+    "highlightedText": "5% OFF",
     "description": "Transform your cherished portraits, wedding memories, and divine deity art into museum-grade 5MM cast crystal acrylic. Includes complimentary 1:1 WhatsApp digital proof approval before printing.",
-    "discountBadge": "50% OFF",
+    "discountBadge": "5% OFF",
     "productTitle": "Custom LED Backlit Acrylic Photo Frame",
     "productCategory": "Signature LED Series",
     "price": "₹2,499",
@@ -29,7 +29,7 @@
     "buttonText": "Shop All Offers Now",
     "buttonLink": "/shop",
     "whatsappCtaText": "Claim Offer on WhatsApp",
-    "whatsappMessage": "Hello Abhi's Gifts, I saw the Flat 50% Festive Promotion on your website and would like to order a custom acrylic photo frame!",
+    "whatsappMessage": "Hello Abhi's Gifts, I saw the Flat 5% Festive Promotion on your website and would like to order a custom acrylic photo frame!",
     "imageUrl": "/images/mockups/custom-led-backlit-acrylic-photo-frame/primary-square.jpg",
     "features": [
       "Free WhatsApp Proof",
@@ -42,7 +42,7 @@
     "gold": {
       "name": "Copper Rose Gold",
       "inStock": true,
-      "stockCount": 100
+      "stockCount": 10000
     },
     "black": {
       "name": "Black",
@@ -51,11 +51,46 @@
     },
     "categoryVisibility": {
       "acrylic-photo-frames": true,
-      "personalized-gifts": false,
-      "360-rotating-photo-lamps": false
+      "led-acrylic-photo-frames": true,
+      "glitter-photo-frames": false,
+      "360-rotating-photo-lamps": false,
+      "god-photo-frames": true,
+      "family-baby-frames": true,
+      "couple-wedding-frames": true,
+      "personalized-gifts": false
     },
     "categoryConfigs": {
       "acrylic-photo-frames": {
+        "enabled": true,
+        "showGold": true,
+        "showBlack": true
+      },
+      "led-acrylic-photo-frames": {
+        "enabled": true,
+        "showGold": true,
+        "showBlack": true
+      },
+      "glitter-photo-frames": {
+        "enabled": false,
+        "showGold": false,
+        "showBlack": false
+      },
+      "360-rotating-photo-lamps": {
+        "showGold": true,
+        "showBlack": true,
+        "enabled": false
+      },
+      "god-photo-frames": {
+        "enabled": true,
+        "showGold": true,
+        "showBlack": true
+      },
+      "family-baby-frames": {
+        "enabled": true,
+        "showGold": true,
+        "showBlack": true
+      },
+      "couple-wedding-frames": {
         "enabled": true,
         "showGold": true,
         "showBlack": true
@@ -64,14 +99,9 @@
         "showGold": true,
         "showBlack": true,
         "enabled": false
-      },
-      "360-rotating-photo-lamps": {
-        "showGold": true,
-        "showBlack": true,
-        "enabled": false
       }
     }
   },
   "createdAt": "2026-11-22T18:52:03.264Z",
-  "updatedAt": "2026-11-24T10:23:45.083Z"
+  "updatedAt": "2026-11-30T08:09:55.626Z"
 }

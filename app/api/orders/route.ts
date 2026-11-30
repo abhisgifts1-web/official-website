@@ -5,6 +5,7 @@ import { connectToDatabase } from '@/lib/db/mongodb';
 import { OrderModel } from '@/lib/db/models/Order';
 import { Order } from '@/types';
 import { calculateCustomDimensions } from '@/lib/utils/customSize';
+import { sendAdminOrderNotificationEmail } from '@/lib/email';
 
 export const dynamic = 'force-dynamic';
 
@@ -280,6 +281,14 @@ export async function POST(req: NextRequest) {
         orderId: createdOrder.id,
         discountAmount,
       });
+    }
+
+    if (isPaid) {
+      try {
+        await sendAdminOrderNotificationEmail(createdOrder);
+      } catch (mailErr) {
+        console.warn('Order notification email notice:', mailErr);
+      }
     }
 
     return NextResponse.json({ success: true, order: createdOrder }, { status: 201 });
