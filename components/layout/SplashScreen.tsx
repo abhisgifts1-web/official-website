@@ -24,7 +24,7 @@ export default function SplashScreen() {
     setTimeout(() => {
       setIsVisible(false);
       document.body.style.overflow = '';
-    }, 600); // 600ms exit fade & scale
+    }, 350); // Snappy exit fade & scale
   }, []);
 
   useEffect(() => {
@@ -49,7 +49,7 @@ export default function SplashScreen() {
 
     // Loading progress simulation
     const startTime = Date.now();
-    const duration = 2100; // 2.1 seconds total display time
+    const duration = 900; // Reduced to 0.9s for a snappy, fast experience
 
     const interval = setInterval(() => {
       const elapsed = Date.now() - startTime;
@@ -64,9 +64,9 @@ export default function SplashScreen() {
 
       if (currentProgress >= 100) {
         clearInterval(interval);
-        setTimeout(dismissSplash, 250);
+        setTimeout(dismissSplash, 100);
       }
-    }, 35);
+    }, 16);
 
     return () => {
       clearInterval(interval);
@@ -83,7 +83,7 @@ export default function SplashScreen() {
       aria-label="Loading Abhi's Gifts"
       role="dialog"
       aria-modal="true"
-      className={`fixed inset-0 z-[99999] flex flex-col items-center justify-center overflow-hidden bg-[#0a0a0c] text-white select-none transition-all duration-700 ease-out ${
+      className={`fixed inset-0 z-[99999] flex flex-col items-center justify-center overflow-hidden bg-[#0a0a0c] text-white select-none transition-all duration-350 ease-out ${
         isExiting ? 'opacity-0 scale-105 pointer-events-none' : 'opacity-100 scale-100'
       }`}
     >

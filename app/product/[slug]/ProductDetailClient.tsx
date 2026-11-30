@@ -1097,7 +1097,7 @@ export default function ProductDetailClient({ product, relatedProducts }: Props)
       return;
     }
     const frameLabel = isLedFrame
-      ? 'Rose Gold Aluminium Side Frame (Wall Plugs & Screws Included)'
+      ? 'Copper Rose Gold Aluminium Side Frame (Wall Plugs & Screws Included)'
       : isGlitterFrame
       ? 'Glitter Acrylic Block'
       : isAcrylicFrame
@@ -1148,7 +1148,7 @@ export default function ProductDetailClient({ product, relatedProducts }: Props)
       return;
     }
     const frameLabel = isLedFrame
-      ? 'Rose Gold Aluminium Side Frame (Wall Plugs & Screws Included)'
+      ? 'Copper Rose Gold Aluminium Side Frame (Wall Plugs & Screws Included)'
       : isGlitterFrame
       ? 'Glitter Acrylic Block'
       : isAcrylicFrame

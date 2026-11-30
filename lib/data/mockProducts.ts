@@ -125,7 +125,7 @@ export const INITIAL_PRODUCTS: Product[] = [
   {
     "slug": "custom-led-backlit-acrylic-photo-frame",
     "title": "Custom LED Backlit Night-Glow Acrylic Photo Frame",
-    "subtitle": "Cool White LED Halo Glow & Rose Gold Aluminium Side Frame",
+    "subtitle": "Cool White LED Halo Glow & Copper Rose Gold Aluminium Side Frame",
     "shortDescription": "Turn your cherished memory into a lighted nocturnal work of art with our warm perimeter LED glow frame.",
     "description": "A magical gift for anniversaries, birthdays, and milestones. Your uploaded photo is printed on optical grade acrylic and illuminated from behind with precision LED diodes. At night, it casts a soothing, romantic ambient light that illuminates your memories with warmth and clarity.",
     "categorySlug": "led-acrylic-photo-frames",
@@ -144,7 +144,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       "LED Photo Frame",
       "Backlit Acrylic",
       "Custom Frame",
-      "Rose Gold Border",
+      "Copper Rose Gold Border",
       "Night Light"
     ],
     "isFeatured": true,

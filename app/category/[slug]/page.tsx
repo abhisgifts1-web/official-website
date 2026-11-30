@@ -80,7 +80,7 @@ const LOCAL_SEO_CATEGORY_OVERRIDES: Record<string, { title: string; description:
   },
   'custom-led-photo-frames': {
     title: "LED Photo Frames in Hyderabad | Cool White LED Halo Frames — Abhi's Gifts",
-    description: 'Discover premium LED photo frames in Hyderabad and Dilsukhnagar. Imported clear virgin cast acrylic, direct UV printing, Rose Gold aluminium side frame, and elegant Cool White halo glow with external power adapter included.',
+    description: 'Discover premium LED photo frames in Hyderabad and Dilsukhnagar. Imported clear virgin cast acrylic, direct UV printing, Copper Rose Gold Aluminium Side Frame, and elegant Cool White halo glow with external power adapter included.',
     h1: 'Custom LED Photo Frames in Hyderabad',
   },
   'personalized-family-photo-frames': {
@@ -100,7 +100,7 @@ const LOCAL_SEO_CATEGORY_OVERRIDES: Record<string, { title: string; description:
   },
   'led-backlit-wall-art': {
     title: "LED Acrylic Frames Hyderabad | Cool White Halo Illuminated Wall Art — Abhi's Gifts",
-    description: 'Shop luxury LED acrylic frames in Hyderabad. Imported Clear Virgin Cast Acrylic, Direct UV Printing, Rose Gold Aluminium Side Frame, and Cool White LED Halo Glow. External power adapter included.',
+    description: 'Shop luxury LED acrylic frames in Hyderabad. Imported Clear Virgin Cast Acrylic, Direct UV Printing, Copper Rose Gold Aluminium Side Frame, and Cool White LED Halo Glow. External power adapter included.',
     h1: 'LED Acrylic Frames & Backlit Art in Hyderabad',
   },
   
@@ -241,7 +241,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
             <div className="pt-2 flex flex-wrap gap-2 text-[11px]">
               <span className="px-2.5 py-1 rounded-lg bg-stone-900/90 border border-stone-700 text-stone-200">✓ Imported Virgin Cast Acrylic</span>
               <span className="px-2.5 py-1 rounded-lg bg-stone-900/90 border border-stone-700 text-stone-200">✓ Direct UV Printing</span>
-              <span className="px-2.5 py-1 rounded-lg bg-stone-900/90 border border-stone-700 text-stone-200">✓ Rose Gold Aluminium Side Frame</span>
+              <span className="px-2.5 py-1 rounded-lg bg-stone-900/90 border border-stone-700 text-stone-200">✓ Copper Rose Gold Aluminium Side Frame</span>
               <span className="px-2.5 py-1 rounded-lg bg-stone-900/90 border border-stone-700 text-stone-200">✓ Cool White LED Halo Glow</span>
               <span className="px-2.5 py-1 rounded-lg bg-stone-900/90 border border-stone-700 text-stone-200">✓ External Power Adapter Included</span>
               <span className="px-2.5 py-1 rounded-lg bg-stone-900/90 border border-stone-700 text-stone-200">✓ Wall Plugs &amp; Screws Included</span>

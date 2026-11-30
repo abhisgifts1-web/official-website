@@ -6,13 +6,13 @@ import { getAllProducts } from '@/lib/store';
 export const metadata: Metadata = {
   title: "LED Photo Frames in Hyderabad | Cool White LED Halo Frames — Abhi's Gifts",
   description:
-    'Best LED photo frames in Hyderabad. Imported clear virgin cast acrylic, advanced direct UV printing, Rose Gold aluminium side frame, and elegant Cool White halo glow with external power adapter included.',
+    'Best LED photo frames in Hyderabad. Imported clear virgin cast acrylic, advanced direct UV printing, Copper Rose Gold aluminium side frame, and elegant Cool White halo glow with external power adapter included.',
   alternates: {
     canonical: 'https://abhigifts.com/led-photo-frames-hyderabad',
   },
   openGraph: {
     title: 'LED Photo Frames in Hyderabad | Cool White LED Halo Acrylic Frames',
-    description: 'Custom illuminated LED photo frames and sacred backlit wall art in Hyderabad. Handcrafted in Dilsukhnagar with Cool White halo glow and Rose Gold aluminium border.',
+    description: 'Custom illuminated LED photo frames and sacred backlit wall art in Hyderabad. Handcrafted in Dilsukhnagar with Cool White halo glow and Copper Rose Gold aluminium border.',
     url: 'https://abhigifts.com/led-photo-frames-hyderabad',
   },
 };
@@ -28,11 +28,11 @@ export default function LedPhotoFramesHyderabadPage() {
       slug="led-photo-frames-hyderabad"
       keyword="LED Photo Frames in Hyderabad"
       h1Title="LED Photo Frames in Hyderabad — Cool White Ambient Halo Art"
-      subtitle="Transform your family portraits, wedding vows, and sacred pooja mandir deities into breathtaking illuminated nocturnal art. Abhi's Gifts manufactures premium LED photo frames in Hyderabad with Imported Clear Virgin Cast Acrylic, Direct UV Printing, Rose Gold Aluminium Side Frames, and external power adapters included."
+      subtitle="Transform your family portraits, wedding vows, and sacred pooja mandir deities into breathtaking illuminated nocturnal art. Abhi's Gifts manufactures premium LED photo frames in Hyderabad with Imported Clear Virgin Cast Acrylic, Direct UV Printing, Copper Rose Gold Aluminium Side Frames, and external power adapters included."
       locationName="Hyderabad & Telangana"
       metaDescription="Looking for LED photo frames in Hyderabad? Discover Cool White halo backlit acrylic frames, custom photo night-glow frames, and devotional LED wall art from Abhi's Gifts."
       introParagraphs={[
-        "Ambient lighting plays a vital role in creating tranquility and elegance in modern Indian homes. At Abhi's Gifts in Hyderabad, our custom LED photo frames combine imported clear virgin cast acrylic with integrated Cool White LED backlighting and a premium Rose Gold aluminium side frame. During the day, the frame appears as a crisp, luxurious wall art piece; at night, switching it on transforms it into a serene, illuminated focal point with an elegant halo glow.",
+        "Ambient lighting plays a vital role in creating tranquility and elegance in modern Indian homes. At Abhi's Gifts in Hyderabad, our custom LED photo frames combine imported clear virgin cast acrylic with integrated Cool White LED backlighting and a premium Copper Rose Gold aluminium side frame. During the day, the frame appears as a crisp, luxurious wall art piece; at night, switching it on transforms it into a serene, illuminated focal point with an elegant halo glow.",
         "Whether you want an illuminated bedside frame with your wedding photograph, a radiant Tirupati Balaji or Shiva Adiyogi for your pooja mandir, or a dramatic living room centerpiece, our LED acrylic frames in Hyderabad feature hidden perimeter illumination with external power adapters and wall plugs and screws included.",
       ]}
       whyChoosePoints={[
@@ -70,7 +70,7 @@ export default function LedPhotoFramesHyderabadPage() {
         {
           question: 'What is included in the LED photo frame package?',
           answer:
-            'Each LED frame comes fully assembled with the imported virgin cast acrylic artwork, Rose Gold aluminium side frame, integrated Cool White LED backlighting, external power adapter, wall plugs and screws.',
+            'Each LED frame comes fully assembled with the imported virgin cast acrylic artwork, Copper Rose Gold aluminium side frame, integrated Cool White LED backlighting, external power adapter, wall plugs and screws.',
         },
         {
           question: 'Do you deliver LED photo frames across Hyderabad with damage protection?',

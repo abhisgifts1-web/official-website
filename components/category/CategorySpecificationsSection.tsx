@@ -156,54 +156,51 @@ const CATEGORY_PROFILES: Record<string, CategoryProfile> = {
 
   'led-acrylic-photo-frames': {
     techBadge: 'LED Halo Technology',
-    specBadge: '5MM Virgin Cast Acrylic • Cool White LED',
+    specBadge: 'Virgin Cast Acrylic • Cool White LED',
     techTitle: 'Illuminated LED Halo & Direct UV Engineering',
     techIntro1:
-      'Our LED Photo Frames combine Imported Clear Virgin Cast Acrylic with advanced Direct UV Printing and a luxury Rose Gold Aluminium Side Border.',
+      'Our LED Photo Frames combine Imported Clear Virgin Cast Acrylic with advanced Direct UV Printing and a luxury Copper Rose Gold Aluminium Side Border.',
     techIntro2:
       'An integrated high-efficiency 6500K Cool White LED core casts a soft, even halo glow that illuminates your photos with breathtaking depth and elegance, day and night. Low-voltage 12V BIS-certified adapter included.',
     benefits: [
       'Imported Clear Virgin Cast Acrylic with 92% optical clarity.',
       'Precision Direct UV Printing cured with high-density pigments.',
       'Integrated 6500K Cool White LED backlighting for uniform edge illumination.',
-      'Luxury brushed Rose Gold Aluminium side frame for structural prestige.',
+      'Luxury brushed Copper Rose Gold Aluminium side frame for structural prestige.',
       'Low-voltage, energy-efficient 12V Bureau of Indian Standards power adapter included.',
       'Concealed cable channel for a clean, floating aesthetic on any wall.',
-      'Zero heat emission; safe for continuous 24/7 ambient display.',
     ],
-    card1Title: 'Rose Gold Aluminium Border',
+    card1Title: 'Copper Rose Gold Aluminium Border',
     card1Desc:
-      'Precision-engineered aerospace-grade aluminium frame in elegant rose gold that protects acrylic edges while enhancing wall depth.',
+      'Precision-engineered aerospace-grade aluminium frame in elegant copper rose gold that protects acrylic edges while enhancing wall depth.',
     card2Title: 'Complete 12V Power Kit Included',
     card2Points: [
-      '12V BIS-certified adapter with 2-meter power cable included.',
+      '12V BIS-certified adapter with 1.7-meter power cable included.',
       'Wall mounting plugs and heavy-duty screws provided.',
       'No need to purchase external drivers or lighting accessories.',
       'Plug-and-play installation with standard 2-pin wall socket.',
     ],
     sectionTitle: 'LED Photo Frame Specifications & Details',
     storyHeading: 'LED Photo Frame Description & Glow',
-    storySubheading: 'Virgin cast acrylic, Cool White halo glow & brushed Rose Gold aluminium border',
+    storySubheading: 'Virgin cast acrylic, Cool White halo glow & brushed Copper Rose Gold aluminium border',
     storyCardTitle: 'Illuminated LED Backlit Acrylic Wall Art',
     storyParagraphs: [
       'Transform your space with our Illuminated LED Photo Frames. By combining optical-grade cast acrylic with perimeter-diffused Cool White LEDs, memories radiate with lifelike vibrancy.',
-      'The rose gold aluminium frame adds structural rigidity while the concealed 12V halo system creates an ethereal ambient aura on your walls.',
+      'The copper rose gold aluminium frame adds structural rigidity while the concealed 12V halo system creates an ethereal ambient aura on your walls.',
       'Each frame is hand-assembled in Hyderabad and pre-tested for 48 hours continuous burn-in before dispatch to ensure lifetime reliability.',
     ],
-    storyBannerText: 'Cool White LED Halo Glow • 5MM Virgin Cast Acrylic • Rose Gold Aluminium • 12V Adapter Included',
+    storyBannerText: 'Cool White LED Halo Glow • Virgin Cast Acrylic • Copper Rose Gold Aluminium • 12V Adapter Included',
     placementTitle: 'Living Room & Bedroom Ambient Guidance',
     placementText:
       'Ideal as a glowing accent above master beds, living room sofas, pooja rooms, and reception lobbies. Doubles as a gentle night lamp.',
     specs: [
       { label: 'Acrylic Type', value: 'Imported Clear Virgin Cast Acrylic' },
-      { label: 'Thickness', value: '5MM Optical Grade Cast Acrylic' },
-      { label: 'Side Frame', value: 'Luxury Brushed Rose Gold Aluminium' },
+      { label: 'Side Frame', value: 'Luxury Brushed Copper Rose Gold Aluminium' },
       { label: 'Lighting System', value: 'Integrated Cool White 6500K LED Halo Glow' },
       { label: 'Power Supply', value: 'External 12V DC BIS-Certified Adapter Included' },
-      { label: 'Cable Length', value: '2-Meter Flexible White Power Cord' },
+      { label: 'Cable Length', value: '1.7-Meter Flexible White Power Cord' },
       { label: 'Print Method', value: 'Direct UV Surface Inks with Opaque Backing' },
       { label: 'Wall Mounting', value: 'Heavy-Duty Keyhole Brackets & Screws Included' },
-      { label: 'Operating Life', value: '50,000+ Hours Continuous LED Rating' },
       { label: 'Energy Consumption', value: 'Ultra-Low 12W Power Consumption' },
     ],
     sizing: [
@@ -214,7 +211,7 @@ const CATEGORY_PROFILES: Record<string, CategoryProfile> = {
     ],
     craftHighlights: [
       { title: 'Virgin Cast Acrylic Core', desc: 'Superior light transmission without clouding or edge distortion over time.' },
-      { title: 'Rose Gold Aluminium Frame', desc: 'Anodized side casing protects wiring and provides structural luxury.' },
+      { title: 'Copper Rose Gold Aluminium Frame', desc: 'Anodized side casing protects wiring and provides structural luxury.' },
       { title: 'Cool White 6500K LED', desc: 'Balanced halo illumination that brings out vivid contrast in your photographs.' },
       { title: '12V Safe Power Adapter', desc: 'Short-circuit protected external adapter with universal Indian plug.' },
     ],
@@ -224,10 +221,10 @@ const CATEGORY_PROFILES: Record<string, CategoryProfile> = {
       { step: 3, title: 'Plug & Illuminate', desc: 'Connect the 12V power adapter to the discreet lower socket and switch on the halo glow.' },
     ],
     faqs: [
-      { q: 'Is the power adapter included in the price?', a: 'Yes! Every LED frame arrives with an external 12V BIS-certified adapter with a 2-meter power cable.' },
+      { q: 'Is the power adapter included in the price?', a: 'Yes! Every LED frame arrives with an external 12V BIS-certified adapter with a 1.7-meter power cable.' },
       { q: 'Can I keep the LED on all night?', a: 'Yes. The LEDs run on cool low-voltage 12V power with virtually no heat generation, making it safe for 24/7 continuous use.' },
-      { q: 'What happens if the LEDs fail?', a: 'Our LEDs are rated for 50,000+ hours (over 6 years of continuous 24/7 usage). We also provide repair and service support at our Hyderabad workshop.' },
-      { q: 'Is the side frame plastic or metal?', a: 'It is genuine aerospace-grade brushed aluminium in a luxury rose gold finish, not cheap painted plastic.' },
+      { q: 'What happens if the LEDs fail?', a: 'Our high-efficiency LEDs are engineered for long-lasting continuous usage. We also provide repair and service support at our Hyderabad workshop.' },
+      { q: 'Is the side frame plastic or metal?', a: 'It is genuine aerospace-grade brushed aluminium in a luxury copper rose gold finish, not cheap painted plastic.' },
     ],
   },
 

@@ -51,7 +51,7 @@ export default async function CollectionSlugPage({ params }: Props) {
     filtered = allProducts.filter((p) => p.deity || p.categorySlug.includes('lord') || p.categorySlug.includes('goddess') || p.categorySlug.includes('radha'));
   } else if (slug === 'led-backlit-series') {
     title = 'Illuminated LED Backlit Series';
-    description = '3D acrylic artworks enhanced with elegant Cool White halo backlights, Rose Gold aluminium borders, and external power adapters included.';
+    description = '3D acrylic artworks enhanced with elegant Cool White halo backlights, Copper Rose Gold aluminium borders, and external power adapters included.';
     filtered = allProducts.filter((p) => p.hasLedBacklight);
   } else {
     filtered = allProducts.filter((p) => p.tags.some((t) => t.toLowerCase().includes(slug.replace(/-/g, ' '))));

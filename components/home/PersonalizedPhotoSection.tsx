@@ -147,7 +147,7 @@ const CUSTOM_FRAMES: CustomFrameOption[] = [
     shapeType: 'square',
     dimensionsLabel: 'Square 24" × 24" (Cool White Glow)',
     description: 'Hidden perimeter LEDs cast an elegant Cool White halo glow around your sacred artwork or cherished memory.',
-    highlights: ['Cool White LED Halo Glow', 'Rose Gold Aluminium Frame', 'Direct UV Printing', 'External Power Adapter Included'],
+    highlights: ['Cool White LED Halo Glow', 'Copper Rose Gold Aluminium Frame', 'Direct UV Printing', 'External Power Adapter Included'],
   },
   {
     id: 'gold-crest',

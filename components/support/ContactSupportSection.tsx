@@ -33,7 +33,7 @@ const SUPPORT_FAQS = [
   },
   {
     q: 'What power supply is required for LED Backlit photo frames?',
-    a: 'Our LED Backlit frames come complete with a certified 12V 2A power adapter and a 2-meter concealed cord. It connects directly to any standard domestic 220V wall socket and consumes minimal power while remaining completely cool to touch.',
+    a: 'Our LED Backlit frames come complete with a certified 12V 2A power adapter and a 1.7-meter concealed cord. It connects directly to any standard domestic 220V wall socket and consumes minimal power while remaining completely cool to touch.',
   },
   {
     q: 'Can I visit your physical store in Hyderabad?',

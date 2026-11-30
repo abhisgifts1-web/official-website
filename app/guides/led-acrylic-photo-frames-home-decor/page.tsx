@@ -110,7 +110,7 @@ export default function LedAcrylicPhotoFramesHomeDecorGuide() {
             3. Electrical Safety &amp; Wire Management
           </h2>
           <p>
-            Our LED frames operate on 12V direct current via a BIS-certified power adapter. This low-voltage setup produces negligible heat and eliminates fire hazards. For seamless aesthetics, the slim 2-meter braided cord can be routed behind fluted wall panels or connected to an existing wall sconce point.
+            Our LED frames operate on 12V direct current via a BIS-certified power adapter. This low-voltage setup produces negligible heat and eliminates fire hazards. For seamless aesthetics, the slim 1.7-meter braided cord can be routed behind fluted wall panels or connected to an existing wall sconce point.
           </p>
         </section>
       </div>
