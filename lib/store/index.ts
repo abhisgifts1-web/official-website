@@ -431,11 +431,12 @@ async function initDbSync() {
     const dbProducts = await ProductModel.find({}).sort({ createdAt: -1 }).lean();
     if (dbProducts && dbProducts.length > 0) {
       // Clean up any lingering deleted docs from DB
-      const toDeleteFromDb = dbProducts.filter((doc: any) => isProductDeleted(doc, deletedProductSet));
+            const toDeleteFromDb = dbProducts.filter((doc: any) => isProductDeleted(doc, deletedProductSet));
       if (toDeleteFromDb.length > 0) {
-        const ids = toDeleteFromDb.flatMap((d: any) => [d.slug, d.id, String(d._id)].filter(Boolean));
-        if (ids.length > 0) {
-          deleteProductFromDatabase(ids[0], ids.slice(1)).catch(() => {});
+        for (const doc of toDeleteFromDb) {
+          const orList: any[] = [{ slug: doc.slug }, { id: doc.id }];
+          if (doc._id) orList.push({ _id: doc._id });
+          await ProductModel.deleteMany({ $or: orList }).catch(() => {});
         }
       }
 
