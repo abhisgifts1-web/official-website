@@ -42,7 +42,7 @@
     "gold": {
       "name": "Copper Rose Gold",
       "inStock": true,
-      "stockCount": 10000
+      "stockCount": 10120
     },
     "black": {
       "name": "Black",
@@ -103,5 +103,5 @@
     }
   },
   "createdAt": "2026-11-22T18:52:03.264Z",
-  "updatedAt": "2026-11-30T08:09:55.626Z"
+  "updatedAt": "2026-11-30T15:00:10.385Z"
 }

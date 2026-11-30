@@ -25,7 +25,6 @@ import {
 } from 'lucide-react';
 import AdminLayout from '@/components/admin/AdminLayout';
 import { Product } from '@/types';
-import { INITIAL_CATEGORIES } from '@/lib/data/categories';
 
 interface RecentCustomer {
   fullName: string;
@@ -85,20 +84,7 @@ export default function AdminDashboardPage() {
     fetchData();
   }, []);
 
-  // Compute live product count per official category
-  const categoryCountMap: Record<string, number> = {};
-  INITIAL_CATEGORIES.forEach((cat) => {
-    if (products.length > 0) {
-      const count = products.filter(
-        (p) => p.categorySlug === cat.slug || p.categorySlugs?.includes(cat.slug)
-      ).length;
-      categoryCountMap[cat.slug] = count;
-    } else {
-      categoryCountMap[cat.slug] = cat.itemCount || 0;
-    }
-  });
-
-  const ledCount = products.filter((p) => p.hasLedBacklight).length;
+    const ledCount = products.filter((p) => p.hasLedBacklight).length;
   const totalArtworkCount = products.length > 0 ? products.length : (stats?.totalProducts ?? 0);
 
   return (
@@ -444,85 +430,6 @@ export default function AdminDashboardPage() {
               })}
             </div>
           )}
-        </div>
-
-        {/* 4. OFFICIAL CATEGORIES OF CURRENT WEBSITE (Interactive Manager) */}
-        <div className="bg-white rounded-3xl border border-stone-200 p-5 sm:p-7 space-y-6 shadow-xs">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <div>
-              <div className="flex items-center gap-2">
-                <Layers className="w-4 h-4 text-[#E0CC04]" />
-                <h2 className="font-serif font-bold text-lg text-stone-900">
-                  Official Website Categories (8 Collections)
-                </h2>
-              </div>
-              <p className="text-xs text-stone-500 mt-0.5">
-                Every category features active acrylic artworks mapped with verified local mockup images, ambient LED options, and automatic sizing.
-              </p>
-            </div>
-            <Link
-              href="/admin/categories"
-              className="text-xs font-bold text-stone-900 hover:text-[#E0CC04] flex items-center gap-1 self-start sm:self-auto bg-stone-100 hover:bg-stone-200 px-3.5 py-1.5 rounded-lg transition-colors"
-            >
-              <span>Manage Collections</span>
-              <ArrowRight className="w-3.5 h-3.5" />
-            </Link>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {INITIAL_CATEGORIES.map((cat) => {
-              const count = categoryCountMap[cat.slug] || 0;
-              const isLed = cat.lightingType === 'backlight' || cat.group === 'led-backlight';
-
-              return (
-                <div
-                  key={cat.id}
-                  className="bg-stone-50 rounded-2xl border border-stone-200 hover:border-[#FEE815] transition-all p-3.5 flex flex-col justify-between space-y-3 group shadow-2xs"
-                >
-                  <div className="space-y-2.5">
-                    <div className="relative aspect-square w-full rounded-xl overflow-hidden bg-stone-200 border border-stone-200">
-                      <img
-                        src={cat.image}
-                        alt={cat.name}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                      />
-                      <span className="absolute top-2 left-2 px-2 py-0.5 rounded-md bg-stone-950/85 backdrop-blur-xs text-[10px] font-bold border border-stone-700 text-white flex items-center gap-1">
-                        {isLed ? <Zap className="w-2.5 h-2.5 text-[#FFF04B]" /> : null}
-                        {count} Artworks
-                      </span>
-                    </div>
-
-                    <div>
-                      <h3 className="font-serif font-bold text-sm text-stone-900 group-hover:text-[#E0CC04] transition-colors leading-snug">
-                        {cat.name}
-                      </h3>
-                      <p className="text-[11px] text-stone-600 line-clamp-2 mt-0.5 leading-relaxed font-medium">
-                        {cat.description}
-                      </p>
-                    </div>
-                  </div>
-
-                  <div className="pt-2 border-t border-stone-200 flex items-center justify-between text-[11px]">
-                    <Link
-                      href={`/admin/products?cat=${cat.slug}`}
-                      className="text-stone-900 hover:text-[#E0CC04] font-bold flex items-center gap-1"
-                    >
-                      <Edit className="w-3 h-3 text-[#E0CC04]" />
-                      <span>Edit Items</span>
-                    </Link>
-                    <Link
-                      href={`/category/${cat.slug}`}
-                      target="_blank"
-                      className="text-stone-700 hover:text-stone-950 flex items-center gap-0.5 font-semibold"
-                    >
-                      <span>Live View</span>
-                      <ExternalLink className="w-2.5 h-2.5 text-[#E0CC04]" />
-                    </Link>
-                  </div>
-                </div>
-              );
-            })}
-          </div>
         </div>
 
         {/* 5. WORKSHOP PRODUCTION & PACKAGING PIPELINE */}
