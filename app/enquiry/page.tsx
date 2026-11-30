@@ -320,7 +320,7 @@ export default function EnquiryPage() {
               <MapPin className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
               <div>
                 <strong className="text-stone-900 block font-bold">Hyderabad Workshop &amp; Studio</strong>
-                <span>16-11-740/5/A, Gaddiannaram, Dilsukhnagar, Hyderabad, Telangana – 500060.</span>
+                <span>West Prasanth Nagar, Moosarambagh, Dilsukhnagar, Hyderabad, Telangana – 500036.</span>
                 <a
                   href="https://maps.app.goo.gl/fmGv35KsGabFna9E6?g_st=ac"
                   target="_blank"

@@ -1192,12 +1192,15 @@ function AdminProductsContent() {
     if (!confirm('Are you sure you want to permanently delete this product?')) return;
 
     try {
-      const res = await fetch(`/api/products/${slug}`, { method: 'DELETE' });
-      if (res.ok) {
-        setProducts((prev) => prev.filter((p) => p.slug !== slug));
+      const res = await fetch(`/api/products/${encodeURIComponent(slug)}`, { method: 'DELETE' });
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && data.success) {
+        setProducts((prev) => prev.filter((p) => p.slug !== slug && p.id !== slug));
+      } else {
+        alert(data.error || 'Failed to delete product. Please try again.');
       }
-    } catch {
-      // ignore
+    } catch (err: any) {
+      alert('Error deleting product: ' + (err.message || 'Please check your connection and try again.'));
     }
   };
 

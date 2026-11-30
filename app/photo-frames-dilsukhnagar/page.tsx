@@ -60,7 +60,7 @@ export default function PhotoFramesDilsukhnagarPage() {
         {
           question: 'Where is your photo frame shop located in Dilsukhnagar?',
           answer:
-            'Our store and workshop is situated on Main Road, near Dilsukhnagar Metro Station, Hyderabad 500060. We are easily accessible from Kothapet, Malakpet, Chaitanyapuri, and LB Nagar with dedicated parking nearby.',
+            'Our store and workshop is situated at West Prasanth Nagar, Moosarambagh, Dilsukhnagar, Hyderabad, Telangana – 500036. We are easily accessible from Kothapet, Malakpet, Chaitanyapuri, and LB Nagar with dedicated parking nearby.',
         },
         {
           question: 'Can I pick up my photo frame order directly from your Dilsukhnagar store?',

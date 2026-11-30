@@ -32,7 +32,7 @@ export default function AdminLoginPage() {
         return;
       }
 
-      router.push('/admin');
+      window.location.href = '/admin';
     } catch {
       setError('Connection failed. Please try again.');
       setLoading(false);

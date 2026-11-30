@@ -1,5 +1,6 @@
 import fs from 'fs';
 import path from 'path';
+import mongoose from 'mongoose';
 import {
   Product,
   Category,
@@ -24,6 +25,7 @@ import { CouponModel } from '@/lib/db/models/Coupon';
 import { SettingsModel } from '@/lib/db/models/Settings';
 
 const PERSISTENCE_FILE = path.join(process.cwd(), 'lib', 'data', 'persistedProducts.json');
+const PERSISTENCE_DELETED_PRODUCTS_FILE = path.join(process.cwd(), 'lib', 'data', 'deletedProducts.json');
 const PERSISTENCE_ORDERS_FILE = path.join(process.cwd(), 'lib', 'data', 'persistedOrders.json');
 const PERSISTENCE_SETTINGS_FILE = path.join(process.cwd(), 'lib', 'data', 'persistedSettings.json');
 const PERSISTENCE_CATEGORIES_FILE = path.join(process.cwd(), 'lib', 'data', 'persistedCategories.json');
@@ -94,21 +96,84 @@ export function recordDeletedOrderId(orderId: string) {
   saveDeletedOrderIds(Array.from(current));
 }
 
+function escapeRegex(str: string): string {
+  return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+export function loadDeletedProductIdentifiers(): string[] {
+  try {
+    if (fs.existsSync(PERSISTENCE_DELETED_PRODUCTS_FILE)) {
+      const raw = fs.readFileSync(PERSISTENCE_DELETED_PRODUCTS_FILE, 'utf8');
+      const parsed = JSON.parse(raw);
+      if (Array.isArray(parsed)) {
+        return parsed.map((s: string) => String(s).trim().toLowerCase()).filter(Boolean);
+      }
+    }
+  } catch (err) {
+    console.warn('Error reading deletedProducts.json:', err);
+  }
+  return [];
+}
+
+export function saveDeletedProductIdentifiers(identifiers: string[]) {
+  try {
+    const dir = path.dirname(PERSISTENCE_DELETED_PRODUCTS_FILE);
+    if (!fs.existsSync(dir)) {
+      fs.mkdirSync(dir, { recursive: true });
+    }
+    fs.writeFileSync(PERSISTENCE_DELETED_PRODUCTS_FILE, JSON.stringify(identifiers, null, 2), 'utf8');
+  } catch (err) {
+    console.warn('Error saving deletedProducts.json:', err);
+  }
+}
+
+export function recordDeletedProduct(identifier: string) {
+  if (!identifier) return;
+  const clean = String(identifier).trim().toLowerCase();
+  const current = new Set(loadDeletedProductIdentifiers());
+  current.add(clean);
+  saveDeletedProductIdentifiers(Array.from(current));
+}
+
+export function unrecordDeletedProduct(identifier: string) {
+  if (!identifier) return;
+  const clean = String(identifier).trim().toLowerCase();
+  const current = new Set(loadDeletedProductIdentifiers());
+  if (current.has(clean)) {
+    current.delete(clean);
+    saveDeletedProductIdentifiers(Array.from(current));
+  }
+}
+
+export function isProductDeleted(product: Partial<Product> | string, deletedSet?: Set<string>): boolean {
+  const set = deletedSet || new Set(loadDeletedProductIdentifiers());
+  if (typeof product === 'string') {
+    const clean = product.trim().toLowerCase();
+    return set.has(clean);
+  }
+  if (product.slug && set.has(product.slug.trim().toLowerCase())) return true;
+  if (product.id && set.has(String(product.id).trim().toLowerCase())) return true;
+  if ((product as any)._id && set.has(String((product as any)._id).trim().toLowerCase())) return true;
+  return false;
+}
+
 function loadPersistedProducts(): Product[] {
+  const deletedSet = new Set(loadDeletedProductIdentifiers());
   try {
     if (fs.existsSync(PERSISTENCE_FILE)) {
       const raw = fs.readFileSync(PERSISTENCE_FILE, 'utf8');
       const parsed = JSON.parse(raw);
       if (Array.isArray(parsed)) {
-        return parsed.map((o: any) => ({ ...o, id: o.orderId || o.id }));
+        return parsed
+          .filter((p: any) => !isProductDeleted(p, deletedSet))
+          .map((o: any) => ({ ...o, id: o.orderId || o.id }));
       }
     }
   } catch (err) {
     console.warn('Error reading persistedProducts.json:', err);
   }
-  const initial = JSON.parse(JSON.stringify(INITIAL_PRODUCTS));
-  savePersistedProducts(initial);
-  return initial;
+  const initial = JSON.parse(JSON.stringify(INITIAL_PRODUCTS)) as Product[];
+  return initial.filter((p: Product) => !isProductDeleted(p, deletedSet));
 }
 
 function savePersistedProducts(products: Product[]) {
@@ -296,11 +361,30 @@ export async function syncProductToDatabase(product: Product) {
   }
 }
 
-export async function deleteProductFromDatabase(idOrSlug: string) {
+export async function deleteProductFromDatabase(idOrSlug: string, additionalIdentifiers: string[] = []) {
   try {
     const conn = await connectToDatabase();
     if (conn) {
-      await ProductModel.deleteMany({ $or: [{ slug: idOrSlug }, { id: idOrSlug }] });
+      const allIdentifiers = [idOrSlug, ...additionalIdentifiers]
+        .filter(Boolean)
+        .map((s) => String(s).trim())
+        .filter((s) => s.length > 0);
+
+      const orClauses: any[] = [];
+      for (const val of allIdentifiers) {
+        orClauses.push({ slug: val });
+        orClauses.push({ slug: val.toLowerCase() });
+        orClauses.push({ slug: { $regex: new RegExp(`^${escapeRegex(val)}$`, 'i') } });
+        orClauses.push({ id: val });
+        orClauses.push({ id: val.toLowerCase() });
+        if (mongoose.Types.ObjectId.isValid(val)) {
+          orClauses.push({ _id: new mongoose.Types.ObjectId(val) });
+        }
+      }
+
+      if (orClauses.length > 0) {
+        await ProductModel.deleteMany({ $or: orClauses });
+      }
     }
   } catch (err) {
     console.warn('MongoDB delete product error:', err);
@@ -308,9 +392,11 @@ export async function deleteProductFromDatabase(idOrSlug: string) {
 }
 
 export function syncStoreProducts(products: Product[]) {
-  if (Array.isArray(products) && products.length > 0) {
-    store.products = products;
-    savePersistedProducts(products);
+  if (Array.isArray(products)) {
+    const deletedSet = new Set(loadDeletedProductIdentifiers());
+    const filtered = products.filter((p) => !isProductDeleted(p, deletedSet));
+    store.products = filtered;
+    savePersistedProducts(filtered);
   }
 }
 
@@ -340,9 +426,20 @@ async function initDbSync() {
     if (!conn) return;
 
     // 1. Sync products with MongoDB Atlas (load live database products or seed initial)
+    const deletedProductSet = new Set(loadDeletedProductIdentifiers());
     const dbProducts = await ProductModel.find({}).sort({ createdAt: -1 }).lean();
     if (dbProducts && dbProducts.length > 0) {
+      // Clean up any lingering deleted docs from DB
+      const toDeleteFromDb = dbProducts.filter((doc: any) => isProductDeleted(doc, deletedProductSet));
+      if (toDeleteFromDb.length > 0) {
+        const ids = toDeleteFromDb.flatMap((d: any) => [d.slug, d.id, String(d._id)].filter(Boolean));
+        if (ids.length > 0) {
+          deleteProductFromDatabase(ids[0], ids.slice(1)).catch(() => {});
+        }
+      }
+
       const formattedProducts: Product[] = dbProducts
+        .filter((doc: any) => !isProductDeleted(doc, deletedProductSet))
         .map((doc: any) => {
           const { _id, __v, ...p } = doc;
           return { ...p, id: p.id || String(_id) };
@@ -351,8 +448,10 @@ async function initDbSync() {
       savePersistedProducts(formattedProducts);
     } else if (store.products.length > 0) {
       for (const p of store.products) {
-        const { _id, ...cleanProduct } = p as any;
-        await ProductModel.findOneAndUpdate({ slug: p.slug }, cleanProduct, { upsert: true });
+        if (!isProductDeleted(p, deletedProductSet)) {
+          const { _id, ...cleanProduct } = p as any;
+          await ProductModel.findOneAndUpdate({ slug: p.slug }, cleanProduct, { upsert: true });
+        }
       }
     }
 
@@ -428,7 +527,7 @@ async function initDbSync() {
           store.settings.supportPhone = '+91 90323 72782';
           store.settings.supportEmail = 'abhisgifts@gmail.com';
           store.settings.whatsappNumber = '+919032372782';
-          store.settings.businessAddress = "Abhi's Gifts Workshop & Studio, 16-11-740/5/A, Gaddiannaram, Dilsukhnagar, Hyderabad, Telangana - 500060, India";
+          store.settings.businessAddress = "Abhi's Gifts, West Prasanth Nagar, Moosarambagh, Dilsukhnagar, Hyderabad, Telangana – 500036, India";
         }
         if (store.settings.frameStock) {
           if (!store.settings.frameStock.gold) {
@@ -490,7 +589,8 @@ export interface ProductFilterOptions {
 }
 
 export function getAllProducts(filterOptions?: ProductFilterOptions): Product[] {
-  let list = [...store.products];
+  const deletedSet = new Set(loadDeletedProductIdentifiers());
+  let list = store.products.filter((p) => !isProductDeleted(p, deletedSet));
 
   if (filterOptions) {
     const {
@@ -605,19 +705,20 @@ export function getAllProducts(filterOptions?: ProductFilterOptions): Product[] 
 
 export function getProductBySlug(slug: string): Product | null {
   const clean = slug ? slug.trim().toLowerCase() : '';
+  if (!clean || isProductDeleted(clean)) return null;
   const product = store.products.find(
-    (p) => p.slug === slug || p.slug.toLowerCase() === clean || p.id === slug
+    (p) => !isProductDeleted(p) && (p.slug === slug || p.slug.toLowerCase() === clean || p.id === slug)
   );
   return product || null;
 }
 
 export async function fetchProductBySlug(slug: string): Promise<Product | null> {
   const clean = slug ? decodeURIComponent(slug).trim().toLowerCase() : '';
-  if (!clean) return null;
+  if (!clean || isProductDeleted(clean)) return null;
 
   // 1. Check in-memory store
   const inMem = store.products.find(
-    (p) => p.slug === slug || p.slug.toLowerCase() === clean || p.id === slug
+    (p) => !isProductDeleted(p) && (p.slug === slug || p.slug.toLowerCase() === clean || p.id === slug)
   );
 
   // 2. Query MongoDB Atlas directly for live real-time data
@@ -634,6 +735,10 @@ export async function fetchProductBySlug(slug: string): Promise<Product | null> 
       }).lean();
 
       if (doc) {
+        if (isProductDeleted(doc as any)) {
+          deleteProductFromDatabase(clean).catch(() => {});
+          return null;
+        }
         const { _id, __v, ...rest } = doc as any;
         const product = { ...rest, id: rest.id || String(_id) } as Product;
         // Keep in-memory store synchronized
@@ -655,12 +760,23 @@ export async function fetchProductBySlug(slug: string): Promise<Product | null> 
 }
 
 export async function fetchLiveProducts(): Promise<Product[]> {
+  const deletedSet = new Set(loadDeletedProductIdentifiers());
   try {
     const conn = await connectToDatabase();
     if (conn) {
       const dbDocs = await ProductModel.find({}).sort({ createdAt: -1 }).lean();
       if (dbDocs && dbDocs.length > 0) {
+        // Clean up any lingering deleted docs from DB
+        const lingering = dbDocs.filter((doc: any) => isProductDeleted(doc, deletedSet));
+        if (lingering.length > 0) {
+          const ids = lingering.flatMap((d: any) => [d.slug, d.id, String(d._id)].filter(Boolean));
+          if (ids.length > 0) {
+            deleteProductFromDatabase(ids[0], ids.slice(1)).catch(() => {});
+          }
+        }
+
         const formatted: Product[] = dbDocs
+          .filter((doc: any) => !isProductDeleted(doc, deletedSet))
           .map((doc: any) => {
             const { _id, __v, ...p } = doc;
             return { ...p, id: p.id || String(_id) } as Product;
@@ -673,7 +789,7 @@ export async function fetchLiveProducts(): Promise<Product[]> {
   } catch (err) {
     console.warn('MongoDB fetchLiveProducts error:', err);
   }
-  return [...store.products];
+  return store.products.filter((p) => !isProductDeleted(p, deletedSet));
 }
 
 export function createProduct(productData: Omit<Product, 'id' | 'createdAt'>): Product {
@@ -682,6 +798,8 @@ export function createProduct(productData: Omit<Product, 'id' | 'createdAt'>): P
     id: `prod-${Date.now()}-${Math.random().toString(36).substring(2, 6)}`,
     createdAt: new Date().toISOString(),
   };
+  unrecordDeletedProduct(newProduct.slug);
+  if (newProduct.id) unrecordDeletedProduct(newProduct.id);
   store.products.unshift(newProduct);
   savePersistedProducts(store.products);
   syncProductToDatabase(newProduct).catch(() => {});
@@ -698,12 +816,29 @@ export function updateProduct(id: string, updates: Partial<Product>): Product | 
 }
 
 export function deleteProduct(id: string): boolean {
-  const target = store.products.find((p) => p.id === id || p.slug === id);
+  const clean = (id || '').trim();
+  const cleanLower = clean.toLowerCase();
+  const target = store.products.find(
+    (p) => p.id === clean || p.slug === clean || p.slug.toLowerCase() === cleanLower || (p.id && p.id.toLowerCase() === cleanLower)
+  );
+
+  // Permanently mark in deleted registry
+  recordDeletedProduct(clean);
+  if (target) {
+    if (target.slug) recordDeletedProduct(target.slug);
+    if (target.id) recordDeletedProduct(target.id);
+  }
+
   const initialLen = store.products.length;
-  store.products = store.products.filter((p) => p.id !== id && p.slug !== id);
+  const deletedSet = new Set(loadDeletedProductIdentifiers());
+  store.products = store.products.filter((p) => !isProductDeleted(p, deletedSet));
   savePersistedProducts(store.products);
-  const targetSlugOrId = (target && (target.slug || target.id)) || id;
-  deleteProductFromDatabase(targetSlugOrId).catch(() => {});
+
+  const additional: string[] = [];
+  if (target?.slug) additional.push(target.slug);
+  if (target?.id) additional.push(target.id);
+  deleteProductFromDatabase(clean, additional).catch(() => {});
+
   return store.products.length < initialLen;
 }
 

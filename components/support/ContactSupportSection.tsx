@@ -37,7 +37,7 @@ const SUPPORT_FAQS = [
   },
   {
     q: 'Can I visit your physical store in Hyderabad?',
-    a: "Yes, you are warmly invited! Our store is located at Dilsukhnagar, Hyderabad, Telangana – 500036. You can explore our gallery of physical cast acrylic samples, warm backlit LED setups, rotating lamps, and glitter frames in person.",
+    a: "Yes, you are warmly invited! Our store is located at West Prasanth Nagar, Moosarambagh, Dilsukhnagar, Hyderabad, Telangana – 500036. You can explore our gallery of physical cast acrylic samples, warm backlit LED setups, rotating lamps, and glitter frames in person.",
   },
 ];
 

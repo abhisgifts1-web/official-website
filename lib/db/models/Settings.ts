@@ -19,7 +19,7 @@ const SettingsSchema = new Schema(
     defaultShippingFee: { type: Number, default: 0 },
     codAvailable: { type: Boolean, default: false },
     codFee: { type: Number, default: 0 },
-    businessAddress: { type: String, default: 'Dilsukhnagar, Hyderabad, Telangana - 500060, India' },
+    businessAddress: { type: String, default: "Abhi's Gifts, West Prasanth Nagar, Moosarambagh, Dilsukhnagar, Hyderabad, Telangana – 500036, India" },
     googleMapsUrl: { type: String, default: 'https://maps.app.goo.gl/fmGv35KsGabFna9E6?g_st=ac' },
     gstNumber: { type: String, default: '36ABCDE1234F1Z5' },
     instagramUrl: { type: String, default: 'https://www.instagram.com/abhis_gifts_?cplk=MWtkNTJla2s3NTQw' },

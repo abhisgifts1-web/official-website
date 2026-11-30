@@ -17,7 +17,7 @@ export const BUSINESS_INFO = {
   currenciesAccepted: 'INR',
   address: {
     '@type': 'PostalAddress',
-    streetAddress: '16-11-740/5/A, Gaddiannaram, Dilsukhnagar',
+    streetAddress: 'West Prasanth Nagar, Moosarambagh, Dilsukhnagar',
     addressLocality: 'Hyderabad',
     addressRegion: 'Telangana',
     postalCode: '500036',

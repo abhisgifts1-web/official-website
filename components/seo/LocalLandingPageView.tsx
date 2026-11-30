@@ -298,7 +298,7 @@ export default function LocalLandingPageView({
           <div className="space-y-2 text-xs sm:text-sm text-stone-800">
             <p className="flex items-start gap-2">
               <MapPin className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
-              <span><strong>Address:</strong> Main Road, Near Dilsukhnagar Metro Station, Dilsukhnagar, Hyderabad, Telangana 500060</span>
+              <span><strong>Address:</strong> West Prasanth Nagar, Moosarambagh, Dilsukhnagar, Hyderabad, Telangana – 500036</span>
             </p>
             <p className="flex items-center gap-2">
               <Clock className="w-4 h-4 text-amber-600 shrink-0" />

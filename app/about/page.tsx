@@ -692,7 +692,7 @@ export default function AboutPage() {
                 <span className="uppercase tracking-wider text-[11px] font-mono">Location</span>
               </div>
               <p className="text-stone-300 leading-relaxed font-sans">
-                Dilsukhnagar, Hyderabad, Telangana – 500036.
+                West Prasanth Nagar, Moosarambagh, Dilsukhnagar, Hyderabad, Telangana – 500036.
               </p>
               <a
                 href="https://maps.app.goo.gl/fmGv35KsGabFna9E6?g_st=ac"
@@ -759,7 +759,7 @@ export default function AboutPage() {
           {/* Social Links & Action Row */}
           <div className="pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
             <span className="text-xs font-mono text-stone-400">
-              Established in 2022 • Dilsukhnagar, Hyderabad, Telangana – 500036
+              Established in 2022 • West Prasanth Nagar, Moosarambagh, Dilsukhnagar, Hyderabad, Telangana – 500036
             </span>
 
             <div className="flex flex-wrap items-center gap-3">

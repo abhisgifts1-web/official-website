@@ -36,7 +36,7 @@ export default function ContactCtaSection() {
                   rel="noopener noreferrer"
                   className="hover:text-amber-800 underline underline-offset-2 transition-colors"
                 >
-                  Moosarambagh, Dilsukhnagar, Hyderabad – 500036
+                  West Prasanth Nagar, Moosarambagh, Dilsukhnagar, Hyderabad – 500036
                 </a>
               </div>
               <div className="flex items-center gap-2">

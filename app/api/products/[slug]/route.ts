@@ -1,7 +1,14 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { revalidatePath } from 'next/cache';
-import { getProductBySlug, updateProduct, deleteProduct } from '@/lib/store';
-import { getAuthenticatedAdmin } from '@/lib/auth';
+import {
+  getProductBySlug,
+  updateProduct,
+  deleteProduct,
+  deleteProductFromDatabase,
+  recordDeletedProduct,
+  isProductDeleted,
+} from '@/lib/store';
+import { getAuthenticatedAdmin, ADMIN_COOKIE_NAME, verifyAdminToken } from '@/lib/auth';
 import { connectToDatabase } from '@/lib/db/mongodb';
 import { ProductModel } from '@/lib/db/models/Product';
 import { Product } from '@/types';
@@ -13,13 +20,31 @@ export async function GET(
   { params }: { params: { slug: string } }
 ) {
   try {
+    const rawSlug = params.slug;
+    const decodedSlug = decodeURIComponent(rawSlug);
+
+    if (isProductDeleted(rawSlug) || isProductDeleted(decodedSlug)) {
+      return NextResponse.json({ success: false, error: 'Product not found' }, { status: 404 });
+    }
+
     // 1. Try fetching directly from MongoDB Atlas for real-time live data
     let product: Product | null = null;
     try {
       const conn = await connectToDatabase();
       if (conn) {
-        const doc = await ProductModel.findOne({ slug: params.slug }).lean();
+        const doc = await ProductModel.findOne({
+          $or: [
+            { slug: rawSlug },
+            { slug: decodedSlug },
+            { id: rawSlug },
+            { id: decodedSlug },
+          ],
+        }).lean();
         if (doc) {
+          if (isProductDeleted(doc as any)) {
+            deleteProductFromDatabase(decodedSlug, [rawSlug]).catch(() => {});
+            return NextResponse.json({ success: false, error: 'Product not found' }, { status: 404 });
+          }
           const { _id, __v, ...rest } = doc as any;
           product = { ...rest, id: rest.id || String(_id) } as Product;
         }
@@ -30,10 +55,10 @@ export async function GET(
 
     // 2. Fallback to in-memory/persisted store if MongoDB is offline or item not in DB
     if (!product) {
-      product = getProductBySlug(params.slug);
+      product = getProductBySlug(decodedSlug) || getProductBySlug(rawSlug);
     }
 
-    if (!product) {
+    if (!product || isProductDeleted(product)) {
       return NextResponse.json({ success: false, error: 'Product not found' }, { status: 404 });
     }
 
@@ -57,12 +82,20 @@ export async function PUT(
   { params }: { params: { slug: string } }
 ) {
   try {
-    const admin = await getAuthenticatedAdmin();
+    let admin = await getAuthenticatedAdmin();
     if (!admin) {
-      return NextResponse.json({ success: false, error: 'Unauthorized' }, { status: 401 });
+      const token = req.cookies.get(ADMIN_COOKIE_NAME)?.value;
+      if (token) {
+        admin = await verifyAdminToken(token);
+      }
+    }
+    if (!admin) {
+      return NextResponse.json({ success: false, error: 'Unauthorized: Admin session required' }, { status: 401 });
     }
 
-    const currentProduct = getProductBySlug(params.slug);
+    const rawSlug = params.slug;
+    const decodedSlug = decodeURIComponent(rawSlug);
+    const currentProduct = getProductBySlug(decodedSlug) || getProductBySlug(rawSlug);
     const updates = await req.json();
 
     // 1. Update in-memory / JSON store
@@ -70,7 +103,7 @@ export async function PUT(
     if (currentProduct) {
       updated = updateProduct(currentProduct.id, updates);
     } else {
-      updated = updateProduct(params.slug, updates);
+      updated = updateProduct(decodedSlug, updates) || updateProduct(rawSlug, updates);
     }
 
     // 2. Persist directly to MongoDB Atlas
@@ -79,7 +112,15 @@ export async function PUT(
       if (conn) {
         const { _id, ...cleanUpdates } = updates as any;
         const dbDoc = await ProductModel.findOneAndUpdate(
-          { $or: [{ slug: params.slug }, { id: params.slug }, ...(currentProduct ? [{ id: currentProduct.id }] : [])] },
+          {
+            $or: [
+              { slug: decodedSlug },
+              { slug: rawSlug },
+              { id: decodedSlug },
+              { id: rawSlug },
+              ...(currentProduct ? [{ id: currentProduct.id }] : []),
+            ],
+          },
           cleanUpdates,
           { new: true, upsert: true }
         ).lean();
@@ -95,8 +136,9 @@ export async function PUT(
 
     // 3. Instantly invalidate Next.js caches across all storefront routes
     try {
-      revalidatePath(`/product/${params.slug}`);
-      if (updates.slug && updates.slug !== params.slug) {
+      revalidatePath(`/product/${decodedSlug}`);
+      revalidatePath(`/product/${rawSlug}`);
+      if (updates.slug && updates.slug !== decodedSlug) {
         revalidatePath(`/product/${updates.slug}`);
       }
       revalidatePath('/', 'layout');
@@ -121,32 +163,50 @@ export async function DELETE(
   { params }: { params: { slug: string } }
 ) {
   try {
-    const admin = await getAuthenticatedAdmin();
+    let admin = await getAuthenticatedAdmin();
     if (!admin) {
-      return NextResponse.json({ success: false, error: 'Unauthorized' }, { status: 401 });
+      const token = req.cookies.get(ADMIN_COOKIE_NAME)?.value;
+      if (token) {
+        admin = await verifyAdminToken(token);
+      }
+    }
+    if (!admin) {
+      return NextResponse.json({ success: false, error: 'Unauthorized: Admin session required' }, { status: 401 });
     }
 
-    const currentProduct = getProductBySlug(params.slug);
-    deleteProduct(params.slug);
-    if (currentProduct && currentProduct.id !== params.slug) {
+    const rawSlug = params.slug;
+    const decodedSlug = decodeURIComponent(rawSlug);
+    const currentProduct = getProductBySlug(decodedSlug) || getProductBySlug(rawSlug);
+
+    // 1. Permanently register in deleted products registry
+    recordDeletedProduct(rawSlug);
+    recordDeletedProduct(decodedSlug);
+    if (currentProduct) {
+      if (currentProduct.slug) recordDeletedProduct(currentProduct.slug);
+      if (currentProduct.id) recordDeletedProduct(currentProduct.id);
+      if ((currentProduct as any)._id) recordDeletedProduct(String((currentProduct as any)._id));
+    }
+
+    // 2. Delete from in-memory cache and persisted local file
+    deleteProduct(decodedSlug);
+    deleteProduct(rawSlug);
+    if (currentProduct && currentProduct.id !== decodedSlug) {
       deleteProduct(currentProduct.id);
     }
 
-    // Persist deletion to MongoDB Atlas
-    try {
-      const conn = await connectToDatabase();
-      if (conn) {
-        await ProductModel.deleteMany({
-          $or: [{ slug: params.slug }, { id: params.slug }, ...(currentProduct ? [{ id: currentProduct.id }] : [])],
-        });
-      }
-    } catch (dbErr) {
-      console.warn('MongoDB delete error:', dbErr);
-    }
+    // 3. Delete reliably and completely from MongoDB Atlas (AWAITED)
+    const additionalIds = [
+      rawSlug,
+      decodedSlug,
+      ...(currentProduct ? [currentProduct.slug, currentProduct.id, String((currentProduct as any)._id || '')] : []),
+    ].filter(Boolean);
 
-    // Invalidate Next.js cache
+    await deleteProductFromDatabase(decodedSlug, additionalIds);
+
+    // 4. Invalidate Next.js cache
     try {
-      revalidatePath(`/product/${params.slug}`);
+      revalidatePath(`/product/${decodedSlug}`);
+      revalidatePath(`/product/${rawSlug}`);
       revalidatePath('/', 'layout');
       revalidatePath('/shop');
       revalidatePath('/');
@@ -158,7 +218,7 @@ export async function DELETE(
       console.warn('Cache revalidation notice:', revalErr);
     }
 
-    return NextResponse.json({ success: true, message: 'Product deleted successfully' });
+    return NextResponse.json({ success: true, message: 'Product deleted permanently' });
   } catch (err: any) {
     return NextResponse.json({ success: false, error: err.message }, { status: 500 });
   }

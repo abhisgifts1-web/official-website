@@ -56,13 +56,15 @@ export default function AdminLayout({ children }: AdminLayoutProps) {
       try {
         const res = await fetch('/api/admin/me');
         const data = await res.json();
-        if (res.ok && data.success) {
+        if (res.ok && data.success && data.user) {
           setAdminUser(data.user);
         } else {
-          router.push('/admin/login');
+          setAdminUser(null);
+          window.location.href = '/admin/login';
         }
       } catch {
-        router.push('/admin/login');
+        setAdminUser(null);
+        window.location.href = '/admin/login';
       } finally {
         setCheckingAuth(false);
       }
@@ -74,9 +76,10 @@ export default function AdminLayout({ children }: AdminLayoutProps) {
   const handleLogout = async () => {
     try {
       await fetch('/api/admin/logout', { method: 'POST' });
-      router.push('/admin/login');
     } catch {
-      router.push('/admin/login');
+      // ignore
+    } finally {
+      window.location.href = '/admin/login';
     }
   };
 
@@ -84,12 +87,14 @@ export default function AdminLayout({ children }: AdminLayoutProps) {
     return <>{children}</>;
   }
 
-  if (checkingAuth) {
+  if (checkingAuth || !adminUser) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-stone-50">
         <div className="flex flex-col items-center gap-2 text-stone-600">
           <div className="w-8 h-8 border-4 border-amber-600 border-t-transparent rounded-full animate-spin" />
-          <span className="text-xs font-semibold">Verifying Staff Authorization...</span>
+          <span className="text-xs font-semibold">
+            {checkingAuth ? 'Verifying Staff Authorization...' : 'Redirecting to Admin Login...'}
+          </span>
         </div>
       </div>
     );

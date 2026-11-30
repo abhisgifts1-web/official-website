@@ -88,7 +88,7 @@ export default function ContactPage() {
           <div className="space-y-2">
             <h3 className="font-serif font-bold text-xl text-stone-900">Abhi&apos;s Gifts – Frame Your Memories</h3>
             <p className="text-xs text-stone-600 leading-relaxed">
-              Near Old RTA Office Moosarambagh, Hyderabad, Telangana – 500036.
+              West Prasanth Nagar, Moosarambagh, Dilsukhnagar, Hyderabad, Telangana – 500036.
             </p>
           </div>
 
@@ -276,7 +276,7 @@ export default function ContactPage() {
               Visit Abhi&apos;s Gifts in Hyderabad
             </h3>
             <p className="text-xs sm:text-sm text-stone-600 mt-1">
-              Near Old RTA Office Moosarambagh, West Prasanth Nagar, Moosarambagh, Hyderabad, Telangana – 500036
+              West Prasanth Nagar, Moosarambagh, Dilsukhnagar, Hyderabad, Telangana – 500036
             </p>
           </div>
           <a

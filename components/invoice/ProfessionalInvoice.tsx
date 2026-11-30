@@ -81,7 +81,7 @@ export default function ProfessionalInvoice({ order, showPrintButton = false }: 
               <p className="font-semibold text-stone-800">Abhi&apos;s Gifts Workshop &amp; Studio</p>
               <p className="flex items-center gap-1.5">
                 <MapPin className="w-3 h-3 text-stone-500 shrink-0" />
-                <span>16-11-740/5/A, Gaddiannaram, Dilsukhnagar, Hyderabad, Telangana - 500060</span>
+                <span>West Prasanth Nagar, Moosarambagh, Dilsukhnagar, Hyderabad, Telangana – 500036</span>
               </p>
               <p className="flex items-center gap-3">
                 <span className="flex items-center gap-1">

@@ -1,5 +1,55 @@
 [
   {
+    "orderId": "AG-2026-13301",
+    "createdAt": "2026-11-30T13:26:45.263Z",
+    "customer": {
+      "fullName": "kasani Rahul Naga Venkata Subhash",
+      "mobile": "9392825282",
+      "email": "",
+      "streetAddress": "1-109\\A,society road,Devinanivari gudem",
+      "apartment": "",
+      "landmark": "",
+      "city": "Dwaraka Tirumala",
+      "state": "Andhra Pradesh",
+      "pincode": "534426",
+      "_id": "6b0d7995a474545acf1202ed"
+    },
+    "discountAmount": 0,
+    "items": [
+      {
+        "id": "item-1796045178889-mv6eg",
+        "productId": "6b027e6e5093473a07608a10",
+        "slug": "custom-led-backlit-acrylic-photo-frame",
+        "title": "Custom LED Backlit Night-Glow Acrylic Photo Frame",
+        "image": "/images/mockups/custom-led-backlit-acrylic-photo-frame/mockup-living-room.jpg",
+        "variantId": "custom-led-backlit-acrylic-photo-frame-portrait-rosegold-24\" × 36\" (6 sq.ft Custom Size)",
+        "size": "24\" × 36\" (6 sq.ft Custom Size) (PORTRAIT)",
+        "finish": "Copper Rose Gold Aluminium Side Frame (Wall Plugs & Screws Included)",
+        "lighting": "Cool White LED Backlighting (Adapter Included)",
+        "unitPrice": 8199,
+        "unitMrp": 20599,
+        "quantity": 1,
+        "customization": {
+          "selectedModel": "M-5",
+          "previewUrl": "/images/mockups/custom-led-backlit-acrylic-photo-frame/mockup-living-room.jpg",
+          "frameType": "gold",
+          "orientation": "vertical",
+          "aspectRatio": "Vertical (2:3)",
+          "specialInstructions": "Custom Dimension Order: 24x36 inches (61 × 91 cm) | Shape: PORTRAIT | Finish: Copper Rose Gold Aluminium Side Frame (Wall Plugs & Screws Included)"
+        },
+        "_id": "6b0d7995a474545acf1202ee"
+      }
+    ],
+    "orderStatus": "Pending",
+    "paymentMethod": "Razorpay",
+    "paymentStatus": "Pending",
+    "shippingFee": 0,
+    "subtotal": 8199,
+    "totalAmount": 8199,
+    "updatedAt": "2026-11-30T13:26:45.263Z",
+    "id": "AG-2026-13301"
+  },
+  {
     "orderId": "AG-2026-80029",
     "createdAt": "2026-11-27T12:45:22.676Z",
     "customer": {

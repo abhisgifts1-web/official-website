@@ -1,198 +1,609 @@
 [
   {
-    "artStyle": "High-Definition Cast Acrylic",
-    "baseMrp": 4999,
-    "basePrice": 2499,
-    "categoryName": "Acrylic Photo Frames",
-    "categorySlug": "acrylic-photo-frames",
-    "categorySlugs": [
-      "acrylic-photo-frames"
+    "slug": "tirupati-balaji-divine-led-backlit-acrylic-wall-art",
+    "artStyle": "LED Backlit Acrylic",
+    "baseMrp": 2999,
+    "basePrice": 1499,
+    "categoryName": "God Photo Frames",
+    "categorySlug": "god-photo-frames",
+    "couponCode": "WELCOME10",
+    "createdAt": "2026-11-30T13:26:46.299Z",
+    "deity": "Lord Venkateswara",
+    "description": "Immerse your home in the sacred vibrations of Tirumala with our flagship Tirupati Balaji wall art. Rendered with museum-grade UV-curable inks on premium acrylic, the divine silhouette features Lord Venkateswara adorned with Shanku, Chakra, and the sacred Tilak/Namam. The hidden back-glow LED creates a heavenly golden halo around the deity, turning any living room or pooja mandir into a sanctum of serenity.",
+    "discountPercentage": 50,
+    "enableFrameOptions": true,
+    "hasLedBacklight": true,
+    "id": "6ae89187382113ccb9a541d3",
+    "images": [
+      "/images/mockups/tirupati-balaji-divine-led-backlit-acrylic-wall-art/primary-square.jpg",
+      "/images/mockups/tirupati-balaji-divine-led-backlit-acrylic-wall-art/mockup-living-room.jpg",
+      "/images/mockups/tirupati-balaji-divine-led-backlit-acrylic-wall-art/mockup-foyer.jpg",
+      "/images/mockups/tirupati-balaji-divine-led-backlit-acrylic-wall-art/mockup-interior.jpg",
+      "/images/mockups/tirupati-balaji-divine-led-backlit-acrylic-wall-art/mockup-detail.jpg",
+      "/images/mockups/tirupati-balaji-divine-led-backlit-acrylic-wall-art/mockup-artistic.jpg"
     ],
-    "createdAt": "2026-11-30T12:07:05.251Z",
-    "customSpecifications": {
-      "techBadge": "Direct UV Technology",
-      "specBadge": "5MM Crystal Acrylic • Non-LED",
-      "techTitle": "Advanced Direct UV Printing Technology",
-      "techIntro1": "Our Acrylic Frames are produced using advanced Direct UV Printing Technology, where high-quality UV-curable inks are printed directly onto the acrylic surface.",
-      "techIntro2": "Unlike traditional paper prints or separately pasted photo sheets, the artwork is printed directly onto the acrylic, creating a clean, premium and seamless appearance. Combined with premium 5MM thick crystal-clear acrylic, this printing process gives your wall art a sophisticated and elegant appearance.",
-      "benefits": [
-        "Direct printing onto the acrylic surface.",
-        "High-definition image reproduction with sharp details.",
-        "Vibrant colours and rich visual depth.",
-        "Excellent colour reproduction.",
-        "Smooth and premium print finish.",
-        "UV-curable inks cured instantly using UV light.",
-        "No separate paper print or photo sheet required."
-      ],
-      "card1Title": "Precision Cut Smooth Edges",
-      "card1Desc": "Every Acrylic Frame features clean, precision cut smooth edges, maintaining a sharp and minimal geometric appearance that complements modern interiors.",
-      "card2Title": "Installation Studs Included",
-      "card2Points": [
-        "Premium Metal Mounting Studs Included.",
-        "Wall Mounting Hardware Provided with Every Frame.",
-        "No need to purchase mounting studs separately.",
-        "Easy, elegant floating-style wall installation."
-      ],
-      "sectionTitle": "Acrylic Specifications & Product Details",
-      "storyHeading": "Acrylic Product Description & Story",
-      "storySubheading": "Premium 5MM crystal clear acrylic, UV direct print & modern wall styling",
-      "storyCardTitle": "Premium 5MM Crystal Clear Acrylic Wall Art",
-      "storyParagraphs": [
-        "Upgrade your walls with our Premium 5MM Crystal Clear Acrylic Frames, designed to bring elegance, clarity, and a luxurious gallery appearance to your interiors.",
-        "Each frame is crafted using 5MM thick crystal-clear acrylic and advanced Direct UV Printing Technology. The artwork is printed directly onto the acrylic surface, delivering high-definition image quality, vibrant colours, and sharp details.",
-        "The premium glossy finish enhances the depth of the artwork, while precision cut smooth edges provide a clean, modern aesthetic.",
-        "Every frame comes with premium metal wall mounting studs included, making wall installation convenient and giving your artwork an elegant floating appearance."
-      ],
-      "storyBannerText": "Premium Quality • Advanced Direct UV Printing • Precision Cut Smooth Edges • Metal Studs Included",
-      "placementTitle": "Placement & Interior Styling Guidance",
-      "placementText": "Ideal for installation in living rooms, bedrooms, modern offices, gallery corridors, and pooja rooms to elevate your space with timeless elegance.",
-      "specs": [
+    "isBestseller": true,
+    "isFeatured": true,
+    "isNewArrival": true,
+    "materialAndCare": [
+      "Clean gently with dry microfiber cloth",
+      "Keep away from abrasive chemical cleaners"
+    ],
+    "models": [],
+    "orientation": "vertical",
+    "orientationVariants": {
+      "portrait": [
         {
-          "label": "Material",
-          "value": "Premium Crystal Clear Acrylic"
+          "id": "var-pt-1",
+          "size": "12 x 18 inches",
+          "dimensionsCm": "30 x 45 cm",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 2499,
+          "mrp": 4999,
+          "sku": "AG-TIRUPA-1",
+          "inStock": true,
+          "stockCount": 45,
+          "_id": "6aff29956c36f2bb2c8c5f98"
         },
         {
-          "label": "Thickness",
-          "value": "5MM Premium Acrylic"
+          "id": "var-pt-2",
+          "size": "18 x 24 inches",
+          "dimensionsCm": "45 x 60 cm",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 3499,
+          "mrp": 6999,
+          "sku": "AG-TIRUPA-2",
+          "inStock": true,
+          "stockCount": 50,
+          "_id": "6aff29956c36f2bb2c8c5f99"
         },
         {
-          "label": "Printing Technology",
-          "value": "Advanced Direct UV Printing"
+          "id": "var-pt-3",
+          "size": "24 x 36 inches",
+          "dimensionsCm": "60 x 90 cm",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 5499,
+          "mrp": 9999,
+          "sku": "AG-TIRUPA-3",
+          "inStock": true,
+          "stockCount": 30,
+          "_id": "6aff29956c36f2bb2c8c5f9a"
         },
         {
-          "label": "Print Quality",
-          "value": "High-Definition UV Printing"
-        },
-        {
-          "label": "Print Method",
-          "value": "Direct Printing on Acrylic Surface (No Paper / Peeling)"
-        },
-        {
-          "label": "Colour Quality",
-          "value": "Vibrant Colours & Sharp Details"
-        },
-        {
-          "label": "Finish",
-          "value": "Premium Glossy Finish"
-        },
-        {
-          "label": "Edges",
-          "value": "Precision Cut Smooth Edges"
-        },
-        {
-          "label": "Mounting Hardware",
-          "value": "Premium Metal Wall Mounting Studs Included"
-        },
-        {
-          "label": "Wall Mounting",
-          "value": "Wall Plugs & Screws Included"
-        },
-        {
-          "label": "Lighting",
-          "value": "Non-LED Artwork"
-        },
-        {
-          "label": "Customization",
-          "value": "Multiple Custom Sizes Available"
-        },
-        {
-          "label": "Recommended Placement",
-          "value": "Living Room, Bedroom, Office, Home Decor and Pooja Room"
+          "id": "var-pt-4",
+          "size": "30 x 48 inches (Grand Wall Size)",
+          "dimensionsCm": "75 x 120 cm",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 7999,
+          "mrp": 14999,
+          "sku": "AG-TIRUPA-4",
+          "inStock": true,
+          "stockCount": 15,
+          "_id": "6aff29956c36f2bb2c8c5f9b"
         }
       ],
-      "sizing": [
+      "landscape": [
         {
-          "size": "12 × 18 In",
-          "sqft": "1.5 sq.ft",
-          "placement": "Pooja Mandir or Entry Foyer",
-          "w": "w-10",
-          "h": "h-14"
+          "id": "var-pt-1",
+          "size": "12 x 18 inches",
+          "dimensionsCm": "30 x 45 cm",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 2499,
+          "mrp": 4999,
+          "sku": "AG-TIRUPA-1",
+          "inStock": true,
+          "stockCount": 45,
+          "_id": "6aff29956c36f2bb2c8c5f94"
         },
         {
-          "size": "16 × 24 In",
-          "sqft": "2.6 sq.ft",
-          "placement": "Corridor & Dining Wall",
-          "w": "w-12",
-          "h": "h-18"
+          "id": "var-pt-2",
+          "size": "18 x 24 inches",
+          "dimensionsCm": "45 x 60 cm",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 3499,
+          "mrp": 6999,
+          "sku": "AG-TIRUPA-2",
+          "inStock": true,
+          "stockCount": 50,
+          "_id": "6aff29956c36f2bb2c8c5f95"
         },
         {
-          "size": "20 × 30 In",
-          "sqft": "4.2 sq.ft",
-          "placement": "Above 3-Seater Sofa / Bed",
-          "w": "w-14",
-          "h": "h-20"
+          "id": "var-pt-3",
+          "size": "24 x 36 inches",
+          "dimensionsCm": "60 x 90 cm",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 5499,
+          "mrp": 9999,
+          "sku": "AG-TIRUPA-3",
+          "inStock": true,
+          "stockCount": 30,
+          "_id": "6aff29956c36f2bb2c8c5f96"
         },
         {
-          "size": "24 × 36 In",
-          "sqft": "6.0 sq.ft",
-          "placement": "Grand Living Room Centerpiece",
-          "w": "w-16",
-          "h": "h-22"
+          "id": "var-pt-4",
+          "size": "30 x 48 inches (Grand Wall Size)",
+          "dimensionsCm": "75 x 120 cm",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 7999,
+          "mrp": 14999,
+          "sku": "AG-TIRUPA-4",
+          "inStock": true,
+          "stockCount": 15,
+          "_id": "6aff29956c36f2bb2c8c5f97"
         }
       ],
-      "craftHighlights": [
+      "square": [
         {
-          "title": "5MM Premium Acrylic",
-          "desc": "Crafted exclusively with 5MM thick crystal-clear acrylic for rich visual depth and rigidity."
+          "id": "var-pt-1",
+          "size": "12 x 18 inches",
+          "dimensionsCm": "30 x 45 cm",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 2499,
+          "mrp": 4999,
+          "sku": "AG-TIRUPA-1",
+          "inStock": true,
+          "stockCount": 45,
+          "_id": "6aff29956c36f2bb2c8c5f90"
         },
         {
-          "title": "Advanced Direct UV Printing",
-          "desc": "High-definition UV-curable inks printed directly onto the acrylic surface with instant curing."
+          "id": "var-pt-2",
+          "size": "18 x 24 inches",
+          "dimensionsCm": "45 x 60 cm",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 3499,
+          "mrp": 6999,
+          "sku": "AG-TIRUPA-2",
+          "inStock": true,
+          "stockCount": 50,
+          "_id": "6aff29956c36f2bb2c8c5f91"
         },
         {
-          "title": "Precision Cut Smooth Edges",
-          "desc": "Clean, precision cut smooth edges maintaining a sharp, minimal geometric design."
+          "id": "var-pt-3",
+          "size": "24 x 36 inches",
+          "dimensionsCm": "60 x 90 cm",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 5499,
+          "mrp": 9999,
+          "sku": "AG-TIRUPA-3",
+          "inStock": true,
+          "stockCount": 30,
+          "_id": "6aff29956c36f2bb2c8c5f92"
         },
         {
-          "title": "Metal Installation Studs Included",
-          "desc": "Premium metal wall mounting studs and hardware included with every frame for a floating look."
-        }
-      ],
-      "mountSteps": [
-        {
-          "step": 1,
-          "title": "Mark & Drill",
-          "desc": "Align frame to your desired wall height and mark the drill hole positions accurately."
-        },
-        {
-          "step": 2,
-          "title": "Mount Stud Barrels",
-          "desc": "Fasten the metal mounting stud barrels firmly to the wall with included wall plugs and screws."
-        },
-        {
-          "step": 3,
-          "title": "Fasten & Float",
-          "desc": "Position acrylic frame onto studs and hand-tighten the screw caps for an elegant floating look."
-        }
-      ],
-      "faqs": [
-        {
-          "q": "Is this paper pasted on acrylic or direct print?",
-          "a": "This is 100% Direct UV Printing directly on the acrylic surface with UV-cured inks. There is zero paper sheet or risk of peeling."
-        },
-        {
-          "q": "Are mounting studs provided in the box?",
-          "a": "Yes! All 4 stainless steel standoff studs, wall plugs, and screws are included inside the box for immediate installation."
-        },
-        {
-          "q": "How do I clean and maintain the frame?",
-          "a": "Simply wipe gently with a soft dry or slightly damp microfiber cloth. Avoid abrasive detergents or alcohol wipes."
-        },
-        {
-          "q": "Can I order custom dimensions?",
-          "a": "Yes! We craft frames from 12x18 inches up to 6x4 feet at our Dilsukhnagar workshop. WhatsApp us for custom sizes."
+          "id": "var-pt-4",
+          "size": "30 x 48 inches (Grand Wall Size)",
+          "dimensionsCm": "75 x 120 cm",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 7999,
+          "mrp": 14999,
+          "sku": "AG-TIRUPA-4",
+          "inStock": true,
+          "stockCount": 15,
+          "_id": "6aff29956c36f2bb2c8c5f93"
         }
       ]
     },
-    "description": "ggggggggggggggggggggggggggggg",
+    "rating": 4.9,
+    "reviewCount": 48,
+    "reviews": [],
+    "shippingHighlights": [
+      "Safe multi-layer packaging standard",
+      "Zero transit damage guarantee"
+    ],
+    "shortDescription": "Magnificent Lord Venkateswara Balaji wall art with dual-layer acrylic and golden warm backlit LED aura.",
+    "specifications": [
+      {
+        "label": "Art Material",
+        "value": "Premium Acrylic with CNC Beveled Edges",
+        "_id": "6aff29956c36f2bb2c8c5f9c"
+      },
+      {
+        "label": "Lighting Technology",
+        "value": "Epistar Ambient Glow LED Perimeter (12V Safe)",
+        "_id": "6aff29956c36f2bb2c8c5f9d"
+      }
+    ],
+    "subtitle": "Sacred Sanctum 3D Gold Relief with Multi-Layer LED Halo Illumination",
+    "tags": [
+      "Balaji",
+      "Venkateswara",
+      "Tirupati",
+      "God Photo Frame",
+      "Devotional Art",
+      "3D LED"
+    ],
+    "title": "Tirupati Balaji 3D LED Divine Wall Art",
+    "updatedAt": "2026-11-30T13:27:09.728Z",
+    "variants": [
+      {
+        "id": "var-pt-1",
+        "size": "12 x 18 inches",
+        "dimensionsCm": "30 x 45 cm",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "LED Backlit (12V Adapter)",
+        "price": 2499,
+        "mrp": 4999,
+        "sku": "AG-TIRUPA-1",
+        "inStock": true,
+        "stockCount": 45,
+        "_id": "6aff29956c36f2bb2c8c5f8c"
+      },
+      {
+        "id": "var-pt-2",
+        "size": "18 x 24 inches",
+        "dimensionsCm": "45 x 60 cm",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "LED Backlit (12V Adapter)",
+        "price": 3499,
+        "mrp": 6999,
+        "sku": "AG-TIRUPA-2",
+        "inStock": true,
+        "stockCount": 50,
+        "_id": "6aff29956c36f2bb2c8c5f8d"
+      },
+      {
+        "id": "var-pt-3",
+        "size": "24 x 36 inches",
+        "dimensionsCm": "60 x 90 cm",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "LED Backlit (12V Adapter)",
+        "price": 5499,
+        "mrp": 9999,
+        "sku": "AG-TIRUPA-3",
+        "inStock": true,
+        "stockCount": 30,
+        "_id": "6aff29956c36f2bb2c8c5f8e"
+      },
+      {
+        "id": "var-pt-4",
+        "size": "30 x 48 inches (Grand Wall Size)",
+        "dimensionsCm": "75 x 120 cm",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "LED Backlit (12V Adapter)",
+        "price": 7999,
+        "mrp": 14999,
+        "sku": "AG-TIRUPA-4",
+        "inStock": true,
+        "stockCount": 15,
+        "_id": "6aff29956c36f2bb2c8c5f8f"
+      }
+    ]
+  },
+  {
+    "slug": "personalized-family-heirloom-gold-script-acrylic-frame",
+    "artStyle": "Custom Photo Frames",
+    "baseMrp": 1799,
+    "basePrice": 899,
+    "categoryName": "Family & Baby Frames",
+    "categorySlug": "family-baby-frames",
+    "createdAt": "2026-11-30T13:26:46.076Z",
+    "description": "Celebrate family heritage with our mastercrafted heirloom acrylic frame. Personalize with your family name or wedding vow in shining 24K gold foil script across the bottom of the crystal acrylic.",
     "discountPercentage": 50,
     "enableFrameOptions": true,
     "hasLedBacklight": false,
-    "id": "prod-1796040425249-jv99",
+    "id": "6ae89187382113ccb9a5423a",
     "images": [
-      "/images/collections/custom-portrait-frame.jpg"
+      "/images/mockups/personalized-family-heirloom-gold-script-acrylic-frame/primary-square.jpg",
+      "/images/mockups/personalized-family-heirloom-gold-script-acrylic-frame/mockup-living-room.jpg",
+      "/images/mockups/personalized-family-heirloom-gold-script-acrylic-frame/mockup-foyer.jpg",
+      "/images/mockups/personalized-family-heirloom-gold-script-acrylic-frame/mockup-interior.jpg",
+      "/images/mockups/personalized-family-heirloom-gold-script-acrylic-frame/mockup-detail.jpg",
+      "/images/mockups/personalized-family-heirloom-gold-script-acrylic-frame/mockup-artistic.jpg"
     ],
-    "isBestseller": false,
+    "isBestseller": true,
+    "isFeatured": true,
+    "isNewArrival": true,
+    "materialAndCare": [
+      "Protected from UV and ambient humidity",
+      "Never fades or yellows"
+    ],
+    "models": [],
+    "orientation": "horizontal",
+    "orientationVariants": {
+      "landscape": [],
+      "portrait": [],
+      "round": [],
+      "square": []
+    },
+    "rating": 4.9,
+    "reviewCount": 48,
+    "reviews": [],
+    "shippingHighlights": [
+      "Dispatched in 48h after digital WhatsApp proof approval"
+    ],
+    "shortDescription": "Cherished family heirlooms printed with high-gloss depth and custom 24K gold foil surname inscriptions.",
+    "specifications": [
+      {
+        "label": "Personalization",
+        "value": "Custom Gold Foil Name & Established Year Script",
+        "_id": "6ae89187382113ccb9a5423e"
+      },
+      {
+        "label": "Clarity Rating",
+        "value": "99.2% Museum Optical Transparency",
+        "_id": "6ae89187382113ccb9a5423f"
+      },
+      {
+        "label": "Mounting Style",
+        "value": "Brushed gold standoff corner studs included",
+        "_id": "6ae89187382113ccb9a54240"
+      }
+    ],
+    "subtitle": "Custom Surname, Established Year & Multi-Photo Collage on 5MM Acrylic",
+    "tags": [
+      "Family Photo Frame",
+      "Baby Frame",
+      "Gold Script",
+      "Heirloom",
+      "Wall Decor"
+    ],
+    "title": "Personalized Family Heirloom Acrylic Wall Frame with Gold Foil Script",
+    "updatedAt": "2026-11-30T13:27:09.536Z",
+    "variants": [
+      {
+        "id": "var-fh1",
+        "size": "20 x 14 inches",
+        "dimensionsCm": "50 x 35 cm",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "No Lighting (Pure Art)",
+        "price": 2299,
+        "mrp": 4599,
+        "sku": "AG-FAM-2014",
+        "inStock": true,
+        "stockCount": 95,
+        "_id": "6ae89187382113ccb9a5423b"
+      },
+      {
+        "id": "var-fh2",
+        "size": "30 x 20 inches",
+        "dimensionsCm": "75 x 50 cm",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "No Lighting (Pure Art)",
+        "price": 3899,
+        "mrp": 7299,
+        "sku": "AG-FAM-3020",
+        "inStock": true,
+        "stockCount": 50,
+        "_id": "6ae89187382113ccb9a5423c"
+      },
+      {
+        "id": "var-fh3",
+        "size": "40 x 26 inches",
+        "dimensionsCm": "100 x 65 cm",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "No Lighting (Pure Art)",
+        "price": 5999,
+        "mrp": 10999,
+        "sku": "AG-FAM-4026",
+        "inStock": true,
+        "stockCount": 30,
+        "_id": "6ae89187382113ccb9a5423d"
+      }
+    ]
+  },
+  {
+    "slug": "custom-couple-wedding-vows-acrylic-keepsake-frame",
+    "artStyle": "Custom Wedding Acrylic",
+    "baseMrp": 1799,
+    "basePrice": 899,
+    "categoryName": "Couple & Wedding Frames",
+    "categorySlug": "couple-wedding-frames",
+    "createdAt": "2026-11-30T13:26:27.461Z",
+    "description": "Turn your sacred marriage ceremonies and romantic milestones into museum-quality heirlooms. We print your high-res photography with Swiss UV inks directly on 4mm cast acrylic with personalized gold script names and wedding dates.",
+    "discountPercentage": 50,
+    "enableFrameOptions": true,
+    "hasLedBacklight": false,
+    "id": "6ae89187382113ccb9a54290",
+    "images": [
+      "/images/mockups/custom-couple-wedding-vows-acrylic-keepsake-frame/primary-square.jpg",
+      "/images/mockups/custom-couple-wedding-vows-acrylic-keepsake-frame/mockup-living-room.jpg",
+      "/images/mockups/custom-couple-wedding-vows-acrylic-keepsake-frame/mockup-foyer.jpg",
+      "/images/mockups/custom-couple-wedding-vows-acrylic-keepsake-frame/mockup-interior.jpg",
+      "/images/mockups/custom-couple-wedding-vows-acrylic-keepsake-frame/mockup-detail.jpg",
+      "/images/mockups/custom-couple-wedding-vows-acrylic-keepsake-frame/mockup-artistic.jpg"
+    ],
+    "isBestseller": true,
+    "isFeatured": true,
+    "isNewArrival": true,
+    "materialAndCare": [
+      "Microfiber wipe only"
+    ],
+    "models": [],
+    "orientation": "vertical",
+    "orientationVariants": {
+      "landscape": [],
+      "portrait": [],
+      "round": [],
+      "square": []
+    },
+    "rating": 4.9,
+    "reviewCount": 48,
+    "reviews": [],
+    "shippingHighlights": [
+      "Insured 5-layer crate packaging"
+    ],
+    "shortDescription": "Immortalize your most cherished vows and bridal portraits on diamond-polished acrylic.",
+    "specifications": [
+      {
+        "label": "Customization",
+        "value": "WhatsApp Proof Approval Before Print",
+        "_id": "6ae89187382113ccb9a54293"
+      },
+      {
+        "label": "Lighting",
+        "value": "3000K Epistar Warm SMD LED with 12V 2A Adapter",
+        "_id": "6ae89187382113ccb9a54294"
+      }
+    ],
+    "subtitle": "Couple Names, Wedding Date & Vows Rendered in Crystal Optical Depth",
+    "tags": [
+      "Couple Frame",
+      "Wedding Keepsake",
+      "Anniversary Gift",
+      "Wedding Vows",
+      "Acrylic Frame"
+    ],
+    "title": "Customized Wedding Vows & Couple Acrylic Keepsake Frame",
+    "updatedAt": "2026-11-30T13:27:09.344Z",
+    "variants": [
+      {
+        "id": "var-wed1",
+        "size": "12 x 18 inches",
+        "dimensionsCm": "30 x 45 cm",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "Warm LED Backlit (12V Adapter)",
+        "price": 2499,
+        "mrp": 4999,
+        "sku": "AG-WED-1218",
+        "inStock": true,
+        "stockCount": 40,
+        "_id": "6ae89187382113ccb9a54291"
+      },
+      {
+        "id": "var-wed2",
+        "size": "18 x 24 inches",
+        "dimensionsCm": "45 x 60 cm",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "Warm LED Backlit (12V Adapter)",
+        "price": 3699,
+        "mrp": 6999,
+        "sku": "AG-WED-1824",
+        "inStock": true,
+        "stockCount": 30,
+        "_id": "6ae89187382113ccb9a54292"
+      }
+    ]
+  },
+  {
+    "slug": "luxury-beveled-floating-border-acrylic-masterpiece-frame",
+    "artStyle": "Museum Gallery Framing",
+    "baseMrp": 1999,
+    "basePrice": 999,
+    "categoryName": "Personalized Gifts",
+    "categorySlug": "personalized-gifts",
+    "createdAt": "2026-11-30T13:26:08.506Z",
+    "description": "Elevate your interiors with our flagship premium framing profile. Featuring optical-grade 4mm cast acrylic with diamond-cut 45-degree chamfered edges, an integrated floating wall-offset suspension system, and subtle gold-embossed accent liners that transform any photograph or artwork into a gallery centerpiece.",
+    "discountPercentage": 50,
+    "enableFrameOptions": true,
+    "hasLedBacklight": false,
+    "id": "6ae89187382113ccb9a542b3",
+    "images": [
+      "/images/mockups/luxury-beveled-floating-border-acrylic-masterpiece-frame/primary-square.jpg",
+      "/images/mockups/luxury-beveled-floating-border-acrylic-masterpiece-frame/mockup-living-room.jpg",
+      "/images/mockups/luxury-beveled-floating-border-acrylic-masterpiece-frame/mockup-foyer.jpg",
+      "/images/mockups/luxury-beveled-floating-border-acrylic-masterpiece-frame/mockup-interior.jpg",
+      "/images/mockups/luxury-beveled-floating-border-acrylic-masterpiece-frame/mockup-detail.jpg",
+      "/images/mockups/luxury-beveled-floating-border-acrylic-masterpiece-frame/mockup-artistic.jpg"
+    ],
+    "isBestseller": true,
+    "isFeatured": true,
+    "isNewArrival": true,
+    "materialAndCare": [
+      "Microfiber wipe only."
+    ],
+    "models": [],
+    "orientation": "vertical",
+    "orientationVariants": {
+      "landscape": [],
+      "portrait": [],
+      "round": [],
+      "square": []
+    },
+    "rating": 4.9,
+    "reviewCount": 48,
+    "reviews": [],
+    "shippingHighlights": [
+      "Transit Safe Guarantee"
+    ],
+    "shortDescription": "Museum-standard frameless floating acrylic design engineered for prestige family & sacred photography.",
+    "specifications": [
+      {
+        "label": "Finish",
+        "value": "Diamond Chamfered Cast Acrylic with Gold Perimeter Inlay",
+        "_id": "6ae89187382113ccb9a542b6"
+      },
+      {
+        "label": "Mounting",
+        "value": "Engineered Floating Standoff System",
+        "_id": "6ae89187382113ccb9a542b7"
+      }
+    ],
+    "subtitle": "Bespoke Milestone Dedication & Laser-Faceted Floating Bevels in Luxury Box",
+    "tags": [
+      "Personalized Gifts",
+      "Milestone Keepsake",
+      "Gift Plaque",
+      "Luxury Acrylic",
+      "Custom Gift"
+    ],
+    "title": "Personalized Luxury Milestone Keepsake & Acrylic Gift Plaque",
+    "updatedAt": "2026-11-30T13:27:08.071Z",
+    "variants": [
+      {
+        "id": "var-prem-frame1",
+        "size": "14 x 20 inches",
+        "dimensionsCm": "35 x 50 cm",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "No Lighting (Pure Art)",
+        "price": 2699,
+        "mrp": 5299,
+        "sku": "AG-PREM-1420",
+        "inStock": true,
+        "stockCount": 30,
+        "_id": "6ae89187382113ccb9a542b4"
+      },
+      {
+        "id": "var-prem-frame2",
+        "size": "20 x 28 inches",
+        "dimensionsCm": "50 x 70 cm",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "No Lighting (Pure Art)",
+        "price": 3999,
+        "mrp": 7699,
+        "sku": "AG-PREM-2028",
+        "inStock": true,
+        "stockCount": 22,
+        "_id": "6ae89187382113ccb9a542b5"
+      }
+    ]
+  },
+  {
+    "slug": "motorized-360-rotating-led-cylinder-photo-lamp",
+    "artStyle": "Motorized Illuminated Lamp",
+    "baseMrp": 4999,
+    "basePrice": 2499,
+    "categoryName": "360° Rotating Lamps",
+    "categorySlug": "360-rotating-photo-lamps",
+    "categorySlugs": [
+      "360-rotating-photo-lamps"
+    ],
+    "createdAt": "2026-11-30T13:26:06.217Z",
+    "description": "Watch your treasured memories gently revolve in warm golden light. Our signature motorized 360-degree rotating photo lamp features a continuous whisper-silent micro-gear motor that smoothly rotates a 4-to-5 photograph cylindrical acrylic collage. Emitting a soothing 3000K ambient glow with low-voltage 12V BIS certified power, it serves as an enchanting bedside lamp and a captivating conversation piece for any home.",
+    "discountPercentage": 50,
+    "enableFrameOptions": true,
+    "hasLedBacklight": true,
+    "id": "6ae89187382113ccb9a542ca",
+    "images": [
+      "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/primary-square.jpg",
+      "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-living-room.jpg",
+      "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-foyer.jpg",
+      "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-interior.jpg",
+      "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-detail.jpg",
+      "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-artistic.jpg"
+    ],
+    "isBestseller": true,
     "isFeatured": true,
     "isNewArrival": true,
     "materialAndCare": [
@@ -201,261 +612,767 @@
     ],
     "models": [
       {
-        "id": "1",
-        "name": "1",
-        "image": "/images/collections/custom-portrait-frame.jpg",
+        "id": "M-2",
+        "name": "M-2",
+        "image": "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-interior.jpg",
         "isPopular": false,
-        "mockups": [],
-        "_id": "6b0d66e9995a4c55f8ed0a72"
+        "mockups": [
+          "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-interior.jpg"
+        ],
+        "_id": "6b09376b8a776122c05a9b80"
+      },
+      {
+        "id": "M-3",
+        "name": "M-3",
+        "image": "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-detail.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-detail.jpg"
+        ],
+        "_id": "6b09376b8a776122c05a9b81"
+      },
+      {
+        "id": "M-4",
+        "name": "M-4",
+        "image": "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-artistic.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-artistic.jpg"
+        ],
+        "_id": "6b09376b8a776122c05a9b82"
       }
     ],
     "orientation": "vertical",
     "orientationVariants": {
       "portrait": [
         {
-          "id": "size-1",
-          "size": "12 x 18 inches",
-          "dimensionsCm": "1.5 sq.ft",
+          "id": "var-rot-1",
+          "size": "4 x 4 inches Cylinder",
+          "dimensionsCm": "0.1 sq.ft",
           "finish": "Acrylic Ultra-Gloss",
-          "lighting": "No Lighting (Pure Art)",
+          "lighting": "LED Backlit (12V Adapter)",
           "price": 2499,
           "mrp": 4999,
-          "sku": "AG-SSSSSS-1",
+          "sku": "AG-MOTORI-1",
           "inStock": true,
-          "stockCount": 45,
-          "_id": "6b0d66e9995a4c55f8ed0a7b"
+          "stockCount": 35,
+          "_id": "6b0937ab99a159bb28e10838"
         },
         {
-          "id": "size-2",
-          "size": "18 x 24 inches",
-          "dimensionsCm": "3.0 sq.ft",
+          "id": "var-rot-2",
+          "size": "4 x 6  inches Grand Cylinder",
+          "dimensionsCm": "0.2 sq.ft",
           "finish": "Acrylic Ultra-Gloss",
-          "lighting": "No Lighting (Pure Art)",
-          "price": 3449,
-          "mrp": 6799,
-          "sku": "AG-SSSSSS-2",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 3299,
+          "mrp": 6299,
+          "sku": "AG-MOTORI-2",
           "inStock": true,
-          "stockCount": 60,
-          "_id": "6b0d66e9995a4c55f8ed0a7c"
-        },
-        {
-          "id": "size-3",
-          "size": "24 x 36 inches",
-          "dimensionsCm": "6.0 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "No Lighting (Pure Art)",
-          "price": 5173,
-          "mrp": 9998,
-          "sku": "AG-SSSSSS-3",
-          "inStock": true,
-          "stockCount": 30,
-          "_id": "6b0d66e9995a4c55f8ed0a7d"
-        },
-        {
-          "id": "size-4",
-          "size": "30 x 48 inches (Grand Wall Size)",
-          "dimensionsCm": "10.0 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "No Lighting (Pure Art)",
-          "price": 7747,
-          "mrp": 14997,
-          "sku": "AG-SSSSSS-4",
-          "inStock": true,
-          "stockCount": 15,
-          "_id": "6b0d66e9995a4c55f8ed0a7e"
+          "stockCount": 40,
+          "_id": "6b0937ab99a159bb28e10839"
         }
       ],
       "landscape": [
         {
-          "id": "size-1",
-          "size": "12 x 18 inches",
-          "dimensionsCm": "1.5 sq.ft",
+          "id": "var-rot-1",
+          "size": "4 x 4 inches Cylinder",
+          "dimensionsCm": "0.1 sq.ft",
           "finish": "Acrylic Ultra-Gloss",
-          "lighting": "No Lighting (Pure Art)",
+          "lighting": "LED Backlit (12V Adapter)",
           "price": 2499,
           "mrp": 4999,
-          "sku": "AG-SSSSSS-1",
+          "sku": "AG-MOTORI-1",
           "inStock": true,
-          "stockCount": 45,
-          "_id": "6b0d66e9995a4c55f8ed0a77"
+          "stockCount": 35,
+          "_id": "6b0937ab99a159bb28e10836"
         },
         {
-          "id": "size-2",
-          "size": "18 x 24 inches",
-          "dimensionsCm": "3.0 sq.ft",
+          "id": "var-rot-2",
+          "size": "4 x 6  inches Grand Cylinder",
+          "dimensionsCm": "0.2 sq.ft",
           "finish": "Acrylic Ultra-Gloss",
-          "lighting": "No Lighting (Pure Art)",
-          "price": 3449,
-          "mrp": 6799,
-          "sku": "AG-SSSSSS-2",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 3299,
+          "mrp": 6299,
+          "sku": "AG-MOTORI-2",
           "inStock": true,
-          "stockCount": 60,
-          "_id": "6b0d66e9995a4c55f8ed0a78"
-        },
-        {
-          "id": "size-3",
-          "size": "24 x 36 inches",
-          "dimensionsCm": "6.0 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "No Lighting (Pure Art)",
-          "price": 5173,
-          "mrp": 9998,
-          "sku": "AG-SSSSSS-3",
-          "inStock": true,
-          "stockCount": 30,
-          "_id": "6b0d66e9995a4c55f8ed0a79"
-        },
-        {
-          "id": "size-4",
-          "size": "30 x 48 inches (Grand Wall Size)",
-          "dimensionsCm": "10.0 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "No Lighting (Pure Art)",
-          "price": 7747,
-          "mrp": 14997,
-          "sku": "AG-SSSSSS-4",
-          "inStock": true,
-          "stockCount": 15,
-          "_id": "6b0d66e9995a4c55f8ed0a7a"
+          "stockCount": 40,
+          "_id": "6b0937ab99a159bb28e10837"
         }
       ],
       "square": [
         {
-          "id": "size-1",
-          "size": "12 x 18 inches",
-          "dimensionsCm": "1.5 sq.ft",
+          "id": "var-rot-1",
+          "size": "4 x 4 inches Cylinder",
+          "dimensionsCm": "0.1 sq.ft",
           "finish": "Acrylic Ultra-Gloss",
-          "lighting": "No Lighting (Pure Art)",
+          "lighting": "LED Backlit (12V Adapter)",
           "price": 2499,
           "mrp": 4999,
-          "sku": "AG-SSSSSS-1",
+          "sku": "AG-MOTORI-1",
           "inStock": true,
-          "stockCount": 45,
-          "_id": "6b0d66e9995a4c55f8ed0a73"
+          "stockCount": 35,
+          "_id": "6b0937ab99a159bb28e10834"
         },
         {
-          "id": "size-2",
-          "size": "18 x 24 inches",
-          "dimensionsCm": "3.0 sq.ft",
+          "id": "var-rot-2",
+          "size": "4 x 6  inches Grand Cylinder",
+          "dimensionsCm": "0.2 sq.ft",
           "finish": "Acrylic Ultra-Gloss",
-          "lighting": "No Lighting (Pure Art)",
-          "price": 3449,
-          "mrp": 6799,
-          "sku": "AG-SSSSSS-2",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 3299,
+          "mrp": 6299,
+          "sku": "AG-MOTORI-2",
           "inStock": true,
-          "stockCount": 60,
-          "_id": "6b0d66e9995a4c55f8ed0a74"
-        },
-        {
-          "id": "size-3",
-          "size": "24 x 36 inches",
-          "dimensionsCm": "6.0 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "No Lighting (Pure Art)",
-          "price": 5173,
-          "mrp": 9998,
-          "sku": "AG-SSSSSS-3",
-          "inStock": true,
-          "stockCount": 30,
-          "_id": "6b0d66e9995a4c55f8ed0a75"
-        },
-        {
-          "id": "size-4",
-          "size": "30 x 48 inches (Grand Wall Size)",
-          "dimensionsCm": "10.0 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "No Lighting (Pure Art)",
-          "price": 7747,
-          "mrp": 14997,
-          "sku": "AG-SSSSSS-4",
-          "inStock": true,
-          "stockCount": 15,
-          "_id": "6b0d66e9995a4c55f8ed0a76"
+          "stockCount": 40,
+          "_id": "6b0937ab99a159bb28e10835"
         }
       ]
     },
-    "rating": 0,
-    "reviewCount": 0,
+    "rating": 4.9,
+    "reviewCount": 48,
     "reviews": [],
     "shape": "portrait",
     "shippingHighlights": [
       "Safe multi-layer packaging standard",
       "Zero transit damage guarantee"
     ],
-    "shortDescription": "ggggggggggggggggggggggggggggg",
-    "slug": "ssssssssssssss",
+    "shortDescription": "Motorized 360-degree cylindrical lamps glowing warmly with multiple cherished photographs.",
     "specifications": [
       {
         "label": "Art Material",
         "value": "Premium Acrylic with CNC Beveled Edges",
-        "_id": "6b0d66e9995a4c55f8ed0a7f"
+        "_id": "6b0937ab99a159bb28e1082f"
       },
       {
         "label": "Lighting Technology",
-        "value": "Non-Lit Museum Art",
-        "_id": "6b0d66e9995a4c55f8ed0a80"
+        "value": "Epistar Ambient Glow LED Perimeter (12V Safe)",
+        "_id": "6b0937ab99a159bb28e10830"
       }
     ],
     "subtitle": "Handcrafted Museum Grade Cast Acrylic",
     "tags": [
-      "Acrylic Photo Frame",
-      "Hyderabad",
-      "Wall Decor"
+      "Rotating Photo Lamp",
+      "360 Rotating",
+      "Cylinder Lamp",
+      "LED Memory Lamp"
     ],
-    "title": "ssssssssssssss",
-    "updatedAt": "2026-11-30T12:07:05.251Z",
+    "title": "Motorized 360° Rotating Cylindrical LED Photo Lamp",
+    "updatedAt": "2026-11-30T13:27:07.876Z",
     "variants": [
       {
-        "id": "size-1",
+        "id": "var-rot-1",
+        "size": "4 x 4 inches Cylinder",
+        "dimensionsCm": "0.1 sq.ft",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "LED Backlit (12V Adapter)",
+        "price": 2499,
+        "mrp": 4999,
+        "sku": "AG-MOTORI-1",
+        "inStock": true,
+        "stockCount": 35,
+        "_id": "6b0937ab99a159bb28e1082d"
+      },
+      {
+        "id": "var-rot-2",
+        "size": "4 x 6  inches Grand Cylinder",
+        "dimensionsCm": "0.2 sq.ft",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "LED Backlit (12V Adapter)",
+        "price": 3299,
+        "mrp": 6299,
+        "sku": "AG-MOTORI-2",
+        "inStock": true,
+        "stockCount": 40,
+        "_id": "6b0937ab99a159bb28e1082e"
+      }
+    ]
+  },
+  {
+    "slug": "enchanted-liquid-gold-glitter-acrylic-photo-frame",
+    "artStyle": "Glitter Shimmer Acrylic",
+    "baseMrp": 2499,
+    "basePrice": 1299,
+    "categoryName": "Glitter Photo Frames",
+    "categorySlug": "glitter-photo-frames",
+    "categorySlugs": [
+      "glitter-photo-frames"
+    ],
+    "createdAt": "2026-11-30T13:26:06.000Z",
+    "description": "Make your favourite memories shine with Premium Glitter Photo Frames from Abhi’s Gifts.\n\nOur Glitter Frames are specially crafted using high-quality photo paper, a separate glitter sheet lamination and a sturdy MDF backing for a beautiful and attractive finish.\n\nProduct Features:\n• High-Quality Photo Paper Printing\n• Separate Glitter Sheet Lamination\n• Attractive Colourful Glitter Effect\n• Strong MDF Back Support\n• Premium Moulding Frame Finish\n• Multiple Sizes Available\n• Carefully Prepared for Safe Delivery\n\nManufacturing Process:\n1. Customer photos are printed on photo paper.\n2. A separate glitter sheet is laminated over the printed photo.\n3. The laminated photo is pasted onto an MDF backing sheet.\n4. The finished product is fitted into an available frame moulding.\n\nSpecial Combo Offer:\n2 Glitter Frames – ₹999\n\nPerfect for:\n• Birthday Gifts\n• Anniversary Gifts\n• Wedding Memories\n• Couple Photos\n• Family Photos\n• Home Decoration\n\nMoulding Note: Frames are finished using the moulding designs currently available at Abhi’s Gifts.\n\nAbhi’s Gifts – Frame Your Memories.",
+    "discountPercentage": 48,
+    "enableFrameOptions": true,
+    "hasLedBacklight": false,
+    "id": "6ae89187382113ccb9a542bc",
+    "images": [
+      "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
+      "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
+      "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-foyer.jpg",
+      "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
+      "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-detail.jpg",
+      "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-artistic.jpg"
+    ],
+    "isBestseller": true,
+    "isFeatured": true,
+    "isNewArrival": true,
+    "materialAndCare": [
+      "Clean gently with dry microfiber cloth",
+      "Keep away from abrasive chemical cleaners"
+    ],
+    "models": [
+      {
+        "id": "M-18",
+        "name": "M-18",
+        "image": "https://res.cloudinary.com/pwjyb57h/image/upload/v1795275935/abhi-gifts/uploads/gbboh9y7ila74vzqwnzi.jpg",
+        "isPopular": true,
+        "mockups": [
+          "https://res.cloudinary.com/pwjyb57h/image/upload/v1795275935/abhi-gifts/uploads/gbboh9y7ila74vzqwnzi.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg"
+        ],
+        "_id": "6b029bdda5436e76103c3b7b"
+      },
+      {
+        "id": "M-10",
+        "name": "M-10",
+        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
+        "isPopular": true,
+        "mockups": [
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg"
+        ],
+        "_id": "6b029bdda5436e76103c3b7c"
+      },
+      {
+        "id": "M-1",
+        "name": "M-1",
+        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
+        "isPopular": true,
+        "mockups": [
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg"
+        ],
+        "_id": "6b029bdda5436e76103c3b7d"
+      },
+      {
+        "id": "M-2",
+        "name": "M-2",
+        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg"
+        ],
+        "_id": "6b029bdda5436e76103c3b7e"
+      },
+      {
+        "id": "M-3",
+        "name": "M-3",
+        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg"
+        ],
+        "_id": "6b029bdda5436e76103c3b7f"
+      },
+      {
+        "id": "M-4",
+        "name": "M-4",
+        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg"
+        ],
+        "_id": "6b029bdda5436e76103c3b80"
+      },
+      {
+        "id": "M-5",
+        "name": "M-5",
+        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg"
+        ],
+        "_id": "6b029bdda5436e76103c3b81"
+      },
+      {
+        "id": "M-6",
+        "name": "M-6",
+        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg"
+        ],
+        "_id": "6b029bdda5436e76103c3b82"
+      },
+      {
+        "id": "M-7",
+        "name": "M-7",
+        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg"
+        ],
+        "_id": "6b029bdda5436e76103c3b83"
+      },
+      {
+        "id": "M-8",
+        "name": "M-8",
+        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg"
+        ],
+        "_id": "6b029bdda5436e76103c3b84"
+      },
+      {
+        "id": "M-9",
+        "name": "M-9",
+        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg"
+        ],
+        "_id": "6b029bdda5436e76103c3b85"
+      },
+      {
+        "id": "M-11",
+        "name": "M-11",
+        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg"
+        ],
+        "_id": "6b029bdda5436e76103c3b86"
+      },
+      {
+        "id": "M-12",
+        "name": "M-12",
+        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg"
+        ],
+        "_id": "6b029bdda5436e76103c3b87"
+      },
+      {
+        "id": "M-13",
+        "name": "M-13",
+        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg"
+        ],
+        "_id": "6b029bdda5436e76103c3b88"
+      },
+      {
+        "id": "M-14",
+        "name": "M-14",
+        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg"
+        ],
+        "_id": "6b029bdda5436e76103c3b89"
+      },
+      {
+        "id": "M-15",
+        "name": "M-15",
+        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg"
+        ],
+        "_id": "6b029bdda5436e76103c3b8a"
+      },
+      {
+        "id": "M-16",
+        "name": "M-16",
+        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg"
+        ],
+        "_id": "6b029bdda5436e76103c3b8b"
+      },
+      {
+        "id": "M-17",
+        "name": "M-17",
+        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg"
+        ],
+        "_id": "6b029bdda5436e76103c3b8c"
+      },
+      {
+        "id": "M-19",
+        "name": "M-19",
+        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg"
+        ],
+        "_id": "6b029bdda5436e76103c3b8d"
+      },
+      {
+        "id": "M-20",
+        "name": "M-20",
+        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg"
+        ],
+        "_id": "6b029bdda5436e76103c3b8e"
+      },
+      {
+        "id": "M-21",
+        "name": "M-21",
+        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg"
+        ],
+        "_id": "6b029bdda5436e76103c3b8f"
+      },
+      {
+        "id": "M-22",
+        "name": "M-22",
+        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg"
+        ],
+        "_id": "6b029bdda5436e76103c3b90"
+      },
+      {
+        "id": "M-23",
+        "name": "M-23",
+        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg"
+        ],
+        "_id": "6b029bdda5436e76103c3b91"
+      },
+      {
+        "id": "M-24",
+        "name": "M-24",
+        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg"
+        ],
+        "_id": "6b029bdda5436e76103c3b92"
+      },
+      {
+        "id": "M-25",
+        "name": "M-25",
+        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
+          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg"
+        ],
+        "_id": "6b029bdda5436e76103c3b93"
+      }
+    ],
+    "orientation": "vertical",
+    "orientationVariants": {
+      "portrait": [
+        {
+          "id": "var-glit-1",
+          "size": "6 x 8 inches",
+          "dimensionsCm": "0.3 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "No Lighting (Pure Art)",
+          "price": 1299,
+          "mrp": 2499,
+          "sku": "AG-ENCHAN-1",
+          "inStock": true,
+          "stockCount": 45,
+          "_id": "6b0a9d8f437e334ed0b546a5"
+        },
+        {
+          "id": "var-glit-2",
+          "size": "8 x 10 inches",
+          "dimensionsCm": "0.6 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "No Lighting (Pure Art)",
+          "price": 1699,
+          "mrp": 3299,
+          "sku": "AG-ENCHAN-2",
+          "inStock": true,
+          "stockCount": 50,
+          "_id": "6b0a9d8f437e334ed0b546a6"
+        },
+        {
+          "id": "var-glit-3",
+          "size": "10 x 12 inches",
+          "dimensionsCm": "0.8 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "No Lighting (Pure Art)",
+          "price": 2199,
+          "mrp": 4199,
+          "sku": "AG-ENCHAN-3",
+          "inStock": true,
+          "stockCount": 35,
+          "_id": "6b0a9d8f437e334ed0b546a7"
+        },
+        {
+          "id": "var-glit-4",
+          "size": "12 x 18 inches",
+          "dimensionsCm": "1.5 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "No Lighting (Pure Art)",
+          "price": 2999,
+          "mrp": 5499,
+          "sku": "AG-ENCHAN-4",
+          "inStock": true,
+          "stockCount": 25,
+          "_id": "6b0a9d8f437e334ed0b546a8"
+        }
+      ],
+      "landscape": [
+        {
+          "id": "var-glit-1",
+          "size": "6 x 8 inches",
+          "dimensionsCm": "0.3 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "No Lighting (Pure Art)",
+          "price": 1299,
+          "mrp": 2499,
+          "sku": "AG-ENCHAN-1",
+          "inStock": true,
+          "stockCount": 45,
+          "_id": "6b0a9d8f437e334ed0b546a1"
+        },
+        {
+          "id": "var-glit-2",
+          "size": "8 x 10 inches",
+          "dimensionsCm": "0.6 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "No Lighting (Pure Art)",
+          "price": 1699,
+          "mrp": 3299,
+          "sku": "AG-ENCHAN-2",
+          "inStock": true,
+          "stockCount": 50,
+          "_id": "6b0a9d8f437e334ed0b546a2"
+        },
+        {
+          "id": "var-glit-3",
+          "size": "10 x 12 inches",
+          "dimensionsCm": "0.8 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "No Lighting (Pure Art)",
+          "price": 2199,
+          "mrp": 4199,
+          "sku": "AG-ENCHAN-3",
+          "inStock": true,
+          "stockCount": 35,
+          "_id": "6b0a9d8f437e334ed0b546a3"
+        },
+        {
+          "id": "var-glit-4",
+          "size": "12 x 18 inches",
+          "dimensionsCm": "1.5 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "No Lighting (Pure Art)",
+          "price": 2999,
+          "mrp": 5499,
+          "sku": "AG-ENCHAN-4",
+          "inStock": true,
+          "stockCount": 25,
+          "_id": "6b0a9d8f437e334ed0b546a4"
+        }
+      ],
+      "square": [
+        {
+          "id": "var-glit-1",
+          "size": "6 x 8 inches",
+          "dimensionsCm": "0.3 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "No Lighting (Pure Art)",
+          "price": 1299,
+          "mrp": 2499,
+          "sku": "AG-ENCHAN-1",
+          "inStock": true,
+          "stockCount": 45,
+          "_id": "6b0a9d8f437e334ed0b5469d"
+        },
+        {
+          "id": "var-glit-2",
+          "size": "8 x 10 inches",
+          "dimensionsCm": "0.6 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "No Lighting (Pure Art)",
+          "price": 1699,
+          "mrp": 3299,
+          "sku": "AG-ENCHAN-2",
+          "inStock": true,
+          "stockCount": 50,
+          "_id": "6b0a9d8f437e334ed0b5469e"
+        },
+        {
+          "id": "var-glit-3",
+          "size": "10 x 12 inches",
+          "dimensionsCm": "0.8 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "No Lighting (Pure Art)",
+          "price": 2199,
+          "mrp": 4199,
+          "sku": "AG-ENCHAN-3",
+          "inStock": true,
+          "stockCount": 35,
+          "_id": "6b0a9d8f437e334ed0b5469f"
+        },
+        {
+          "id": "var-glit-4",
+          "size": "12 x 18 inches",
+          "dimensionsCm": "1.5 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "No Lighting (Pure Art)",
+          "price": 2999,
+          "mrp": 5499,
+          "sku": "AG-ENCHAN-4",
+          "inStock": true,
+          "stockCount": 25,
+          "_id": "6b0a9d8f437e334ed0b546a0"
+        }
+      ]
+    },
+    "rating": 4.9,
+    "reviewCount": 48,
+    "reviews": [],
+    "shape": "portrait",
+    "shippingHighlights": [
+      "Safe multi-layer packaging standard",
+      "Zero transit damage guarantee"
+    ],
+    "shortDescription": "Specially crafted using high-quality photo paper, a separate glitter sheet lamination and a sturdy MDF backing for a beautiful and attractive finish.",
+    "specifications": [
+      {
+        "label": "Art Material",
+        "value": "Premium Acrylic with CNC Beveled Edges",
+        "_id": "6b0a9d8f437e334ed0b546a9"
+      },
+      {
+        "label": "Lighting Technology",
+        "value": "Non-Lit Museum Art",
+        "_id": "6b0a9d8f437e334ed0b546aa"
+      }
+    ],
+    "subtitle": "Handcrafted Museum Grade Cast Acrylic",
+    "tags": [
+      "Premium Glitter Photo Frames",
+      "Glitter Photo Frame",
+      "Glitter Sheet Lamination",
+      "MDF Backing",
+      "Combo Offer ₹999",
+      "Birthday Gifts",
+      "Anniversary Gifts",
+      "Wedding Memories",
+      "Couple Photos"
+    ],
+    "title": "Premium Glitter Photo Frames",
+    "updatedAt": "2026-11-30T13:27:07.669Z",
+    "variants": [
+      {
+        "id": "var-glit-1",
+        "size": "6 x 8 inches",
+        "dimensionsCm": "0.3 sq.ft",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "No Lighting (Pure Art)",
+        "price": 1299,
+        "mrp": 2499,
+        "sku": "AG-ENCHAN-1",
+        "inStock": true,
+        "stockCount": 45,
+        "_id": "6b0a9d8f437e334ed0b54680"
+      },
+      {
+        "id": "var-glit-2",
+        "size": "8 x 10 inches",
+        "dimensionsCm": "0.6 sq.ft",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "No Lighting (Pure Art)",
+        "price": 1699,
+        "mrp": 3299,
+        "sku": "AG-ENCHAN-2",
+        "inStock": true,
+        "stockCount": 50,
+        "_id": "6b0a9d8f437e334ed0b54681"
+      },
+      {
+        "id": "var-glit-3",
+        "size": "10 x 12 inches",
+        "dimensionsCm": "0.8 sq.ft",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "No Lighting (Pure Art)",
+        "price": 2199,
+        "mrp": 4199,
+        "sku": "AG-ENCHAN-3",
+        "inStock": true,
+        "stockCount": 35,
+        "_id": "6b0a9d8f437e334ed0b54682"
+      },
+      {
+        "id": "var-glit-4",
         "size": "12 x 18 inches",
         "dimensionsCm": "1.5 sq.ft",
         "finish": "Acrylic Ultra-Gloss",
         "lighting": "No Lighting (Pure Art)",
-        "price": 2499,
-        "mrp": 4999,
-        "sku": "AG-SSSSSS-1",
+        "price": 2999,
+        "mrp": 5499,
+        "sku": "AG-ENCHAN-4",
         "inStock": true,
-        "stockCount": 45,
-        "_id": "6b0d66e9995a4c55f8ed0a6e"
-      },
-      {
-        "id": "size-2",
-        "size": "18 x 24 inches",
-        "dimensionsCm": "3.0 sq.ft",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "No Lighting (Pure Art)",
-        "price": 3449,
-        "mrp": 6799,
-        "sku": "AG-SSSSSS-2",
-        "inStock": true,
-        "stockCount": 60,
-        "_id": "6b0d66e9995a4c55f8ed0a6f"
-      },
-      {
-        "id": "size-3",
-        "size": "24 x 36 inches",
-        "dimensionsCm": "6.0 sq.ft",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "No Lighting (Pure Art)",
-        "price": 5173,
-        "mrp": 9998,
-        "sku": "AG-SSSSSS-3",
-        "inStock": true,
-        "stockCount": 30,
-        "_id": "6b0d66e9995a4c55f8ed0a70"
-      },
-      {
-        "id": "size-4",
-        "size": "30 x 48 inches (Grand Wall Size)",
-        "dimensionsCm": "10.0 sq.ft",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "No Lighting (Pure Art)",
-        "price": 7747,
-        "mrp": 14997,
-        "sku": "AG-SSSSSS-4",
-        "inStock": true,
-        "stockCount": 15,
-        "_id": "6b0d66e9995a4c55f8ed0a71"
+        "stockCount": 25,
+        "_id": "6b0a9d8f437e334ed0b54683"
       }
     ]
   },
@@ -466,10 +1383,15 @@
     "basePrice": 2499,
     "categoryName": "LED Photo Frames",
     "categorySlug": "led-acrylic-photo-frames",
-    "createdAt": "2026-11-22T05:32:30.417Z",
+    "categorySlugs": [
+      "led-acrylic-photo-frames"
+    ],
+    "createdAt": "2026-11-30T13:26:05.586Z",
     "description": "A magical gift for anniversaries, birthdays, and milestones. Your uploaded photo is printed on optical grade acrylic and illuminated from behind with precision LED diodes. At night, it casts a soothing, romantic ambient light that illuminates your memories with warmth and clarity.",
     "discountPercentage": 0,
+    "enableFrameOptions": true,
     "hasLedBacklight": true,
+    "id": "6b027e6e5093473a07608a10",
     "images": [
       "/images/mockups/custom-led-backlit-acrylic-photo-frame/primary-square.jpg",
       "/images/mockups/custom-led-backlit-acrylic-photo-frame/mockup-living-room.jpg",
@@ -966,6 +1888,7 @@
     "rating": 4.9,
     "reviewCount": 48,
     "reviews": [],
+    "shape": "portrait",
     "shippingHighlights": [
       "Safe multi-layer packaging standard",
       "Zero transit damage guarantee"
@@ -992,7 +1915,7 @@
       "Night Light"
     ],
     "title": "Custom LED Backlit Night-Glow Acrylic Photo Frame",
-    "updatedAt": "2026-11-22T17:04:00.603Z",
+    "updatedAt": "2026-11-30T13:27:07.049Z",
     "variants": [
       {
         "id": "var-cled1",
@@ -1033,1361 +1956,6 @@
         "stockCount": 25,
         "_id": "6b032080cf75eef372497304"
       }
-    ],
-    "categorySlugs": [
-      "led-acrylic-photo-frames"
-    ],
-    "shape": "portrait",
-    "id": "6b027e6e5093473a07608a10"
-  },
-  {
-    "slug": "enchanted-liquid-gold-glitter-acrylic-photo-frame",
-    "title": "Premium Glitter Photo Frames",
-    "subtitle": "Handcrafted Museum Grade Cast Acrylic",
-    "shortDescription": "Specially crafted using high-quality photo paper, a separate glitter sheet lamination and a sturdy MDF backing for a beautiful and attractive finish.",
-    "description": "Make your favourite memories shine with Premium Glitter Photo Frames from Abhi’s Gifts.\n\nOur Glitter Frames are specially crafted using high-quality photo paper, a separate glitter sheet lamination and a sturdy MDF backing for a beautiful and attractive finish.\n\nProduct Features:\n• High-Quality Photo Paper Printing\n• Separate Glitter Sheet Lamination\n• Attractive Colourful Glitter Effect\n• Strong MDF Back Support\n• Premium Moulding Frame Finish\n• Multiple Sizes Available\n• Carefully Prepared for Safe Delivery\n\nManufacturing Process:\n1. Customer photos are printed on photo paper.\n2. A separate glitter sheet is laminated over the printed photo.\n3. The laminated photo is pasted onto an MDF backing sheet.\n4. The finished product is fitted into an available frame moulding.\n\nSpecial Combo Offer:\n2 Glitter Frames – ₹999\n\nPerfect for:\n• Birthday Gifts\n• Anniversary Gifts\n• Wedding Memories\n• Couple Photos\n• Family Photos\n• Home Decoration\n\nMoulding Note: Frames are finished using the moulding designs currently available at Abhi’s Gifts.\n\nAbhi’s Gifts – Frame Your Memories.",
-    "categorySlug": "glitter-photo-frames",
-    "categoryName": "Glitter Photo Frames",
-    "artStyle": "Glitter Shimmer Acrylic",
-    "orientation": "vertical",
-    "images": [
-      "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
-      "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
-      "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-foyer.jpg",
-      "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
-      "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-detail.jpg",
-      "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-artistic.jpg"
-    ],
-    "tags": [
-      "Premium Glitter Photo Frames",
-      "Glitter Photo Frame",
-      "Glitter Sheet Lamination",
-      "MDF Backing",
-      "Combo Offer ₹999",
-      "Birthday Gifts",
-      "Anniversary Gifts",
-      "Wedding Memories",
-      "Couple Photos"
-    ],
-    "isFeatured": true,
-    "isBestseller": true,
-    "isNewArrival": true,
-    "hasLedBacklight": false,
-    "basePrice": 1299,
-    "baseMrp": 2499,
-    "discountPercentage": 48,
-    "rating": 4.9,
-    "reviewCount": 48,
-    "variants": [
-      {
-        "id": "var-glit-1",
-        "size": "6 x 8 inches",
-        "dimensionsCm": "0.3 sq.ft",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "No Lighting (Pure Art)",
-        "price": 1299,
-        "mrp": 2499,
-        "sku": "AG-ENCHAN-1",
-        "inStock": true,
-        "stockCount": 45,
-        "_id": "6b0a9d8f437e334ed0b54680"
-      },
-      {
-        "id": "var-glit-2",
-        "size": "8 x 10 inches",
-        "dimensionsCm": "0.6 sq.ft",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "No Lighting (Pure Art)",
-        "price": 1699,
-        "mrp": 3299,
-        "sku": "AG-ENCHAN-2",
-        "inStock": true,
-        "stockCount": 50,
-        "_id": "6b0a9d8f437e334ed0b54681"
-      },
-      {
-        "id": "var-glit-3",
-        "size": "10 x 12 inches",
-        "dimensionsCm": "0.8 sq.ft",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "No Lighting (Pure Art)",
-        "price": 2199,
-        "mrp": 4199,
-        "sku": "AG-ENCHAN-3",
-        "inStock": true,
-        "stockCount": 35,
-        "_id": "6b0a9d8f437e334ed0b54682"
-      },
-      {
-        "id": "var-glit-4",
-        "size": "12 x 18 inches",
-        "dimensionsCm": "1.5 sq.ft",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "No Lighting (Pure Art)",
-        "price": 2999,
-        "mrp": 5499,
-        "sku": "AG-ENCHAN-4",
-        "inStock": true,
-        "stockCount": 25,
-        "_id": "6b0a9d8f437e334ed0b54683"
-      }
-    ],
-    "specifications": [
-      {
-        "label": "Art Material",
-        "value": "Premium Acrylic with CNC Beveled Edges",
-        "_id": "6b0a9d8f437e334ed0b546a9"
-      },
-      {
-        "label": "Lighting Technology",
-        "value": "Non-Lit Museum Art",
-        "_id": "6b0a9d8f437e334ed0b546aa"
-      }
-    ],
-    "materialAndCare": [
-      "Clean gently with dry microfiber cloth",
-      "Keep away from abrasive chemical cleaners"
-    ],
-    "shippingHighlights": [
-      "Safe multi-layer packaging standard",
-      "Zero transit damage guarantee"
-    ],
-    "reviews": [],
-    "createdAt": "2026-11-01T00:00:00.000Z",
-    "updatedAt": "2026-11-28T09:23:27.525Z",
-    "models": [
-      {
-        "id": "M-18",
-        "name": "M-18",
-        "image": "https://res.cloudinary.com/pwjyb57h/image/upload/v1795275935/abhi-gifts/uploads/gbboh9y7ila74vzqwnzi.jpg",
-        "isPopular": true,
-        "mockups": [
-          "https://res.cloudinary.com/pwjyb57h/image/upload/v1795275935/abhi-gifts/uploads/gbboh9y7ila74vzqwnzi.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg"
-        ],
-        "_id": "6b029bdda5436e76103c3b7b"
-      },
-      {
-        "id": "M-10",
-        "name": "M-10",
-        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
-        "isPopular": true,
-        "mockups": [
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg"
-        ],
-        "_id": "6b029bdda5436e76103c3b7c"
-      },
-      {
-        "id": "M-1",
-        "name": "M-1",
-        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
-        "isPopular": true,
-        "mockups": [
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg"
-        ],
-        "_id": "6b029bdda5436e76103c3b7d"
-      },
-      {
-        "id": "M-2",
-        "name": "M-2",
-        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg"
-        ],
-        "_id": "6b029bdda5436e76103c3b7e"
-      },
-      {
-        "id": "M-3",
-        "name": "M-3",
-        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg"
-        ],
-        "_id": "6b029bdda5436e76103c3b7f"
-      },
-      {
-        "id": "M-4",
-        "name": "M-4",
-        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg"
-        ],
-        "_id": "6b029bdda5436e76103c3b80"
-      },
-      {
-        "id": "M-5",
-        "name": "M-5",
-        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg"
-        ],
-        "_id": "6b029bdda5436e76103c3b81"
-      },
-      {
-        "id": "M-6",
-        "name": "M-6",
-        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg"
-        ],
-        "_id": "6b029bdda5436e76103c3b82"
-      },
-      {
-        "id": "M-7",
-        "name": "M-7",
-        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg"
-        ],
-        "_id": "6b029bdda5436e76103c3b83"
-      },
-      {
-        "id": "M-8",
-        "name": "M-8",
-        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg"
-        ],
-        "_id": "6b029bdda5436e76103c3b84"
-      },
-      {
-        "id": "M-9",
-        "name": "M-9",
-        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg"
-        ],
-        "_id": "6b029bdda5436e76103c3b85"
-      },
-      {
-        "id": "M-11",
-        "name": "M-11",
-        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg"
-        ],
-        "_id": "6b029bdda5436e76103c3b86"
-      },
-      {
-        "id": "M-12",
-        "name": "M-12",
-        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg"
-        ],
-        "_id": "6b029bdda5436e76103c3b87"
-      },
-      {
-        "id": "M-13",
-        "name": "M-13",
-        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg"
-        ],
-        "_id": "6b029bdda5436e76103c3b88"
-      },
-      {
-        "id": "M-14",
-        "name": "M-14",
-        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg"
-        ],
-        "_id": "6b029bdda5436e76103c3b89"
-      },
-      {
-        "id": "M-15",
-        "name": "M-15",
-        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg"
-        ],
-        "_id": "6b029bdda5436e76103c3b8a"
-      },
-      {
-        "id": "M-16",
-        "name": "M-16",
-        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg"
-        ],
-        "_id": "6b029bdda5436e76103c3b8b"
-      },
-      {
-        "id": "M-17",
-        "name": "M-17",
-        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg"
-        ],
-        "_id": "6b029bdda5436e76103c3b8c"
-      },
-      {
-        "id": "M-19",
-        "name": "M-19",
-        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg"
-        ],
-        "_id": "6b029bdda5436e76103c3b8d"
-      },
-      {
-        "id": "M-20",
-        "name": "M-20",
-        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg"
-        ],
-        "_id": "6b029bdda5436e76103c3b8e"
-      },
-      {
-        "id": "M-21",
-        "name": "M-21",
-        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg"
-        ],
-        "_id": "6b029bdda5436e76103c3b8f"
-      },
-      {
-        "id": "M-22",
-        "name": "M-22",
-        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg"
-        ],
-        "_id": "6b029bdda5436e76103c3b90"
-      },
-      {
-        "id": "M-23",
-        "name": "M-23",
-        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg"
-        ],
-        "_id": "6b029bdda5436e76103c3b91"
-      },
-      {
-        "id": "M-24",
-        "name": "M-24",
-        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg"
-        ],
-        "_id": "6b029bdda5436e76103c3b92"
-      },
-      {
-        "id": "M-25",
-        "name": "M-25",
-        "image": "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/primary-square.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-living-room.jpg",
-          "/images/mockups/enchanted-liquid-gold-glitter-acrylic-photo-frame/mockup-interior.jpg"
-        ],
-        "_id": "6b029bdda5436e76103c3b93"
-      }
-    ],
-    "orientationVariants": {
-      "portrait": [
-        {
-          "id": "var-glit-1",
-          "size": "6 x 8 inches",
-          "dimensionsCm": "0.3 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "No Lighting (Pure Art)",
-          "price": 1299,
-          "mrp": 2499,
-          "sku": "AG-ENCHAN-1",
-          "inStock": true,
-          "stockCount": 45,
-          "_id": "6b0a9d8f437e334ed0b546a5"
-        },
-        {
-          "id": "var-glit-2",
-          "size": "8 x 10 inches",
-          "dimensionsCm": "0.6 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "No Lighting (Pure Art)",
-          "price": 1699,
-          "mrp": 3299,
-          "sku": "AG-ENCHAN-2",
-          "inStock": true,
-          "stockCount": 50,
-          "_id": "6b0a9d8f437e334ed0b546a6"
-        },
-        {
-          "id": "var-glit-3",
-          "size": "10 x 12 inches",
-          "dimensionsCm": "0.8 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "No Lighting (Pure Art)",
-          "price": 2199,
-          "mrp": 4199,
-          "sku": "AG-ENCHAN-3",
-          "inStock": true,
-          "stockCount": 35,
-          "_id": "6b0a9d8f437e334ed0b546a7"
-        },
-        {
-          "id": "var-glit-4",
-          "size": "12 x 18 inches",
-          "dimensionsCm": "1.5 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "No Lighting (Pure Art)",
-          "price": 2999,
-          "mrp": 5499,
-          "sku": "AG-ENCHAN-4",
-          "inStock": true,
-          "stockCount": 25,
-          "_id": "6b0a9d8f437e334ed0b546a8"
-        }
-      ],
-      "landscape": [
-        {
-          "id": "var-glit-1",
-          "size": "6 x 8 inches",
-          "dimensionsCm": "0.3 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "No Lighting (Pure Art)",
-          "price": 1299,
-          "mrp": 2499,
-          "sku": "AG-ENCHAN-1",
-          "inStock": true,
-          "stockCount": 45,
-          "_id": "6b0a9d8f437e334ed0b546a1"
-        },
-        {
-          "id": "var-glit-2",
-          "size": "8 x 10 inches",
-          "dimensionsCm": "0.6 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "No Lighting (Pure Art)",
-          "price": 1699,
-          "mrp": 3299,
-          "sku": "AG-ENCHAN-2",
-          "inStock": true,
-          "stockCount": 50,
-          "_id": "6b0a9d8f437e334ed0b546a2"
-        },
-        {
-          "id": "var-glit-3",
-          "size": "10 x 12 inches",
-          "dimensionsCm": "0.8 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "No Lighting (Pure Art)",
-          "price": 2199,
-          "mrp": 4199,
-          "sku": "AG-ENCHAN-3",
-          "inStock": true,
-          "stockCount": 35,
-          "_id": "6b0a9d8f437e334ed0b546a3"
-        },
-        {
-          "id": "var-glit-4",
-          "size": "12 x 18 inches",
-          "dimensionsCm": "1.5 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "No Lighting (Pure Art)",
-          "price": 2999,
-          "mrp": 5499,
-          "sku": "AG-ENCHAN-4",
-          "inStock": true,
-          "stockCount": 25,
-          "_id": "6b0a9d8f437e334ed0b546a4"
-        }
-      ],
-      "square": [
-        {
-          "id": "var-glit-1",
-          "size": "6 x 8 inches",
-          "dimensionsCm": "0.3 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "No Lighting (Pure Art)",
-          "price": 1299,
-          "mrp": 2499,
-          "sku": "AG-ENCHAN-1",
-          "inStock": true,
-          "stockCount": 45,
-          "_id": "6b0a9d8f437e334ed0b5469d"
-        },
-        {
-          "id": "var-glit-2",
-          "size": "8 x 10 inches",
-          "dimensionsCm": "0.6 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "No Lighting (Pure Art)",
-          "price": 1699,
-          "mrp": 3299,
-          "sku": "AG-ENCHAN-2",
-          "inStock": true,
-          "stockCount": 50,
-          "_id": "6b0a9d8f437e334ed0b5469e"
-        },
-        {
-          "id": "var-glit-3",
-          "size": "10 x 12 inches",
-          "dimensionsCm": "0.8 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "No Lighting (Pure Art)",
-          "price": 2199,
-          "mrp": 4199,
-          "sku": "AG-ENCHAN-3",
-          "inStock": true,
-          "stockCount": 35,
-          "_id": "6b0a9d8f437e334ed0b5469f"
-        },
-        {
-          "id": "var-glit-4",
-          "size": "12 x 18 inches",
-          "dimensionsCm": "1.5 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "No Lighting (Pure Art)",
-          "price": 2999,
-          "mrp": 5499,
-          "sku": "AG-ENCHAN-4",
-          "inStock": true,
-          "stockCount": 25,
-          "_id": "6b0a9d8f437e334ed0b546a0"
-        }
-      ]
-    },
-    "categorySlugs": [
-      "glitter-photo-frames"
-    ],
-    "enableFrameOptions": true,
-    "id": "6ae89187382113ccb9a542bc",
-    "shape": "portrait"
-  },
-  {
-    "slug": "motorized-360-rotating-led-cylinder-photo-lamp",
-    "title": "Motorized 360° Rotating Cylindrical LED Photo Lamp",
-    "subtitle": "Handcrafted Museum Grade Cast Acrylic",
-    "shortDescription": "Motorized 360-degree cylindrical lamps glowing warmly with multiple cherished photographs.",
-    "description": "Watch your treasured memories gently revolve in warm golden light. Our signature motorized 360-degree rotating photo lamp features a continuous whisper-silent micro-gear motor that smoothly rotates a 4-to-5 photograph cylindrical acrylic collage. Emitting a soothing 3000K ambient glow with low-voltage 12V BIS certified power, it serves as an enchanting bedside lamp and a captivating conversation piece for any home.",
-    "categorySlug": "360-rotating-photo-lamps",
-    "categoryName": "360° Rotating Lamps",
-    "artStyle": "Motorized Illuminated Lamp",
-    "orientation": "vertical",
-    "images": [
-      "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/primary-square.jpg",
-      "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-living-room.jpg",
-      "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-foyer.jpg",
-      "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-interior.jpg",
-      "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-detail.jpg",
-      "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-artistic.jpg"
-    ],
-    "tags": [
-      "Rotating Photo Lamp",
-      "360 Rotating",
-      "Cylinder Lamp",
-      "LED Memory Lamp"
-    ],
-    "isFeatured": true,
-    "isBestseller": true,
-    "isNewArrival": true,
-    "hasLedBacklight": true,
-    "basePrice": 2499,
-    "baseMrp": 4999,
-    "discountPercentage": 50,
-    "rating": 4.9,
-    "reviewCount": 48,
-    "variants": [
-      {
-        "id": "var-rot-1",
-        "size": "4 x 4 inches Cylinder",
-        "dimensionsCm": "0.1 sq.ft",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "LED Backlit (12V Adapter)",
-        "price": 2499,
-        "mrp": 4999,
-        "sku": "AG-MOTORI-1",
-        "inStock": true,
-        "stockCount": 35,
-        "_id": "6b0937ab99a159bb28e1082d"
-      },
-      {
-        "id": "var-rot-2",
-        "size": "4 x 6  inches Grand Cylinder",
-        "dimensionsCm": "0.2 sq.ft",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "LED Backlit (12V Adapter)",
-        "price": 3299,
-        "mrp": 6299,
-        "sku": "AG-MOTORI-2",
-        "inStock": true,
-        "stockCount": 40,
-        "_id": "6b0937ab99a159bb28e1082e"
-      }
-    ],
-    "specifications": [
-      {
-        "label": "Art Material",
-        "value": "Premium Acrylic with CNC Beveled Edges",
-        "_id": "6b0937ab99a159bb28e1082f"
-      },
-      {
-        "label": "Lighting Technology",
-        "value": "Epistar Ambient Glow LED Perimeter (12V Safe)",
-        "_id": "6b0937ab99a159bb28e10830"
-      }
-    ],
-    "materialAndCare": [
-      "Clean gently with dry microfiber cloth",
-      "Keep away from abrasive chemical cleaners"
-    ],
-    "shippingHighlights": [
-      "Safe multi-layer packaging standard",
-      "Zero transit damage guarantee"
-    ],
-    "reviews": [],
-    "createdAt": "2026-11-01T00:00:00.000Z",
-    "updatedAt": "2026-11-27T07:56:27.275Z",
-    "categorySlugs": [
-      "360-rotating-photo-lamps"
-    ],
-    "id": "6ae89187382113ccb9a542ca",
-    "models": [
-      {
-        "id": "M-2",
-        "name": "M-2",
-        "image": "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-interior.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-interior.jpg"
-        ],
-        "_id": "6b09376b8a776122c05a9b80"
-      },
-      {
-        "id": "M-3",
-        "name": "M-3",
-        "image": "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-detail.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-detail.jpg"
-        ],
-        "_id": "6b09376b8a776122c05a9b81"
-      },
-      {
-        "id": "M-4",
-        "name": "M-4",
-        "image": "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-artistic.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-artistic.jpg"
-        ],
-        "_id": "6b09376b8a776122c05a9b82"
-      }
-    ],
-    "orientationVariants": {
-      "portrait": [
-        {
-          "id": "var-rot-1",
-          "size": "4 x 4 inches Cylinder",
-          "dimensionsCm": "0.1 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 2499,
-          "mrp": 4999,
-          "sku": "AG-MOTORI-1",
-          "inStock": true,
-          "stockCount": 35,
-          "_id": "6b0937ab99a159bb28e10838"
-        },
-        {
-          "id": "var-rot-2",
-          "size": "4 x 6  inches Grand Cylinder",
-          "dimensionsCm": "0.2 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 3299,
-          "mrp": 6299,
-          "sku": "AG-MOTORI-2",
-          "inStock": true,
-          "stockCount": 40,
-          "_id": "6b0937ab99a159bb28e10839"
-        }
-      ],
-      "landscape": [
-        {
-          "id": "var-rot-1",
-          "size": "4 x 4 inches Cylinder",
-          "dimensionsCm": "0.1 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 2499,
-          "mrp": 4999,
-          "sku": "AG-MOTORI-1",
-          "inStock": true,
-          "stockCount": 35,
-          "_id": "6b0937ab99a159bb28e10836"
-        },
-        {
-          "id": "var-rot-2",
-          "size": "4 x 6  inches Grand Cylinder",
-          "dimensionsCm": "0.2 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 3299,
-          "mrp": 6299,
-          "sku": "AG-MOTORI-2",
-          "inStock": true,
-          "stockCount": 40,
-          "_id": "6b0937ab99a159bb28e10837"
-        }
-      ],
-      "square": [
-        {
-          "id": "var-rot-1",
-          "size": "4 x 4 inches Cylinder",
-          "dimensionsCm": "0.1 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 2499,
-          "mrp": 4999,
-          "sku": "AG-MOTORI-1",
-          "inStock": true,
-          "stockCount": 35,
-          "_id": "6b0937ab99a159bb28e10834"
-        },
-        {
-          "id": "var-rot-2",
-          "size": "4 x 6  inches Grand Cylinder",
-          "dimensionsCm": "0.2 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 3299,
-          "mrp": 6299,
-          "sku": "AG-MOTORI-2",
-          "inStock": true,
-          "stockCount": 40,
-          "_id": "6b0937ab99a159bb28e10835"
-        }
-      ]
-    },
-    "shape": "portrait"
-  },
-  {
-    "slug": "luxury-beveled-floating-border-acrylic-masterpiece-frame",
-    "title": "Personalized Luxury Milestone Keepsake & Acrylic Gift Plaque",
-    "subtitle": "Bespoke Milestone Dedication & Laser-Faceted Floating Bevels in Luxury Box",
-    "shortDescription": "Museum-standard frameless floating acrylic design engineered for prestige family & sacred photography.",
-    "description": "Elevate your interiors with our flagship premium framing profile. Featuring optical-grade 4mm cast acrylic with diamond-cut 45-degree chamfered edges, an integrated floating wall-offset suspension system, and subtle gold-embossed accent liners that transform any photograph or artwork into a gallery centerpiece.",
-    "categorySlug": "personalized-gifts",
-    "categoryName": "Personalized Gifts",
-    "artStyle": "Museum Gallery Framing",
-    "orientation": "vertical",
-    "images": [
-      "/images/mockups/luxury-beveled-floating-border-acrylic-masterpiece-frame/primary-square.jpg",
-      "/images/mockups/luxury-beveled-floating-border-acrylic-masterpiece-frame/mockup-living-room.jpg",
-      "/images/mockups/luxury-beveled-floating-border-acrylic-masterpiece-frame/mockup-foyer.jpg",
-      "/images/mockups/luxury-beveled-floating-border-acrylic-masterpiece-frame/mockup-interior.jpg",
-      "/images/mockups/luxury-beveled-floating-border-acrylic-masterpiece-frame/mockup-detail.jpg",
-      "/images/mockups/luxury-beveled-floating-border-acrylic-masterpiece-frame/mockup-artistic.jpg"
-    ],
-    "tags": [
-      "Personalized Gifts",
-      "Milestone Keepsake",
-      "Gift Plaque",
-      "Luxury Acrylic",
-      "Custom Gift"
-    ],
-    "isFeatured": true,
-    "isBestseller": true,
-    "isNewArrival": true,
-    "hasLedBacklight": false,
-    "basePrice": 999,
-    "baseMrp": 1999,
-    "discountPercentage": 50,
-    "rating": 4.9,
-    "reviewCount": 48,
-    "variants": [
-      {
-        "id": "var-prem-frame1",
-        "size": "14 x 20 inches",
-        "dimensionsCm": "35 x 50 cm",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "No Lighting (Pure Art)",
-        "price": 2699,
-        "mrp": 5299,
-        "sku": "AG-PREM-1420",
-        "inStock": true,
-        "stockCount": 30,
-        "_id": "6ae89187382113ccb9a542b4"
-      },
-      {
-        "id": "var-prem-frame2",
-        "size": "20 x 28 inches",
-        "dimensionsCm": "50 x 70 cm",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "No Lighting (Pure Art)",
-        "price": 3999,
-        "mrp": 7699,
-        "sku": "AG-PREM-2028",
-        "inStock": true,
-        "stockCount": 22,
-        "_id": "6ae89187382113ccb9a542b5"
-      }
-    ],
-    "specifications": [
-      {
-        "label": "Finish",
-        "value": "Diamond Chamfered Cast Acrylic with Gold Perimeter Inlay",
-        "_id": "6ae89187382113ccb9a542b6"
-      },
-      {
-        "label": "Mounting",
-        "value": "Engineered Floating Standoff System",
-        "_id": "6ae89187382113ccb9a542b7"
-      }
-    ],
-    "materialAndCare": [
-      "Microfiber wipe only."
-    ],
-    "shippingHighlights": [
-      "Transit Safe Guarantee"
-    ],
-    "reviews": [],
-    "createdAt": "2026-10-01T00:00:00.000Z",
-    "updatedAt": "2026-11-22T07:38:06.893Z",
-    "id": "6ae89187382113ccb9a542b3"
-  },
-  {
-    "slug": "custom-couple-wedding-vows-acrylic-keepsake-frame",
-    "title": "Customized Wedding Vows & Couple Acrylic Keepsake Frame",
-    "subtitle": "Couple Names, Wedding Date & Vows Rendered in Crystal Optical Depth",
-    "shortDescription": "Immortalize your most cherished vows and bridal portraits on diamond-polished acrylic.",
-    "description": "Turn your sacred marriage ceremonies and romantic milestones into museum-quality heirlooms. We print your high-res photography with Swiss UV inks directly on 4mm cast acrylic with personalized gold script names and wedding dates.",
-    "categorySlug": "couple-wedding-frames",
-    "categoryName": "Couple & Wedding Frames",
-    "artStyle": "Custom Wedding Acrylic",
-    "orientation": "vertical",
-    "images": [
-      "/images/mockups/custom-couple-wedding-vows-acrylic-keepsake-frame/primary-square.jpg",
-      "/images/mockups/custom-couple-wedding-vows-acrylic-keepsake-frame/mockup-living-room.jpg",
-      "/images/mockups/custom-couple-wedding-vows-acrylic-keepsake-frame/mockup-foyer.jpg",
-      "/images/mockups/custom-couple-wedding-vows-acrylic-keepsake-frame/mockup-interior.jpg",
-      "/images/mockups/custom-couple-wedding-vows-acrylic-keepsake-frame/mockup-detail.jpg",
-      "/images/mockups/custom-couple-wedding-vows-acrylic-keepsake-frame/mockup-artistic.jpg"
-    ],
-    "tags": [
-      "Couple Frame",
-      "Wedding Keepsake",
-      "Anniversary Gift",
-      "Wedding Vows",
-      "Acrylic Frame"
-    ],
-    "isFeatured": true,
-    "isBestseller": true,
-    "isNewArrival": true,
-    "hasLedBacklight": false,
-    "basePrice": 899,
-    "baseMrp": 1799,
-    "discountPercentage": 50,
-    "rating": 4.9,
-    "reviewCount": 48,
-    "variants": [
-      {
-        "id": "var-wed1",
-        "size": "12 x 18 inches",
-        "dimensionsCm": "30 x 45 cm",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "Warm LED Backlit (12V Adapter)",
-        "price": 2499,
-        "mrp": 4999,
-        "sku": "AG-WED-1218",
-        "inStock": true,
-        "stockCount": 40,
-        "_id": "6ae89187382113ccb9a54291"
-      },
-      {
-        "id": "var-wed2",
-        "size": "18 x 24 inches",
-        "dimensionsCm": "45 x 60 cm",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "Warm LED Backlit (12V Adapter)",
-        "price": 3699,
-        "mrp": 6999,
-        "sku": "AG-WED-1824",
-        "inStock": true,
-        "stockCount": 30,
-        "_id": "6ae89187382113ccb9a54292"
-      }
-    ],
-    "specifications": [
-      {
-        "label": "Customization",
-        "value": "WhatsApp Proof Approval Before Print",
-        "_id": "6ae89187382113ccb9a54293"
-      },
-      {
-        "label": "Lighting",
-        "value": "3000K Epistar Warm SMD LED with 12V 2A Adapter",
-        "_id": "6ae89187382113ccb9a54294"
-      }
-    ],
-    "materialAndCare": [
-      "Microfiber wipe only"
-    ],
-    "shippingHighlights": [
-      "Insured 5-layer crate packaging"
-    ],
-    "reviews": [],
-    "createdAt": "2026-09-22T00:00:00.000Z",
-    "updatedAt": "2026-11-22T07:38:06.688Z",
-    "id": "6ae89187382113ccb9a54290"
-  },
-  {
-    "slug": "personalized-family-heirloom-gold-script-acrylic-frame",
-    "title": "Personalized Family Heirloom Acrylic Wall Frame with Gold Foil Script",
-    "subtitle": "Custom Surname, Established Year & Multi-Photo Collage on 5MM Acrylic",
-    "shortDescription": "Cherished family heirlooms printed with high-gloss depth and custom 24K gold foil surname inscriptions.",
-    "description": "Celebrate family heritage with our mastercrafted heirloom acrylic frame. Personalize with your family name or wedding vow in shining 24K gold foil script across the bottom of the crystal acrylic.",
-    "categorySlug": "family-baby-frames",
-    "categoryName": "Family & Baby Frames",
-    "artStyle": "Custom Photo Frames",
-    "orientation": "horizontal",
-    "images": [
-      "/images/mockups/personalized-family-heirloom-gold-script-acrylic-frame/primary-square.jpg",
-      "/images/mockups/personalized-family-heirloom-gold-script-acrylic-frame/mockup-living-room.jpg",
-      "/images/mockups/personalized-family-heirloom-gold-script-acrylic-frame/mockup-foyer.jpg",
-      "/images/mockups/personalized-family-heirloom-gold-script-acrylic-frame/mockup-interior.jpg",
-      "/images/mockups/personalized-family-heirloom-gold-script-acrylic-frame/mockup-detail.jpg",
-      "/images/mockups/personalized-family-heirloom-gold-script-acrylic-frame/mockup-artistic.jpg"
-    ],
-    "tags": [
-      "Family Photo Frame",
-      "Baby Frame",
-      "Gold Script",
-      "Heirloom",
-      "Wall Decor"
-    ],
-    "isFeatured": true,
-    "isBestseller": true,
-    "isNewArrival": true,
-    "hasLedBacklight": false,
-    "basePrice": 899,
-    "baseMrp": 1799,
-    "discountPercentage": 50,
-    "rating": 4.9,
-    "reviewCount": 48,
-    "variants": [
-      {
-        "id": "var-fh1",
-        "size": "20 x 14 inches",
-        "dimensionsCm": "50 x 35 cm",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "No Lighting (Pure Art)",
-        "price": 2299,
-        "mrp": 4599,
-        "sku": "AG-FAM-2014",
-        "inStock": true,
-        "stockCount": 95,
-        "_id": "6ae89187382113ccb9a5423b"
-      },
-      {
-        "id": "var-fh2",
-        "size": "30 x 20 inches",
-        "dimensionsCm": "75 x 50 cm",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "No Lighting (Pure Art)",
-        "price": 3899,
-        "mrp": 7299,
-        "sku": "AG-FAM-3020",
-        "inStock": true,
-        "stockCount": 50,
-        "_id": "6ae89187382113ccb9a5423c"
-      },
-      {
-        "id": "var-fh3",
-        "size": "40 x 26 inches",
-        "dimensionsCm": "100 x 65 cm",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "No Lighting (Pure Art)",
-        "price": 5999,
-        "mrp": 10999,
-        "sku": "AG-FAM-4026",
-        "inStock": true,
-        "stockCount": 30,
-        "_id": "6ae89187382113ccb9a5423d"
-      }
-    ],
-    "specifications": [
-      {
-        "label": "Personalization",
-        "value": "Custom Gold Foil Name & Established Year Script",
-        "_id": "6ae89187382113ccb9a5423e"
-      },
-      {
-        "label": "Clarity Rating",
-        "value": "99.2% Museum Optical Transparency",
-        "_id": "6ae89187382113ccb9a5423f"
-      },
-      {
-        "label": "Mounting Style",
-        "value": "Brushed gold standoff corner studs included",
-        "_id": "6ae89187382113ccb9a54240"
-      }
-    ],
-    "materialAndCare": [
-      "Protected from UV and ambient humidity",
-      "Never fades or yellows"
-    ],
-    "shippingHighlights": [
-      "Dispatched in 48h after digital WhatsApp proof approval"
-    ],
-    "reviews": [],
-    "createdAt": "2026-09-05T00:00:00.000Z",
-    "updatedAt": "2026-11-22T07:38:06.475Z",
-    "id": "6ae89187382113ccb9a5423a"
-  },
-  {
-    "slug": "tirupati-balaji-divine-led-backlit-acrylic-wall-art",
-    "title": "Tirupati Balaji 3D LED Divine Wall Art",
-    "subtitle": "Sacred Sanctum 3D Gold Relief with Multi-Layer LED Halo Illumination",
-    "shortDescription": "Magnificent Lord Venkateswara Balaji wall art with dual-layer acrylic and golden warm backlit LED aura.",
-    "description": "Immerse your home in the sacred vibrations of Tirumala with our flagship Tirupati Balaji wall art. Rendered with museum-grade UV-curable inks on premium acrylic, the divine silhouette features Lord Venkateswara adorned with Shanku, Chakra, and the sacred Tilak/Namam. The hidden back-glow LED creates a heavenly golden halo around the deity, turning any living room or pooja mandir into a sanctum of serenity.",
-    "categorySlug": "god-photo-frames",
-    "categoryName": "God Photo Frames",
-    "deity": "Lord Venkateswara",
-    "artStyle": "LED Backlit Acrylic",
-    "orientation": "vertical",
-    "images": [
-      "/images/mockups/tirupati-balaji-divine-led-backlit-acrylic-wall-art/primary-square.jpg",
-      "/images/mockups/tirupati-balaji-divine-led-backlit-acrylic-wall-art/mockup-living-room.jpg",
-      "/images/mockups/tirupati-balaji-divine-led-backlit-acrylic-wall-art/mockup-foyer.jpg",
-      "/images/mockups/tirupati-balaji-divine-led-backlit-acrylic-wall-art/mockup-interior.jpg",
-      "/images/mockups/tirupati-balaji-divine-led-backlit-acrylic-wall-art/mockup-detail.jpg",
-      "/images/mockups/tirupati-balaji-divine-led-backlit-acrylic-wall-art/mockup-artistic.jpg"
-    ],
-    "tags": [
-      "Balaji",
-      "Venkateswara",
-      "Tirupati",
-      "God Photo Frame",
-      "Devotional Art",
-      "3D LED"
-    ],
-    "isFeatured": true,
-    "isBestseller": true,
-    "isNewArrival": true,
-    "hasLedBacklight": true,
-    "basePrice": 1499,
-    "baseMrp": 2999,
-    "discountPercentage": 50,
-    "rating": 4.9,
-    "reviewCount": 48,
-    "variants": [
-      {
-        "id": "var-pt-1",
-        "size": "12 x 18 inches",
-        "dimensionsCm": "30 x 45 cm",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "LED Backlit (12V Adapter)",
-        "price": 2499,
-        "mrp": 4999,
-        "sku": "AG-TIRUPA-1",
-        "inStock": true,
-        "stockCount": 45,
-        "_id": "6aff29956c36f2bb2c8c5f8c"
-      },
-      {
-        "id": "var-pt-2",
-        "size": "18 x 24 inches",
-        "dimensionsCm": "45 x 60 cm",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "LED Backlit (12V Adapter)",
-        "price": 3499,
-        "mrp": 6999,
-        "sku": "AG-TIRUPA-2",
-        "inStock": true,
-        "stockCount": 50,
-        "_id": "6aff29956c36f2bb2c8c5f8d"
-      },
-      {
-        "id": "var-pt-3",
-        "size": "24 x 36 inches",
-        "dimensionsCm": "60 x 90 cm",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "LED Backlit (12V Adapter)",
-        "price": 5499,
-        "mrp": 9999,
-        "sku": "AG-TIRUPA-3",
-        "inStock": true,
-        "stockCount": 30,
-        "_id": "6aff29956c36f2bb2c8c5f8e"
-      },
-      {
-        "id": "var-pt-4",
-        "size": "30 x 48 inches (Grand Wall Size)",
-        "dimensionsCm": "75 x 120 cm",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "LED Backlit (12V Adapter)",
-        "price": 7999,
-        "mrp": 14999,
-        "sku": "AG-TIRUPA-4",
-        "inStock": true,
-        "stockCount": 15,
-        "_id": "6aff29956c36f2bb2c8c5f8f"
-      }
-    ],
-    "specifications": [
-      {
-        "label": "Art Material",
-        "value": "Premium Acrylic with CNC Beveled Edges",
-        "_id": "6aff29956c36f2bb2c8c5f9c"
-      },
-      {
-        "label": "Lighting Technology",
-        "value": "Epistar Ambient Glow LED Perimeter (12V Safe)",
-        "_id": "6aff29956c36f2bb2c8c5f9d"
-      }
-    ],
-    "materialAndCare": [
-      "Clean gently with dry microfiber cloth",
-      "Keep away from abrasive chemical cleaners"
-    ],
-    "shippingHighlights": [
-      "Safe multi-layer packaging standard",
-      "Zero transit damage guarantee"
-    ],
-    "reviews": [],
-    "createdAt": "2026-08-01T00:00:00.000Z",
-    "updatedAt": "2026-11-22T07:38:06.249Z",
-    "orientationVariants": {
-      "portrait": [
-        {
-          "id": "var-pt-1",
-          "size": "12 x 18 inches",
-          "dimensionsCm": "30 x 45 cm",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 2499,
-          "mrp": 4999,
-          "sku": "AG-TIRUPA-1",
-          "inStock": true,
-          "stockCount": 45,
-          "_id": "6aff29956c36f2bb2c8c5f98"
-        },
-        {
-          "id": "var-pt-2",
-          "size": "18 x 24 inches",
-          "dimensionsCm": "45 x 60 cm",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 3499,
-          "mrp": 6999,
-          "sku": "AG-TIRUPA-2",
-          "inStock": true,
-          "stockCount": 50,
-          "_id": "6aff29956c36f2bb2c8c5f99"
-        },
-        {
-          "id": "var-pt-3",
-          "size": "24 x 36 inches",
-          "dimensionsCm": "60 x 90 cm",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 5499,
-          "mrp": 9999,
-          "sku": "AG-TIRUPA-3",
-          "inStock": true,
-          "stockCount": 30,
-          "_id": "6aff29956c36f2bb2c8c5f9a"
-        },
-        {
-          "id": "var-pt-4",
-          "size": "30 x 48 inches (Grand Wall Size)",
-          "dimensionsCm": "75 x 120 cm",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 7999,
-          "mrp": 14999,
-          "sku": "AG-TIRUPA-4",
-          "inStock": true,
-          "stockCount": 15,
-          "_id": "6aff29956c36f2bb2c8c5f9b"
-        }
-      ],
-      "landscape": [
-        {
-          "id": "var-pt-1",
-          "size": "12 x 18 inches",
-          "dimensionsCm": "30 x 45 cm",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 2499,
-          "mrp": 4999,
-          "sku": "AG-TIRUPA-1",
-          "inStock": true,
-          "stockCount": 45,
-          "_id": "6aff29956c36f2bb2c8c5f94"
-        },
-        {
-          "id": "var-pt-2",
-          "size": "18 x 24 inches",
-          "dimensionsCm": "45 x 60 cm",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 3499,
-          "mrp": 6999,
-          "sku": "AG-TIRUPA-2",
-          "inStock": true,
-          "stockCount": 50,
-          "_id": "6aff29956c36f2bb2c8c5f95"
-        },
-        {
-          "id": "var-pt-3",
-          "size": "24 x 36 inches",
-          "dimensionsCm": "60 x 90 cm",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 5499,
-          "mrp": 9999,
-          "sku": "AG-TIRUPA-3",
-          "inStock": true,
-          "stockCount": 30,
-          "_id": "6aff29956c36f2bb2c8c5f96"
-        },
-        {
-          "id": "var-pt-4",
-          "size": "30 x 48 inches (Grand Wall Size)",
-          "dimensionsCm": "75 x 120 cm",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 7999,
-          "mrp": 14999,
-          "sku": "AG-TIRUPA-4",
-          "inStock": true,
-          "stockCount": 15,
-          "_id": "6aff29956c36f2bb2c8c5f97"
-        }
-      ],
-      "square": [
-        {
-          "id": "var-pt-1",
-          "size": "12 x 18 inches",
-          "dimensionsCm": "30 x 45 cm",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 2499,
-          "mrp": 4999,
-          "sku": "AG-TIRUPA-1",
-          "inStock": true,
-          "stockCount": 45,
-          "_id": "6aff29956c36f2bb2c8c5f90"
-        },
-        {
-          "id": "var-pt-2",
-          "size": "18 x 24 inches",
-          "dimensionsCm": "45 x 60 cm",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 3499,
-          "mrp": 6999,
-          "sku": "AG-TIRUPA-2",
-          "inStock": true,
-          "stockCount": 50,
-          "_id": "6aff29956c36f2bb2c8c5f91"
-        },
-        {
-          "id": "var-pt-3",
-          "size": "24 x 36 inches",
-          "dimensionsCm": "60 x 90 cm",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 5499,
-          "mrp": 9999,
-          "sku": "AG-TIRUPA-3",
-          "inStock": true,
-          "stockCount": 30,
-          "_id": "6aff29956c36f2bb2c8c5f92"
-        },
-        {
-          "id": "var-pt-4",
-          "size": "30 x 48 inches (Grand Wall Size)",
-          "dimensionsCm": "75 x 120 cm",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 7999,
-          "mrp": 14999,
-          "sku": "AG-TIRUPA-4",
-          "inStock": true,
-          "stockCount": 15,
-          "_id": "6aff29956c36f2bb2c8c5f93"
-        }
-      ]
-    },
-    "couponCode": "WELCOME10",
-    "id": "6ae89187382113ccb9a541d3"
+    ]
   }
 ]

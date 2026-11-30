@@ -1,7 +1,14 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { revalidatePath } from 'next/cache';
-import { getAllProducts, createProduct, syncStoreProducts } from '@/lib/store';
-import { getAuthenticatedAdmin } from '@/lib/auth';
+import {
+  getAllProducts,
+  createProduct,
+  syncStoreProducts,
+  loadDeletedProductIdentifiers,
+  isProductDeleted,
+  deleteProductFromDatabase,
+} from '@/lib/store';
+import { getAuthenticatedAdmin, ADMIN_COOKIE_NAME, verifyAdminToken } from '@/lib/auth';
 import { connectToDatabase } from '@/lib/db/mongodb';
 import { ProductModel } from '@/lib/db/models/Product';
 import { Product } from '@/types';
@@ -23,6 +30,8 @@ export async function GET(req: NextRequest) {
     const bestseller = searchParams.get('bestseller') === 'true' ? true : undefined;
     const newArrival = searchParams.get('newArrival') === 'true' ? true : undefined;
 
+    const deletedSet = new Set(loadDeletedProductIdentifiers());
+
     // 1. Fetch live products from MongoDB Atlas if available
     let products: Product[] = [];
     try {
@@ -30,10 +39,21 @@ export async function GET(req: NextRequest) {
       if (conn) {
         const dbDocs = await ProductModel.find({}).sort({ createdAt: -1 }).lean();
         if (dbDocs && dbDocs.length > 0) {
-          products = dbDocs.map((doc: any) => {
-            const { _id, __v, ...p } = doc;
-            return { ...p, id: p.id || String(_id) } as Product;
-          });
+          // Clean up any lingering deleted docs in DB
+          const lingering = dbDocs.filter((doc: any) => isProductDeleted(doc, deletedSet));
+          if (lingering.length > 0) {
+            const delIds = lingering.flatMap((d: any) => [d.slug, d.id, String(d._id)].filter(Boolean));
+            if (delIds.length > 0) {
+              deleteProductFromDatabase(delIds[0], delIds.slice(1)).catch(() => {});
+            }
+          }
+
+          products = dbDocs
+            .filter((doc: any) => !isProductDeleted(doc, deletedSet))
+            .map((doc: any) => {
+              const { _id, __v, ...p } = doc;
+              return { ...p, id: p.id || String(_id) } as Product;
+            });
           syncStoreProducts(products);
         }
       }
@@ -43,7 +63,7 @@ export async function GET(req: NextRequest) {
 
     // 2. Fallback to in-memory/JSON store if MongoDB returned 0 or failed
     if (!products || products.length === 0) {
-      products = getAllProducts();
+      products = getAllProducts().filter((p) => !isProductDeleted(p, deletedSet));
     }
 
     // 3. Apply filters
@@ -134,9 +154,15 @@ export async function GET(req: NextRequest) {
 
 export async function POST(req: NextRequest) {
   try {
-    const admin = await getAuthenticatedAdmin();
+    let admin = await getAuthenticatedAdmin();
     if (!admin) {
-      return NextResponse.json({ success: false, error: 'Unauthorized' }, { status: 401 });
+      const token = req.cookies.get(ADMIN_COOKIE_NAME)?.value;
+      if (token) {
+        admin = await verifyAdminToken(token);
+      }
+    }
+    if (!admin) {
+      return NextResponse.json({ success: false, error: 'Unauthorized: Admin session required' }, { status: 401 });
     }
 
     const body = await req.json();
