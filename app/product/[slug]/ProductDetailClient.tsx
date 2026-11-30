@@ -1837,6 +1837,7 @@ export default function ProductDetailClient({ product, relatedProducts }: Props)
           <CategorySpecificationsSection
             categorySlug={product.categorySlug}
             categoryName={product.categoryName}
+            customSpecifications={product.customSpecifications}
           />
         </div>
 

@@ -17,36 +17,38 @@ import {
   Award,
 } from 'lucide-react';
 import { CATEGORY_SLUG_ALIASES } from '@/lib/data/categories';
+import { ProductCustomSpecifications } from '@/types';
 
-interface CategorySpecificationsSectionProps {
+export interface CategorySpecificationsSectionProps {
   categorySlug: string;
   categoryName?: string;
+  customSpecifications?: Partial<CategoryProfile> | ProductCustomSpecifications | null;
 }
 
-interface SpecItem {
+export interface SpecItem {
   label: string;
   value: string;
 }
 
-interface SizeGuideItem {
+export interface SizeGuideItem {
   size: string;
   sqft: string;
   placement: string;
-  w: string;
-  h: string;
+  w?: string;
+  h?: string;
 }
 
-interface CraftHighlight {
+export interface CraftHighlight {
   title: string;
   desc: string;
 }
 
-interface FaqItem {
+export interface FaqItem {
   q: string;
   a: string;
 }
 
-interface CategoryProfile {
+export interface CategoryProfile {
   techBadge: string;
   specBadge: string;
   techTitle: string;
@@ -58,6 +60,7 @@ interface CategoryProfile {
   card2Title: string;
   card2Points: string[];
   sectionTitle: string;
+  sectionSubtitle?: string;
   storyHeading: string;
   storySubheading: string;
   storyCardTitle: string;
@@ -72,7 +75,7 @@ interface CategoryProfile {
   faqs: FaqItem[];
 }
 
-const CATEGORY_PROFILES: Record<string, CategoryProfile> = {
+export const CATEGORY_PROFILES: Record<string, CategoryProfile> = {
   'acrylic-photo-frames': {
     techBadge: 'Direct UV Technology',
     specBadge: '5MM Crystal Acrylic • Non-LED',
@@ -668,15 +671,48 @@ const CATEGORY_PROFILES: Record<string, CategoryProfile> = {
   },
 };
 
+export function getCategoryProfile(categorySlug: string): CategoryProfile {
+  const canonicalSlug = CATEGORY_SLUG_ALIASES[categorySlug] || categorySlug;
+  return CATEGORY_PROFILES[canonicalSlug] || CATEGORY_PROFILES['acrylic-photo-frames'];
+}
+
 export default function CategorySpecificationsSection({
   categorySlug,
   categoryName,
+  customSpecifications,
 }: CategorySpecificationsSectionProps) {
   const [activeTab, setActiveTab] = useState<'overview' | 'specs' | 'sizing' | 'craft' | 'shipping'>('overview');
 
   // Normalize slug using canonical aliases
-  const canonicalSlug = CATEGORY_SLUG_ALIASES[categorySlug] || categorySlug;
-  const profile = CATEGORY_PROFILES[canonicalSlug] || CATEGORY_PROFILES['acrylic-photo-frames'];
+  const defaultProfile = getCategoryProfile(categorySlug);
+  const profile: CategoryProfile = {
+    ...defaultProfile,
+    ...(customSpecifications || {}),
+    benefits: (customSpecifications?.benefits && customSpecifications.benefits.length > 0)
+      ? customSpecifications.benefits
+      : defaultProfile.benefits,
+    card2Points: (customSpecifications?.card2Points && customSpecifications.card2Points.length > 0)
+      ? customSpecifications.card2Points
+      : defaultProfile.card2Points,
+    storyParagraphs: (customSpecifications?.storyParagraphs && customSpecifications.storyParagraphs.length > 0)
+      ? customSpecifications.storyParagraphs
+      : defaultProfile.storyParagraphs,
+    specs: (customSpecifications?.specs && customSpecifications.specs.length > 0)
+      ? customSpecifications.specs
+      : defaultProfile.specs,
+    sizing: (customSpecifications?.sizing && customSpecifications.sizing.length > 0)
+      ? customSpecifications.sizing
+      : defaultProfile.sizing,
+    craftHighlights: (customSpecifications?.craftHighlights && customSpecifications.craftHighlights.length > 0)
+      ? customSpecifications.craftHighlights
+      : defaultProfile.craftHighlights,
+    mountSteps: (customSpecifications?.mountSteps && customSpecifications.mountSteps.length > 0)
+      ? customSpecifications.mountSteps
+      : defaultProfile.mountSteps,
+    faqs: (customSpecifications?.faqs && customSpecifications.faqs.length > 0)
+      ? customSpecifications.faqs
+      : defaultProfile.faqs,
+  };
 
   return (
     <div className="w-full space-y-12 sm:space-y-16 pt-8 pb-4">
@@ -762,7 +798,7 @@ export default function CategorySpecificationsSection({
             {profile.sectionTitle}
           </h3>
           <p className="text-xs sm:text-sm text-stone-500">
-            Explore craftsmanship, material engineering, dimensions, wall mounting, and FAQs.
+            {profile.sectionSubtitle || 'Explore craftsmanship, material engineering, dimensions, wall mounting, and FAQs.'}
           </p>
         </div>
 
@@ -893,7 +929,7 @@ export default function CategorySpecificationsSection({
                   >
                     <div className="h-28 flex items-center justify-center">
                       <div
-                        className={`${item.w} ${item.h} rounded-lg border-2 border-amber-500 bg-amber-50 shadow-xs flex flex-col items-center justify-center text-[10px] font-extrabold text-stone-900`}
+                        className={`${item.w || 'w-12'} ${item.h || 'h-16'} rounded-lg border-2 border-amber-500 bg-amber-50 shadow-xs flex flex-col items-center justify-center text-[10px] font-extrabold text-stone-900`}
                       >
                         <span className="text-amber-900 font-extrabold">{item.sqft}</span>
                         <span className="text-[8px] font-medium text-stone-500">{item.size.replace(' In', '"')}</span>

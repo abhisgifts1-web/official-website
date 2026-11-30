@@ -32,6 +32,9 @@ import {
   ChevronDown,
   ChevronUp,
   Minus,
+  HelpCircle,
+  ShieldCheck,
+  Zap,
 } from 'lucide-react';
 import AdminLayout from '@/components/admin/AdminLayout';
 import { Product, ProductOrientation, OrientationShape, ProductModel, FrameStockSettings } from '@/types';
@@ -39,6 +42,7 @@ import { INITIAL_SETTINGS } from '@/lib/data/settings';
 import { getProductModels, STANDARD_MODEL_ORDER } from '@/lib/data/productModels';
 import { INITIAL_CATEGORIES } from '@/lib/data/categories';
 import { formatSizeWithSqFt, getSqFt } from '@/lib/utils/sizeFormat';
+import { getCategoryProfile, CategoryProfile } from '@/components/category/CategorySpecificationsSection';
 
 const POPULAR_FRAME_SIZES = [
   { size: '8 x 12 inches', dimensionsCm: '0.7 sq.ft', label: '8x12"' },
@@ -790,9 +794,11 @@ function AdminProductsContent() {
     tags: 'Acrylic Photo Frame, Hyderabad, Wall Decor',
     variants: getDefault4Variants(2499, 4999),
     models: [] as ProductModel[],
+    customSpecifications: null as CategoryProfile | null,
   };
 
   const [formData, setFormData] = useState(initialForm);
+  const [specSubTab, setSpecSubTab] = useState<'tech' | 'story' | 'specs' | 'faqs'>('tech');
 
   const fetchProducts = async () => {
     try {
@@ -883,6 +889,7 @@ function AdminProductsContent() {
       tags: (prod.tags || []).join(', '),
       variants: existingVariants,
       models: prod.models && prod.models.length > 0 ? prod.models : getProductModels(prod),
+      customSpecifications: prod.customSpecifications ? JSON.parse(JSON.stringify(prod.customSpecifications)) : null,
     });
 
     setModalOpen(true);
@@ -1132,6 +1139,7 @@ function AdminProductsContent() {
           'Safe multi-layer packaging standard',
           'Zero transit damage guarantee',
         ],
+        customSpecifications: formData.customSpecifications || undefined,
       };
 
       if (editingSlug) {
@@ -2113,6 +2121,22 @@ function AdminProductsContent() {
                               <span>Edit</span>
                             </button>
 
+                            <button
+                              type="button"
+                              onClick={() => {
+                                handleEditProduct(prod);
+                                setSpecSubTab('tech');
+                                setTimeout(() => {
+                                  document.getElementById('section-specifications')?.scrollIntoView({ behavior: 'smooth' });
+                                }, 150);
+                              }}
+                              className="px-2.5 py-1.5 text-xs font-semibold bg-stone-100 hover:bg-stone-200 text-stone-800 rounded-lg flex items-center gap-1 transition-colors cursor-pointer border border-stone-200 shadow-2xs"
+                              title="Edit Technical Specifications, Engineering Box & FAQs"
+                            >
+                              <Layers className="w-3.5 h-3.5 text-amber-600" />
+                              <span>Specs</span>
+                            </button>
+
                             <Link
                               href={`/product/${prod.slug}`}
                               target="_blank"
@@ -2236,6 +2260,22 @@ function AdminProductsContent() {
                         >
                           <Edit2 className="w-3 h-3 text-stone-950" />
                           <span>Edit Artwork</span>
+                        </button>
+
+                        <button
+                          type="button"
+                          onClick={() => {
+                            handleEditProduct(prod);
+                            setSpecSubTab('tech');
+                            setTimeout(() => {
+                              document.getElementById('section-specifications')?.scrollIntoView({ behavior: 'smooth' });
+                            }, 150);
+                          }}
+                          className="py-1.5 px-2 bg-stone-100 hover:bg-stone-200 text-stone-800 font-bold text-xs rounded-xl flex items-center justify-center gap-1 transition-colors cursor-pointer border border-stone-200 shadow-2xs"
+                          title="Edit Specs"
+                        >
+                          <Layers className="w-3 h-3 text-amber-600" />
+                          <span>Specs</span>
                         </button>
 
                         <button
@@ -3043,6 +3083,822 @@ function AdminProductsContent() {
                       placeholder="e.g. Balaji, Tirupati, LED Art, Pooja Room"
                     />
                   </div>
+                </div>
+
+                {/* 5. Technical Specifications & Engineering Showcase (Product Page Tabs & Technology Box) */}
+                <div id="section-specifications" className="space-y-4 pt-6 border-t border-stone-200">
+                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div>
+                      <h4 className="font-bold text-stone-900 text-sm flex items-center gap-2">
+                        <span className="w-5 h-5 rounded-full bg-amber-100 text-amber-800 text-xs flex items-center justify-center font-bold">5</span>
+                        Product Specifications &amp; Engineering Showcase
+                      </h4>
+                      <p className="text-[11px] text-stone-500 mt-0.5">
+                        Customize the on-page Engineering highlight box, 5-tab specifications, materials table, and FAQs for this product.
+                      </p>
+                    </div>
+
+                    {formData.customSpecifications ? (
+                      <div className="flex items-center gap-2">
+                        <button
+                          type="button"
+                          onClick={() => {
+                            if (confirm(`Revert specifications to the standard category defaults for "${formData.categoryName}"?`)) {
+                              setFormData((prev) => ({
+                                ...prev,
+                                customSpecifications: null,
+                              }));
+                            }
+                          }}
+                          className="px-3 py-1.5 border border-stone-300 hover:bg-stone-100 text-stone-700 text-xs font-semibold rounded-xl transition-colors cursor-pointer"
+                        >
+                          Revert to Category Default
+                        </button>
+                      </div>
+                    ) : (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          const defaults = getCategoryProfile(formData.categorySlug);
+                          setFormData((prev) => ({
+                            ...prev,
+                            customSpecifications: JSON.parse(JSON.stringify(defaults)),
+                          }));
+                        }}
+                        className="px-4 py-2 bg-stone-900 hover:bg-stone-800 text-[#FEE815] font-bold text-xs rounded-xl shadow-xs transition-colors flex items-center gap-1.5 cursor-pointer shrink-0"
+                      >
+                        <Sparkles className="w-3.5 h-3.5 text-[#FEE815]" />
+                        <span>Customize Product Specs</span>
+                      </button>
+                    )}
+                  </div>
+
+                  {!formData.customSpecifications ? (
+                    <div className="p-4 rounded-2xl bg-amber-50/60 border border-amber-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                      <div className="space-y-1">
+                        <span className="text-xs font-bold text-stone-900 flex items-center gap-1.5">
+                          <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
+                          Standard Category Specifications Active ({formData.categoryName})
+                        </span>
+                        <p className="text-[11px] text-stone-600 leading-relaxed">
+                          This product currently displays standard verified category engineering info, halo glow details, and materials specifications. Click &ldquo;Customize Product Specs&rdquo; to edit any text, title, paragraphs, materials, or FAQs specifically for this artwork.
+                        </p>
+                      </div>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          const defaults = getCategoryProfile(formData.categorySlug);
+                          setFormData((prev) => ({
+                            ...prev,
+                            customSpecifications: JSON.parse(JSON.stringify(defaults)),
+                          }));
+                        }}
+                        className="px-3.5 py-2 bg-[#FEE815] hover:bg-[#FFF04B] text-stone-950 font-bold text-xs rounded-xl shadow-2xs transition-colors cursor-pointer shrink-0 self-start sm:self-auto border border-amber-400"
+                      >
+                        Customize for This Product
+                      </button>
+                    </div>
+                  ) : (
+                    <div className="space-y-4 bg-stone-50/80 p-4 sm:p-5 rounded-2xl border border-stone-200">
+                      {/* Sub-tab Navigation */}
+                      <div className="flex flex-wrap items-center gap-2 border-b border-stone-200 pb-3">
+                        {[
+                          { id: 'tech', label: '1. Engineering & Halo Box', icon: Zap },
+                          { id: 'story', label: '2. Story & Ambient Guidance', icon: Sparkles },
+                          { id: 'specs', label: '3. Materials & Specs Table', icon: Layers },
+                          { id: 'faqs', label: '4. Product FAQs', icon: HelpCircle },
+                        ].map((tab) => {
+                          const Icon = tab.icon;
+                          const isAct = specSubTab === tab.id;
+                          return (
+                            <button
+                              key={tab.id}
+                              type="button"
+                              onClick={() => setSpecSubTab(tab.id as any)}
+                              className={`px-3 py-1.5 rounded-xl font-bold text-xs flex items-center gap-1.5 transition-all cursor-pointer border ${
+                                isAct
+                                  ? 'bg-white border-amber-400 text-stone-900 shadow-2xs ring-1 ring-amber-300'
+                                  : 'bg-stone-100 border-stone-200 text-stone-600 hover:text-stone-900 hover:bg-white'
+                              }`}
+                            >
+                              <Icon className="w-3.5 h-3.5 text-amber-600" />
+                              <span>{tab.label}</span>
+                            </button>
+                          );
+                        })}
+                      </div>
+
+                      {/* SUB-TAB 1: Engineering & Halo Box (Screenshot 1) */}
+                      {specSubTab === 'tech' && (
+                        <div className="space-y-4">
+                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div>
+                              <label className="font-semibold text-stone-800 block mb-1">
+                                Technology Badge (Top Left Pill)
+                              </label>
+                              <input
+                                type="text"
+                                value={formData.customSpecifications.techBadge || ''}
+                                onChange={(e) =>
+                                  setFormData((prev) => ({
+                                    ...prev,
+                                    customSpecifications: prev.customSpecifications
+                                      ? { ...prev.customSpecifications, techBadge: e.target.value }
+                                      : null,
+                                  }))
+                                }
+                                className="w-full px-3 py-2 bg-white border border-stone-300 rounded-xl outline-none focus:border-amber-500 text-xs text-stone-900"
+                                placeholder="e.g. LED HALO TECHNOLOGY"
+                              />
+                            </div>
+
+                            <div>
+                              <label className="font-semibold text-stone-800 block mb-1">
+                                Specification Pill (Top Right Pill)
+                              </label>
+                              <input
+                                type="text"
+                                value={formData.customSpecifications.specBadge || ''}
+                                onChange={(e) =>
+                                  setFormData((prev) => ({
+                                    ...prev,
+                                    customSpecifications: prev.customSpecifications
+                                      ? { ...prev.customSpecifications, specBadge: e.target.value }
+                                      : null,
+                                  }))
+                                }
+                                className="w-full px-3 py-2 bg-white border border-stone-300 rounded-xl outline-none focus:border-amber-500 text-xs text-stone-900"
+                                placeholder="e.g. Virgin Cast Acrylic • Cool White LED"
+                              />
+                            </div>
+                          </div>
+
+                          <div>
+                            <label className="font-semibold text-stone-800 block mb-1">
+                              Technology Main Title
+                            </label>
+                            <input
+                              type="text"
+                              value={formData.customSpecifications.techTitle || ''}
+                              onChange={(e) =>
+                                setFormData((prev) => ({
+                                    ...prev,
+                                    customSpecifications: prev.customSpecifications
+                                      ? { ...prev.customSpecifications, techTitle: e.target.value }
+                                      : null,
+                                }))
+                              }
+                              className="w-full px-3 py-2 bg-white border border-stone-300 rounded-xl outline-none focus:border-amber-500 text-xs text-stone-900"
+                              placeholder="e.g. Illuminated LED Halo & Direct UV Engineering"
+                            />
+                          </div>
+
+                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div>
+                              <label className="font-semibold text-stone-800 block mb-1">
+                                Technology Intro Paragraph 1
+                              </label>
+                              <textarea
+                                rows={3}
+                                value={formData.customSpecifications.techIntro1 || ''}
+                                onChange={(e) =>
+                                  setFormData((prev) => ({
+                                    ...prev,
+                                    customSpecifications: prev.customSpecifications
+                                      ? { ...prev.customSpecifications, techIntro1: e.target.value }
+                                      : null,
+                                  }))
+                                }
+                                className="w-full px-3 py-2 bg-white border border-stone-300 rounded-xl outline-none focus:border-amber-500 text-xs text-stone-900 leading-relaxed"
+                                placeholder="Describe acrylic composition, direct UV printing, side border..."
+                              />
+                            </div>
+
+                            <div>
+                              <label className="font-semibold text-stone-800 block mb-1">
+                                Technology Intro Paragraph 2
+                              </label>
+                              <textarea
+                                rows={3}
+                                value={formData.customSpecifications.techIntro2 || ''}
+                                onChange={(e) =>
+                                  setFormData((prev) => ({
+                                    ...prev,
+                                    customSpecifications: prev.customSpecifications
+                                      ? { ...prev.customSpecifications, techIntro2: e.target.value }
+                                      : null,
+                                  }))
+                                }
+                                className="w-full px-3 py-2 bg-white border border-stone-300 rounded-xl outline-none focus:border-amber-500 text-xs text-stone-900 leading-relaxed"
+                                placeholder="Describe LED core, halo glow illumination, power adapter..."
+                              />
+                            </div>
+                          </div>
+
+                          {/* Key Benefits List */}
+                          <div className="space-y-2">
+                            <div className="flex items-center justify-between">
+                              <label className="font-semibold text-stone-800 block">
+                                Key Benefits (Checkmark Points)
+                              </label>
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  setFormData((prev) => {
+                                    if (!prev.customSpecifications) return prev;
+                                    const benefits = [...(prev.customSpecifications.benefits || []), 'New product benefit feature'];
+                                    return {
+                                      ...prev,
+                                      customSpecifications: { ...prev.customSpecifications, benefits },
+                                    };
+                                  });
+                                }}
+                                className="text-[11px] font-bold text-amber-800 hover:text-amber-900 flex items-center gap-1 cursor-pointer"
+                              >
+                                <Plus className="w-3 h-3" /> Add Benefit
+                              </button>
+                            </div>
+
+                            <div className="space-y-2">
+                              {(formData.customSpecifications.benefits || []).map((ben, bIdx) => (
+                                <div key={bIdx} className="flex items-center gap-2">
+                                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
+                                  <input
+                                    type="text"
+                                    value={ben}
+                                    onChange={(e) => {
+                                      const val = e.target.value;
+                                      setFormData((prev) => {
+                                        if (!prev.customSpecifications) return prev;
+                                        const benefits = [...(prev.customSpecifications.benefits || [])];
+                                        benefits[bIdx] = val;
+                                        return {
+                                          ...prev,
+                                          customSpecifications: { ...prev.customSpecifications, benefits },
+                                        };
+                                      });
+                                    }}
+                                    className="flex-1 px-3 py-1.5 bg-white border border-stone-300 rounded-lg outline-none focus:border-amber-500 text-xs text-stone-900"
+                                  />
+                                  <button
+                                    type="button"
+                                    onClick={() => {
+                                      setFormData((prev) => {
+                                        if (!prev.customSpecifications) return prev;
+                                        const benefits = (prev.customSpecifications.benefits || []).filter((_, i) => i !== bIdx);
+                                        return {
+                                          ...prev,
+                                          customSpecifications: { ...prev.customSpecifications, benefits },
+                                        };
+                                      });
+                                    }}
+                                    className="p-1.5 text-stone-400 hover:text-rose-600 rounded-lg cursor-pointer transition-colors"
+                                  >
+                                    <Trash2 className="w-3.5 h-3.5" />
+                                  </button>
+                                </div>
+                              ))}
+                            </div>
+                          </div>
+
+                          {/* Left & Right Highlight Cards */}
+                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                            {/* Card 1: Side Border Feature */}
+                            <div className="p-3 bg-white rounded-xl border border-stone-200 space-y-2">
+                              <span className="font-bold text-stone-900 block text-xs">Left Highlight Card</span>
+                              <div>
+                                <label className="text-[10.5px] font-semibold text-stone-600 block mb-0.5">Card Title</label>
+                                <input
+                                  type="text"
+                                  value={formData.customSpecifications.card1Title || ''}
+                                  onChange={(e) => {
+                                    const val = e.target.value;
+                                    setFormData((prev) => ({
+                                      ...prev,
+                                      customSpecifications: prev.customSpecifications ? { ...prev.customSpecifications, card1Title: val } : null,
+                                    }));
+                                  }}
+                                  className="w-full px-2.5 py-1.5 bg-stone-50 border border-stone-200 rounded-lg text-xs"
+                                  placeholder="e.g. Copper Rose Gold Aluminium Border"
+                                />
+                              </div>
+                              <div>
+                                <label className="text-[10.5px] font-semibold text-stone-600 block mb-0.5">Description</label>
+                                <textarea
+                                  rows={2}
+                                  value={formData.customSpecifications.card1Desc || ''}
+                                  onChange={(e) => {
+                                    const val = e.target.value;
+                                    setFormData((prev) => ({
+                                      ...prev,
+                                      customSpecifications: prev.customSpecifications ? { ...prev.customSpecifications, card1Desc: val } : null,
+                                    }));
+                                  }}
+                                  className="w-full px-2.5 py-1.5 bg-stone-50 border border-stone-200 rounded-lg text-xs"
+                                />
+                              </div>
+                            </div>
+
+                            {/* Card 2: Power Kit / Inclusions Feature */}
+                            <div className="p-3 bg-white rounded-xl border border-stone-200 space-y-2">
+                              <span className="font-bold text-stone-900 block text-xs">Right Highlight Card</span>
+                              <div>
+                                <label className="text-[10.5px] font-semibold text-stone-600 block mb-0.5">Card Title</label>
+                                <input
+                                  type="text"
+                                  value={formData.customSpecifications.card2Title || ''}
+                                  onChange={(e) => {
+                                    const val = e.target.value;
+                                    setFormData((prev) => ({
+                                      ...prev,
+                                      customSpecifications: prev.customSpecifications ? { ...prev.customSpecifications, card2Title: val } : null,
+                                    }));
+                                  }}
+                                  className="w-full px-2.5 py-1.5 bg-stone-50 border border-stone-200 rounded-lg text-xs"
+                                  placeholder="e.g. Complete 12V Power Kit Included"
+                                />
+                              </div>
+                              <div className="space-y-1.5">
+                                <div className="flex items-center justify-between">
+                                  <label className="text-[10.5px] font-semibold text-stone-600 block">Bullet Points</label>
+                                  <button
+                                    type="button"
+                                    onClick={() => {
+                                      setFormData((prev) => {
+                                        if (!prev.customSpecifications) return prev;
+                                        const pts = [...(prev.customSpecifications.card2Points || []), 'New feature bullet'];
+                                        return {
+                                          ...prev,
+                                          customSpecifications: { ...prev.customSpecifications, card2Points: pts },
+                                        };
+                                      });
+                                    }}
+                                    className="text-[10px] font-bold text-amber-800 hover:text-amber-900 flex items-center gap-0.5"
+                                  >
+                                    <Plus className="w-2.5 h-2.5" /> Add
+                                  </button>
+                                </div>
+                                {(formData.customSpecifications.card2Points || []).map((pt, pIdx) => (
+                                  <div key={pIdx} className="flex items-center gap-1.5">
+                                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0" />
+                                    <input
+                                      type="text"
+                                      value={pt}
+                                      onChange={(e) => {
+                                        const val = e.target.value;
+                                        setFormData((prev) => {
+                                          if (!prev.customSpecifications) return prev;
+                                          const card2Points = [...(prev.customSpecifications.card2Points || [])];
+                                          card2Points[pIdx] = val;
+                                          return {
+                                            ...prev,
+                                            customSpecifications: { ...prev.customSpecifications, card2Points },
+                                          };
+                                        });
+                                      }}
+                                      className="flex-1 px-2 py-1 bg-stone-50 border border-stone-200 rounded-md text-xs"
+                                    />
+                                    <button
+                                      type="button"
+                                      onClick={() => {
+                                        setFormData((prev) => {
+                                          if (!prev.customSpecifications) return prev;
+                                          const card2Points = (prev.customSpecifications.card2Points || []).filter((_, i) => i !== pIdx);
+                                          return {
+                                            ...prev,
+                                            customSpecifications: { ...prev.customSpecifications, card2Points },
+                                          };
+                                        });
+                                      }}
+                                      className="p-1 text-stone-400 hover:text-rose-600"
+                                    >
+                                      <Trash2 className="w-3 h-3" />
+                                    </button>
+                                  </div>
+                                ))}
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      )}
+
+                      {/* SUB-TAB 2: Story & Placement (Screenshot 2) */}
+                      {specSubTab === 'story' && (
+                        <div className="space-y-4">
+                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div>
+                              <label className="font-semibold text-stone-800 block mb-1">
+                                Showcase Main Section Title
+                              </label>
+                              <input
+                                type="text"
+                                value={formData.customSpecifications.sectionTitle || ''}
+                                onChange={(e) => {
+                                  const val = e.target.value;
+                                  setFormData((prev) => ({
+                                    ...prev,
+                                    customSpecifications: prev.customSpecifications ? { ...prev.customSpecifications, sectionTitle: val } : null,
+                                  }));
+                                }}
+                                className="w-full px-3 py-2 bg-white border border-stone-300 rounded-xl text-xs text-stone-900"
+                                placeholder="e.g. LED Photo Frame Specifications & Details"
+                              />
+                            </div>
+                            <div>
+                              <label className="font-semibold text-stone-800 block mb-1">
+                                Section Subtitle
+                              </label>
+                              <input
+                                type="text"
+                                value={formData.customSpecifications.sectionSubtitle || ''}
+                                onChange={(e) => {
+                                  const val = e.target.value;
+                                  setFormData((prev) => ({
+                                    ...prev,
+                                    customSpecifications: prev.customSpecifications ? { ...prev.customSpecifications, sectionSubtitle: val } : null,
+                                  }));
+                                }}
+                                className="w-full px-3 py-2 bg-white border border-stone-300 rounded-xl text-xs text-stone-900"
+                                placeholder="Explore craftsmanship, material engineering, dimensions, wall mounting, and FAQs."
+                              />
+                            </div>
+                          </div>
+
+                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div>
+                              <label className="font-semibold text-stone-800 block mb-1">
+                                Story Tab Heading
+                              </label>
+                              <input
+                                type="text"
+                                value={formData.customSpecifications.storyHeading || ''}
+                                onChange={(e) => {
+                                  const val = e.target.value;
+                                  setFormData((prev) => ({
+                                    ...prev,
+                                    customSpecifications: prev.customSpecifications ? { ...prev.customSpecifications, storyHeading: val } : null,
+                                  }));
+                                }}
+                                className="w-full px-3 py-2 bg-white border border-stone-300 rounded-xl text-xs text-stone-900"
+                                placeholder="e.g. LED Photo Frame Description & Glow"
+                              />
+                            </div>
+                            <div>
+                              <label className="font-semibold text-stone-800 block mb-1">
+                                Story Tab Subheading
+                              </label>
+                              <input
+                                type="text"
+                                value={formData.customSpecifications.storySubheading || ''}
+                                onChange={(e) => {
+                                  const val = e.target.value;
+                                  setFormData((prev) => ({
+                                    ...prev,
+                                    customSpecifications: prev.customSpecifications ? { ...prev.customSpecifications, storySubheading: val } : null,
+                                  }));
+                                }}
+                                className="w-full px-3 py-2 bg-white border border-stone-300 rounded-xl text-xs text-stone-900"
+                                placeholder="e.g. Virgin cast acrylic, Cool White halo glow & brushed Copper Rose Gold aluminium border"
+                              />
+                            </div>
+                          </div>
+
+                          <div>
+                            <label className="font-semibold text-stone-800 block mb-1">
+                              Story Card Inner Title
+                            </label>
+                            <input
+                              type="text"
+                              value={formData.customSpecifications.storyCardTitle || ''}
+                              onChange={(e) => {
+                                const val = e.target.value;
+                                setFormData((prev) => ({
+                                  ...prev,
+                                  customSpecifications: prev.customSpecifications ? { ...prev.customSpecifications, storyCardTitle: val } : null,
+                                }));
+                              }}
+                              className="w-full px-3 py-2 bg-white border border-stone-300 rounded-xl text-xs text-stone-900"
+                              placeholder="e.g. Illuminated LED Backlit Acrylic Wall Art"
+                            />
+                          </div>
+
+                          {/* Story Paragraphs */}
+                          <div className="space-y-2">
+                            <div className="flex items-center justify-between">
+                              <label className="font-semibold text-stone-800 block">
+                                Story Paragraphs
+                              </label>
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  setFormData((prev) => {
+                                    if (!prev.customSpecifications) return prev;
+                                    const paras = [...(prev.customSpecifications.storyParagraphs || []), 'Additional descriptive paragraph about this masterpiece.'];
+                                    return {
+                                      ...prev,
+                                      customSpecifications: { ...prev.customSpecifications, storyParagraphs: paras },
+                                    };
+                                  });
+                                }}
+                                className="text-[11px] font-bold text-amber-800 hover:text-amber-900 flex items-center gap-1 cursor-pointer"
+                              >
+                                <Plus className="w-3 h-3" /> Add Paragraph
+                              </button>
+                            </div>
+                            {(formData.customSpecifications.storyParagraphs || []).map((par, pIdx) => (
+                              <div key={pIdx} className="flex items-start gap-2">
+                                <span className="text-xs font-mono font-bold text-stone-400 mt-2">{pIdx + 1}.</span>
+                                <textarea
+                                  rows={2}
+                                  value={par}
+                                  onChange={(e) => {
+                                    const val = e.target.value;
+                                    setFormData((prev) => {
+                                      if (!prev.customSpecifications) return prev;
+                                      const storyParagraphs = [...(prev.customSpecifications.storyParagraphs || [])];
+                                      storyParagraphs[pIdx] = val;
+                                      return {
+                                        ...prev,
+                                        customSpecifications: { ...prev.customSpecifications, storyParagraphs },
+                                      };
+                                    });
+                                  }}
+                                  className="flex-1 px-3 py-1.5 bg-white border border-stone-300 rounded-xl text-xs text-stone-900"
+                                />
+                                <button
+                                  type="button"
+                                  onClick={() => {
+                                    setFormData((prev) => {
+                                      if (!prev.customSpecifications) return prev;
+                                      const storyParagraphs = (prev.customSpecifications.storyParagraphs || []).filter((_, i) => i !== pIdx);
+                                      return {
+                                        ...prev,
+                                        customSpecifications: { ...prev.customSpecifications, storyParagraphs },
+                                      };
+                                    });
+                                  }}
+                                  className="p-1.5 text-stone-400 hover:text-rose-600 mt-1 cursor-pointer"
+                                >
+                                  <Trash2 className="w-3.5 h-3.5" />
+                                </button>
+                              </div>
+                            ))}
+                          </div>
+
+                          <div>
+                            <label className="font-semibold text-stone-800 block mb-1">
+                              Story Card Bottom Highlights Banner Text
+                            </label>
+                            <input
+                              type="text"
+                              value={formData.customSpecifications.storyBannerText || ''}
+                              onChange={(e) => {
+                                const val = e.target.value;
+                                setFormData((prev) => ({
+                                  ...prev,
+                                  customSpecifications: prev.customSpecifications ? { ...prev.customSpecifications, storyBannerText: val } : null,
+                                }));
+                              }}
+                              className="w-full px-3 py-2 bg-white border border-stone-300 rounded-xl text-xs text-stone-900"
+                              placeholder="e.g. Cool White LED Halo Glow • Virgin Cast Acrylic • Copper Rose Gold Aluminium • 12V Adapter Included"
+                            />
+                          </div>
+
+                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                            <div>
+                              <label className="font-semibold text-stone-800 block mb-1">
+                                Room &amp; Ambient Guidance Title
+                              </label>
+                              <input
+                                type="text"
+                                value={formData.customSpecifications.placementTitle || ''}
+                                onChange={(e) => {
+                                  const val = e.target.value;
+                                  setFormData((prev) => ({
+                                    ...prev,
+                                    customSpecifications: prev.customSpecifications ? { ...prev.customSpecifications, placementTitle: val } : null,
+                                  }));
+                                }}
+                                className="w-full px-3 py-2 bg-white border border-stone-300 rounded-xl text-xs text-stone-900"
+                                placeholder="e.g. Living Room & Bedroom Ambient Guidance"
+                              />
+                            </div>
+                            <div>
+                              <label className="font-semibold text-stone-800 block mb-1">
+                                Room Guidance Description
+                              </label>
+                              <textarea
+                                rows={2}
+                                value={formData.customSpecifications.placementText || ''}
+                                onChange={(e) => {
+                                  const val = e.target.value;
+                                  setFormData((prev) => ({
+                                    ...prev,
+                                    customSpecifications: prev.customSpecifications ? { ...prev.customSpecifications, placementText: val } : null,
+                                  }));
+                                }}
+                                className="w-full px-3 py-2 bg-white border border-stone-300 rounded-xl text-xs text-stone-900"
+                                placeholder="Ideal as a glowing accent above master beds, living room sofas..."
+                              />
+                            </div>
+                          </div>
+                        </div>
+                      )}
+
+                      {/* SUB-TAB 3: Materials & Specifications Table (Tab 2 of showcase) */}
+                      {specSubTab === 'specs' && (
+                        <div className="space-y-3">
+                          <div className="flex items-center justify-between">
+                            <div>
+                              <span className="font-bold text-stone-900 block text-xs">
+                                Specifications &amp; Engineering Table (Materials, Finish &amp; Power)
+                              </span>
+                              <p className="text-[11px] text-stone-500">
+                                These label &amp; value pairs display inside the &ldquo;Specifications&rdquo; tab on the product page.
+                              </p>
+                            </div>
+                            <button
+                              type="button"
+                              onClick={() => {
+                                setFormData((prev) => {
+                                  if (!prev.customSpecifications) return prev;
+                                  const specs = [...(prev.customSpecifications.specs || []), { label: 'Specification Name', value: 'Specification Detail' }];
+                                  return {
+                                    ...prev,
+                                    customSpecifications: { ...prev.customSpecifications, specs },
+                                  };
+                                });
+                              }}
+                              className="px-2.5 py-1.5 bg-amber-100 hover:bg-amber-200 text-amber-900 font-bold text-xs rounded-lg flex items-center gap-1 cursor-pointer transition-colors shrink-0"
+                            >
+                              <Plus className="w-3.5 h-3.5" />
+                              <span>Add Row</span>
+                            </button>
+                          </div>
+
+                          <div className="space-y-2 bg-white p-3 rounded-xl border border-stone-200">
+                            {(formData.customSpecifications.specs || []).map((spec, sIdx) => (
+                              <div key={sIdx} className="grid grid-cols-1 sm:grid-cols-12 gap-2 items-center">
+                                <input
+                                  type="text"
+                                  value={spec.label}
+                                  placeholder="e.g. Acrylic Type"
+                                  onChange={(e) => {
+                                    const val = e.target.value;
+                                    setFormData((prev) => {
+                                      if (!prev.customSpecifications) return prev;
+                                      const specs = [...(prev.customSpecifications.specs || [])];
+                                      specs[sIdx] = { ...specs[sIdx], label: val };
+                                      return {
+                                        ...prev,
+                                        customSpecifications: { ...prev.customSpecifications, specs },
+                                      };
+                                    });
+                                  }}
+                                  className="sm:col-span-4 px-2.5 py-1.5 bg-stone-50 border border-stone-200 rounded-lg text-xs font-bold text-stone-900"
+                                />
+                                <input
+                                  type="text"
+                                  value={spec.value}
+                                  placeholder="e.g. Imported Clear Virgin Cast Acrylic"
+                                  onChange={(e) => {
+                                    const val = e.target.value;
+                                    setFormData((prev) => {
+                                      if (!prev.customSpecifications) return prev;
+                                      const specs = [...(prev.customSpecifications.specs || [])];
+                                      specs[sIdx] = { ...specs[sIdx], value: val };
+                                      return {
+                                        ...prev,
+                                        customSpecifications: { ...prev.customSpecifications, specs },
+                                      };
+                                    });
+                                  }}
+                                  className="sm:col-span-7 px-2.5 py-1.5 bg-stone-50 border border-stone-200 rounded-lg text-xs text-stone-800"
+                                />
+                                <div className="sm:col-span-1 flex justify-end">
+                                  <button
+                                    type="button"
+                                    onClick={() => {
+                                      setFormData((prev) => {
+                                        if (!prev.customSpecifications) return prev;
+                                        const specs = (prev.customSpecifications.specs || []).filter((_, i) => i !== sIdx);
+                                        return {
+                                          ...prev,
+                                          customSpecifications: { ...prev.customSpecifications, specs },
+                                        };
+                                      });
+                                    }}
+                                    className="p-1.5 text-stone-400 hover:text-rose-600 rounded-lg cursor-pointer"
+                                  >
+                                    <Trash2 className="w-3.5 h-3.5" />
+                                  </button>
+                                </div>
+                              </div>
+                            ))}
+                          </div>
+                        </div>
+                      )}
+
+                      {/* SUB-TAB 4: Product FAQs */}
+                      {specSubTab === 'faqs' && (
+                        <div className="space-y-3">
+                          <div className="flex items-center justify-between">
+                            <div>
+                              <span className="font-bold text-stone-900 block text-xs">
+                                Product Frequently Asked Questions &amp; Answers
+                              </span>
+                              <p className="text-[11px] text-stone-500">
+                                These questions and answers appear in the &ldquo;Shipping &amp; FAQs&rdquo; tab on this product&rsquo;s page.
+                              </p>
+                            </div>
+                            <button
+                              type="button"
+                              onClick={() => {
+                                setFormData((prev) => {
+                                  if (!prev.customSpecifications) return prev;
+                                  const faqs = [...(prev.customSpecifications.faqs || []), { q: 'Frequently Asked Question', a: 'Detailed answer explaining the product guarantee and care.' }];
+                                  return {
+                                    ...prev,
+                                    customSpecifications: { ...prev.customSpecifications, faqs },
+                                  };
+                                });
+                              }}
+                              className="px-2.5 py-1.5 bg-amber-100 hover:bg-amber-200 text-amber-900 font-bold text-xs rounded-lg flex items-center gap-1 cursor-pointer transition-colors shrink-0"
+                            >
+                              <Plus className="w-3.5 h-3.5" />
+                              <span>Add FAQ</span>
+                            </button>
+                          </div>
+
+                          <div className="space-y-3">
+                            {(formData.customSpecifications.faqs || []).map((faq, fIdx) => (
+                              <div key={fIdx} className="p-3 bg-white rounded-xl border border-stone-200 space-y-2">
+                                <div className="flex items-center justify-between gap-2">
+                                  <span className="text-[10.5px] font-bold text-amber-800 uppercase">FAQ #{fIdx + 1}</span>
+                                  <button
+                                    type="button"
+                                    onClick={() => {
+                                      setFormData((prev) => {
+                                        if (!prev.customSpecifications) return prev;
+                                        const faqs = (prev.customSpecifications.faqs || []).filter((_, i) => i !== fIdx);
+                                        return {
+                                          ...prev,
+                                          customSpecifications: { ...prev.customSpecifications, faqs },
+                                        };
+                                      });
+                                    }}
+                                    className="p-1 text-stone-400 hover:text-rose-600 rounded-md cursor-pointer"
+                                  >
+                                    <Trash2 className="w-3.5 h-3.5" />
+                                  </button>
+                                </div>
+                                <div>
+                                  <label className="text-[10.5px] font-semibold text-stone-600 block mb-0.5">Question</label>
+                                  <input
+                                    type="text"
+                                    value={faq.q}
+                                    onChange={(e) => {
+                                      const val = e.target.value;
+                                      setFormData((prev) => {
+                                        if (!prev.customSpecifications) return prev;
+                                        const faqs = [...(prev.customSpecifications.faqs || [])];
+                                        faqs[fIdx] = { ...faqs[fIdx], q: val };
+                                        return {
+                                          ...prev,
+                                          customSpecifications: { ...prev.customSpecifications, faqs },
+                                        };
+                                      });
+                                    }}
+                                    className="w-full px-2.5 py-1.5 bg-stone-50 border border-stone-200 rounded-lg text-xs font-bold text-stone-900"
+                                  />
+                                </div>
+                                <div>
+                                  <label className="text-[10.5px] font-semibold text-stone-600 block mb-0.5">Answer</label>
+                                  <textarea
+                                    rows={2}
+                                    value={faq.a}
+                                    onChange={(e) => {
+                                      const val = e.target.value;
+                                      setFormData((prev) => {
+                                        if (!prev.customSpecifications) return prev;
+                                        const faqs = [...(prev.customSpecifications.faqs || [])];
+                                        faqs[fIdx] = { ...faqs[fIdx], a: val };
+                                        return {
+                                          ...prev,
+                                          customSpecifications: { ...prev.customSpecifications, faqs },
+                                        };
+                                      });
+                                    }}
+                                    className="w-full px-2.5 py-1.5 bg-stone-50 border border-stone-200 rounded-lg text-xs text-stone-800"
+                                  />
+                                </div>
+                              </div>
+                            ))}
+                          </div>
+                        </div>
+                      )}
+                    </div>
+                  )}
                 </div>
 
                 {/* Modal Footer */}

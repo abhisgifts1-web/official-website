@@ -39,6 +39,57 @@ export interface ProductSpecification {
   value: string;
 }
 
+export interface ProductSizingItem {
+  size: string;
+  sqft: string;
+  placement: string;
+  w?: string;
+  h?: string;
+}
+
+export interface ProductCraftHighlight {
+  title: string;
+  desc: string;
+}
+
+export interface ProductMountStep {
+  step: number;
+  title: string;
+  desc: string;
+}
+
+export interface ProductFaqItem {
+  q: string;
+  a: string;
+}
+
+export interface ProductCustomSpecifications {
+  techBadge?: string;
+  specBadge?: string;
+  techTitle?: string;
+  techIntro1?: string;
+  techIntro2?: string;
+  benefits?: string[];
+  card1Title?: string;
+  card1Desc?: string;
+  card2Title?: string;
+  card2Points?: string[];
+  sectionTitle?: string;
+  sectionSubtitle?: string;
+  storyHeading?: string;
+  storySubheading?: string;
+  storyCardTitle?: string;
+  storyParagraphs?: string[];
+  storyBannerText?: string;
+  placementTitle?: string;
+  placementText?: string;
+  specs?: ProductSpecification[];
+  sizing?: ProductSizingItem[];
+  craftHighlights?: ProductCraftHighlight[];
+  mountSteps?: ProductMountStep[];
+  faqs?: ProductFaqItem[];
+}
+
 export interface ProductReview {
   id: string;
   authorName: string;
@@ -85,6 +136,7 @@ export interface Product {
   variants: ProductVariant[];
   orientationVariants?: Partial<OrientationVariantsMap>;
   specifications: ProductSpecification[];
+  customSpecifications?: ProductCustomSpecifications;
   materialAndCare: string[];
   shippingHighlights: string[];
   reviews: ProductReview[];
