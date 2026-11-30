@@ -10,7 +10,7 @@ import { Product } from '@/types';
 
 export default function WishlistPage() {
   const { wishlistSlugs } = useWishlist();
-  const [allProducts, setAllProducts] = useState<Product[]>(INITIAL_PRODUCTS);
+  const [allProducts, setAllProducts] = useState<Product[]>([]);
 
   useEffect(() => {
     fetch(`/api/products?t=${Date.now()}`, { cache: 'no-store' })

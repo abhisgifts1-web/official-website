@@ -35,7 +35,7 @@ function ShopContent() {
   const [selectedLighting, setSelectedLighting] = useState<string>('all');
   const [priceRange, setPriceRange] = useState<number>(10000);
   const [sortBy, setSortBy] = useState<string>(initialSort);
-  const [liveProducts, setLiveProducts] = useState(INITIAL_PRODUCTS);
+  const [liveProducts, setLiveProducts] = useState<typeof INITIAL_PRODUCTS>([]);
   const categoryScrollRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {

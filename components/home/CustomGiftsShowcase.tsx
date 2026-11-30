@@ -15,6 +15,7 @@ import {
 } from 'lucide-react';
 import { INITIAL_PRODUCTS } from '@/lib/data/mockProducts';
 import ProductCard from '@/components/product/ProductCard';
+import { Product } from '@/types';
 
 type CustomFilterType = 'all' | 'lamps' | 'glitter' | 'led' | 'couple_family';
 
@@ -47,7 +48,7 @@ export default function CustomGiftsShowcase() {
       .filter((p): p is (typeof INITIAL_PRODUCTS)[0] => !!p);
   }, [customGiftSlugs]);
 
-  const [productsList, setProductsList] = useState(allCustomGifts);
+  const [productsList, setProductsList] = useState<Product[]>([]);
 
   useEffect(() => {
     fetch(`/api/products?t=${Date.now()}`, { cache: 'no-store' })

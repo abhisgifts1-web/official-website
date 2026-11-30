@@ -687,13 +687,7 @@ export default function Header() {
 
             {/* Mobile Drawer Footer */}
             <div className="p-3.5 border-t border-[#2D2D2D] bg-[#121212] text-xs text-[#D1D5DB] flex items-center justify-between">
-              <Link
-                href="/admin"
-                onClick={() => setMobileMenuOpen(false)}
-                className="text-[#FFFFFF] hover:text-[#FEE815] font-medium"
-              >
-                Staff Portal
-              </Link>
+              <span className="text-[11px] text-[#A8A29E]">Abhi&apos;s Gifts</span>
               <span className="text-[11px] font-semibold">Hyderabad, Telangana</span>
             </div>
           </div>

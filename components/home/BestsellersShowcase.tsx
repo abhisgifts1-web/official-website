@@ -11,7 +11,7 @@ const ITEMS_PER_PAGE = 10;
 
 export default function BestsellersShowcase() {
   const [currentPage, setCurrentPage] = useState<number>(1);
-  const [allProducts, setAllProducts] = useState<Product[]>(INITIAL_PRODUCTS);
+  const [allProducts, setAllProducts] = useState<Product[]>([]);
 
   useEffect(() => {
     fetch(`/api/products?t=${Date.now()}`, { cache: 'no-store' })

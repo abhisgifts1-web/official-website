@@ -384,10 +384,6 @@ export default function Footer() {
             <Link href="/contact" className="text-amber-400 hover:text-white transition-colors py-0.5 font-bold">
               Contact Us
             </Link>
-            <span className="w-1 h-1 rounded-full bg-stone-700" />
-            <Link href="/admin/login" className="text-stone-400 hover:text-white transition-colors py-0.5 font-semibold">
-              Staff
-            </Link>
           </div>
         </div>
 
