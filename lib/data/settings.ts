@@ -45,7 +45,7 @@ export const INITIAL_SETTINGS: SiteSettings = {
   youtubeUrl: 'https://youtube.com/@abhis_gifts?si=Ap98aZU7b21rJA_8',
   promotionalOffer: DEFAULT_PROMOTIONAL_OFFER,
   frameStock: {
-    gold: { name: 'Rose Gold', inStock: true, stockCount: 850 },
+    gold: { name: 'Copper Rose Gold', inStock: true, stockCount: 850 },
     black: { name: 'Black', inStock: true, stockCount: 720 },
     categoryVisibility: {
       'acrylic-photo-frames': true,

@@ -432,9 +432,9 @@ async function initDbSync() {
         }
         if (store.settings.frameStock) {
           if (!store.settings.frameStock.gold) {
-            store.settings.frameStock.gold = { name: 'Rose Gold', inStock: true, stockCount: 850 };
+            store.settings.frameStock.gold = { name: 'Copper Rose Gold', inStock: true, stockCount: 850 };
           } else {
-            store.settings.frameStock.gold.name = 'Rose Gold';
+            store.settings.frameStock.gold.name = 'Copper Rose Gold';
           }
           if (!store.settings.frameStock.black || (!store.settings.frameStock.black.inStock && (store.settings.frameStock.black.stockCount ?? 0) <= 0)) {
             store.settings.frameStock.black = { name: 'Black', inStock: true, stockCount: 720 };
@@ -1207,7 +1207,7 @@ export function updateSiteSettings(updates: Partial<SiteSettings>): SiteSettings
       : store.settings.promotionalOffer,
     frameStock: updates.frameStock
       ? {
-          gold: { ...(store.settings.frameStock?.gold || { name: 'Rose Gold', inStock: true, stockCount: 850 }), ...(updates.frameStock.gold || {}) },
+          gold: { ...(store.settings.frameStock?.gold || { name: 'Copper Rose Gold', inStock: true, stockCount: 850 }), ...(updates.frameStock.gold || {}) },
           black: { ...(store.settings.frameStock?.black || { name: 'Black', inStock: true, stockCount: 720 }), ...(updates.frameStock.black || {}) },
           categoryVisibility: updates.frameStock.categoryVisibility !== undefined
             ? { ...(store.settings.frameStock?.categoryVisibility || {}), ...(updates.frameStock.categoryVisibility || {}) }

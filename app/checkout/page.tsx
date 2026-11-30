@@ -74,7 +74,7 @@ export default function CheckoutPage() {
   const [submitting, setSubmitting] = useState(false);
   const [frameStock, setFrameStock] = useState<FrameStockSettings>(
     INITIAL_SETTINGS.frameStock || {
-      gold: { name: 'Rose Gold', inStock: true, stockCount: 850 },
+      gold: { name: 'Copper Rose Gold', inStock: true, stockCount: 850 },
       black: { name: 'Black', inStock: true, stockCount: 720 },
     }
   );

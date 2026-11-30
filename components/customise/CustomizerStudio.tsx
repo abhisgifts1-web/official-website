@@ -148,8 +148,8 @@ export const FRAME_CATEGORIES: FrameCategoryOption[] = [
 export const FRAME_FINISHES: FrameFinishOption[] = [
   {
     id: 'gold-frame',
-    name: 'Rose Gold',
-    subtitle: 'Rose Gold',
+    name: 'Copper Rose Gold',
+    subtitle: 'Copper Rose Gold',
     description: 'Opulent gold metallic frame border precision-machined with brushed royal bevel depth.',
     priceAddition: 350,
   },
@@ -463,7 +463,7 @@ export default function CustomizerStudio() {
   const [finish, setFinish] = useState<FrameFinish>('floating-standoff');
   const [frameStock, setFrameStock] = useState<FrameStockSettings>(
     INITIAL_SETTINGS.frameStock || {
-      gold: { name: 'Rose Gold', inStock: true, stockCount: 850 },
+      gold: { name: 'Copper Rose Gold', inStock: true, stockCount: 850 },
       black: { name: 'Black', inStock: true, stockCount: 720 },
     }
   );

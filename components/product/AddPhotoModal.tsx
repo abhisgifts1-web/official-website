@@ -95,7 +95,7 @@ export default function AddPhotoModal({
   const [selectedFrame, setSelectedFrame] = useState<'gold' | 'black' | 'without'>(initialFrame || 'gold');
   const [frameStock, setFrameStock] = useState<FrameStockSettings>(
     INITIAL_SETTINGS.frameStock || {
-      gold: { name: 'Rose Gold', inStock: true, stockCount: 850 },
+      gold: { name: 'Copper Rose Gold', inStock: true, stockCount: 850 },
       black: { name: 'Black', inStock: true, stockCount: 720 },
     }
   );
@@ -398,7 +398,7 @@ export default function AddPhotoModal({
 
   const handleSelectFrameColor = (f: 'gold' | 'black') => {
     if (f === 'gold' && isGoldOutOfStock) {
-      alert('Rose Gold is currently Out of Stock. Please select an available in-stock frame.');
+      alert('Copper Rose Gold is currently Out of Stock. Please select an available in-stock frame.');
       return;
     }
     if (f === 'black' && isBlackOutOfStock) {
@@ -645,7 +645,7 @@ export default function AddPhotoModal({
           image: photoImg,
           variantId: `${details.variantId}-${photo.id}`,
           size: details.sizeLabel,
-          finish: !isCategoryFrameEnabled ? (specs.variant.finish || 'Frameless Acrylic (Metal Studs Included)') : `${specs.variant.finish || 'Acrylic'} (${(specs.frame || selectedFrame) === 'gold' ? 'Rose Gold Frame' : 'Black Frame'})`,
+          finish: !isCategoryFrameEnabled ? (specs.variant.finish || 'Frameless Acrylic (Metal Studs Included)') : `${specs.variant.finish || 'Acrylic'} (${(specs.frame || selectedFrame) === 'gold' ? 'Copper Rose Gold Frame' : 'Black Frame'})`,
           lighting: ledEnabled ? 'LED Backlit (12V Adapter)' : 'No Lighting (Pure Art)',
           shape: (product.shape === 'portrait' || product.shape === 'landscape' || product.shape === 'square' || product.shape === 'round')
             ? product.shape
@@ -662,9 +662,9 @@ export default function AddPhotoModal({
             photoUrls: [photoImg],
             photoCount: 1,
             customText: specs.customText?.trim() || undefined,
-            frameType: !isCategoryFrameEnabled ? 'without' : (specs.frame || selectedFrame) === 'gold' ? 'Rose Gold Frame' : 'Black Frame',
+            frameType: !isCategoryFrameEnabled ? 'without' : (specs.frame || selectedFrame) === 'gold' ? 'Copper Rose Gold Frame' : 'Black Frame',
             orientation: product.orientation,
-            specialInstructions: `Product: ${product.title} | Frame #${idx + 1} of ${photos.length} | Frame: ${(specs.frame || selectedFrame) === 'gold' ? 'Rose Gold Frame' : 'Black Frame'} | Size: ${details.sizeLabel}${specs.customText?.trim() ? ` | Inscription: "${specs.customText.trim()}"` : ''}`,
+            specialInstructions: `Product: ${product.title} | Frame #${idx + 1} of ${photos.length} | Frame: ${(specs.frame || selectedFrame) === 'gold' ? 'Copper Rose Gold Frame' : 'Black Frame'} | Size: ${details.sizeLabel}${specs.customText?.trim() ? ` | Inscription: "${specs.customText.trim()}"` : ''}`,
           },
         };
       });
@@ -1148,11 +1148,11 @@ export default function AddPhotoModal({
                 <span>
                   3. Frame Option {photos.length > 1 ? `(Photo #${activePhotoIndex + 1})` : ''}:{' '}
                   <strong className="text-stone-900 font-bold normal-case">
-                    {(currentSpecs.frame || selectedFrame) === 'gold' ? 'Rose Gold' : 'Black'}
+                    {(currentSpecs.frame || selectedFrame) === 'gold' ? 'Copper Rose Gold' : 'Black'}
                   </strong>
                 </span>
                 <span className="text-[10px] text-stone-500 font-normal">
-                  {(currentSpecs.frame || selectedFrame) === 'gold' ? 'Rose Gold' : 'Matte Black'}
+                  {(currentSpecs.frame || selectedFrame) === 'gold' ? 'Copper Rose Gold' : 'Matte Black'}
                 </span>
               </label>
 
@@ -1172,13 +1172,13 @@ export default function AddPhotoModal({
                 >
                   <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-lg bg-stone-50 overflow-hidden border border-stone-100 flex items-center justify-center p-1 mb-1.5 transition-transform duration-300 group-hover:scale-105">
                     <img
-                      src="/images/frames/gold-border-ref.jpg"
-                      alt="Rose Gold"
+                      src="/images/frames/copper-rose-gold-border-ref.jpg"
+                      alt="Copper Rose Gold"
                       className="w-full h-full object-contain rounded-md"
                     />
                   </div>
-                  <span className="font-bold text-[11px] sm:text-xs text-stone-900 leading-tight">Rose Gold</span>
-                  <span className="text-[9.5px] sm:text-[10px] text-stone-500 mt-0.5 font-normal leading-tight">Rose Gold</span>
+                  <span className="font-bold text-[11px] sm:text-xs text-stone-900 leading-tight">Copper Rose Gold</span>
+                  <span className="text-[9.5px] sm:text-[10px] text-stone-500 mt-0.5 font-normal leading-tight">Copper Rose Gold</span>
                   {isGoldOutOfStock && (
                     <span className="mt-1 text-[8px] font-bold px-1.5 py-0.5 rounded-full bg-rose-100 text-rose-700 border border-rose-300">
                       Sold Out

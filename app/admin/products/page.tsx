@@ -135,7 +135,7 @@ function AdminProductsContent() {
   // Frame Stock Availability Settings
   const [frameStock, setFrameStock] = useState<FrameStockSettings>(
     INITIAL_SETTINGS.frameStock || {
-      gold: { name: 'Rose Gold', inStock: true, stockCount: 850 },
+      gold: { name: 'Copper Rose Gold', inStock: true, stockCount: 850 },
       black: { name: 'Black', inStock: true, stockCount: 720 },
     }
   );
@@ -1377,7 +1377,7 @@ function AdminProductsContent() {
                       </div>
                       <div>
                         <div className="flex items-center gap-2">
-                          <h4 className="font-bold text-sm text-stone-900">{frameStock.gold.name || 'Rose Gold'}</h4>
+                          <h4 className="font-bold text-sm text-stone-900">{frameStock.gold.name || 'Copper Rose Gold'}</h4>
                           <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full border ${
                             isGoldInStock
                               ? 'bg-emerald-100 text-emerald-800 border-emerald-300'
@@ -1389,7 +1389,7 @@ function AdminProductsContent() {
                           </span>
                         </div>
                         <p className="text-[11px] text-stone-500 mt-0.5">
-                          Rose Gold metallic finish • Unified warehouse stock (Single update for entire store)
+                          Copper Rose Gold metallic finish • Unified warehouse stock (Single update for entire store)
                         </p>
                       </div>
                     </div>
@@ -2986,7 +2986,7 @@ function AdminProductsContent() {
                         onChange={(e) => setFormData({ ...formData, enableFrameOptions: e.target.checked })}
                         className="rounded text-amber-600 accent-amber-500"
                       />
-                      <span className="font-semibold text-stone-900">Photo Frame Options (Rose Gold &amp; Black)</span>
+                      <span className="font-semibold text-stone-900">Photo Frame Options (Copper Rose Gold &amp; Black)</span>
                     </label>
 
                     <label className="flex items-center gap-2 cursor-pointer text-xs text-stone-800">

@@ -565,7 +565,7 @@ export default function ProductDetailClient({ product, relatedProducts }: Props)
   
   const [frameStock, setFrameStock] = useState<FrameStockSettings>(
     INITIAL_SETTINGS.frameStock || {
-      gold: { name: 'Rose Gold', inStock: true, stockCount: 850 },
+      gold: { name: 'Copper Rose Gold', inStock: true, stockCount: 850 },
       black: { name: 'Black', inStock: true, stockCount: 720 },
     }
   );
@@ -866,7 +866,7 @@ export default function ProductDetailClient({ product, relatedProducts }: Props)
         img.src = src;
       });
       [
-        '/images/frames/gold-border-ref.jpg',
+        '/images/frames/copper-rose-gold-border-ref.jpg',
         '/images/frames/black-border-ref.jpg',
         '/images/frames/acrylic-border-ref.jpg',
       ].forEach((src) => {
@@ -1024,7 +1024,7 @@ export default function ProductDetailClient({ product, relatedProducts }: Props)
   // Handle frame selection
   const handleSelectFrame = (frame: FrameType) => {
     if (frame === 'gold' && isGoldOutOfStock) {
-      alert('Rose Gold is currently Out of Stock. Please select an available frame.');
+      alert('Copper Rose Gold is currently Out of Stock. Please select an available frame.');
       return;
     }
     if (frame === 'black' && isBlackOutOfStock) {
@@ -1101,8 +1101,8 @@ export default function ProductDetailClient({ product, relatedProducts }: Props)
       : isGlitterFrame
       ? 'Glitter Acrylic Block'
       : isAcrylicFrame
-      ? (selectedFrame === 'gold' ? 'Rose Gold Frame' : selectedFrame === 'black' ? 'Black Frame' : 'Frameless 5MM Acrylic (Metal Studs Included)')
-      : (selectedFrame === 'gold' ? 'Rose Gold Frame' : selectedFrame === 'black' ? 'Black Frame' : `Without Frame (${selectedThickness})`);
+      ? (selectedFrame === 'gold' ? 'Copper Rose Gold Frame' : selectedFrame === 'black' ? 'Black Frame' : 'Frameless 5MM Acrylic (Metal Studs Included)')
+      : (selectedFrame === 'gold' ? 'Copper Rose Gold Frame' : selectedFrame === 'black' ? 'Black Frame' : `Without Frame (${selectedThickness})`);
     const sqFtVal = currentSizeObj ? getSqFtFromLabel(currentSizeObj.label) : '1.5 sq.ft';
     const cleanDims = currentSizeObj ? formatSizeDisplay(currentSizeObj.label) : '12" × 18"';
     const sizeLabel = isCustomSize ? `${customSizeCalc.widthInches}" × ${customSizeCalc.heightInches}" (${customSizeCalc.sqFeet} sq.ft)` : `${cleanDims} (${sqFtVal})`;
@@ -1152,8 +1152,8 @@ export default function ProductDetailClient({ product, relatedProducts }: Props)
       : isGlitterFrame
       ? 'Glitter Acrylic Block'
       : isAcrylicFrame
-      ? (selectedFrame === 'gold' ? 'Rose Gold Frame' : selectedFrame === 'black' ? 'Black Frame' : 'Frameless 5MM Acrylic (Metal Studs Included)')
-      : (selectedFrame === 'gold' ? 'Rose Gold Frame' : selectedFrame === 'black' ? 'Black Frame' : `Without Frame (${selectedThickness})`);
+      ? (selectedFrame === 'gold' ? 'Copper Rose Gold Frame' : selectedFrame === 'black' ? 'Black Frame' : 'Frameless 5MM Acrylic (Metal Studs Included)')
+      : (selectedFrame === 'gold' ? 'Copper Rose Gold Frame' : selectedFrame === 'black' ? 'Black Frame' : `Without Frame (${selectedThickness})`);
     const sizeLabel = isCustomSize ? customSizeCalc.label : (currentSizeObj ? currentSizeObj.label : '12x18');
 
     addToCart(
@@ -1660,11 +1660,11 @@ export default function ProductDetailClient({ product, relatedProducts }: Props)
                   <span className="font-bold text-stone-900 flex items-center gap-1.5">
                     <span>Frame Option:</span>
                     <strong className="text-stone-900 font-bold normal-case">
-                      {selectedFrame === 'gold' ? 'Rose Gold' : 'Black'}
+                      {selectedFrame === 'gold' ? 'Copper Rose Gold' : 'Black'}
                     </strong>
                   </span>
                   <span className="text-[11px] text-stone-500 font-normal">
-                    {selectedFrame === 'gold' ? 'Rose Gold' : 'Matte Black'}
+                    {selectedFrame === 'gold' ? 'Copper Rose Gold' : 'Matte Black'}
                   </span>
                 </div>
 
@@ -1685,13 +1685,13 @@ export default function ProductDetailClient({ product, relatedProducts }: Props)
                     >
                       <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-lg bg-stone-50 overflow-hidden border border-stone-100 flex items-center justify-center p-1 mb-1.5 transition-transform duration-300 group-hover:scale-105">
                         <img
-                          src="/images/frames/gold-border-ref.jpg"
-                          alt="Rose Gold"
+                          src="/images/frames/copper-rose-gold-border-ref.jpg"
+                          alt="Copper Rose Gold"
                           className="w-full h-full object-contain rounded-md"
                         />
                       </div>
-                      <span className="font-bold text-[11px] sm:text-xs text-stone-900 leading-tight">Rose Gold</span>
-                      <span className="text-[9.5px] sm:text-[10px] text-stone-500 mt-0.5 font-normal leading-tight">Rose Gold</span>
+                      <span className="font-bold text-[11px] sm:text-xs text-stone-900 leading-tight">Copper Rose Gold</span>
+                      <span className="text-[9.5px] sm:text-[10px] text-stone-500 mt-0.5 font-normal leading-tight">Copper Rose Gold</span>
                       {isGoldOutOfStock && (
                         <span className="mt-1 text-[8px] font-bold px-1.5 py-0.5 rounded-full bg-rose-100 text-rose-700 border border-rose-300">
                           Sold Out
@@ -1737,7 +1737,7 @@ export default function ProductDetailClient({ product, relatedProducts }: Props)
             {isCategoryFrameEnabled && isSelectedFrameOutOfStock && (
               <div className="p-3 rounded-xl bg-rose-50 border border-rose-200 text-rose-800 text-xs font-semibold flex items-center gap-2">
                 <AlertCircle className="w-4 h-4 text-rose-600 shrink-0" />
-                <span>The selected frame finish ({selectedFrame === 'gold' ? 'Rose Gold' : 'Black'}) is currently Out of Stock. Please choose an in-stock frame to proceed.</span>
+                <span>The selected frame finish ({selectedFrame === 'gold' ? 'Copper Rose Gold' : 'Black'}) is currently Out of Stock. Please choose an in-stock frame to proceed.</span>
               </div>
             )}
               {/* Quantity Selector + Action Buttons */}
