@@ -30,10 +30,13 @@ export async function GET(
 
     // 1. Try fetching directly from MongoDB Atlas for real-time live data
     let product: Product | null = null;
+    let dbConnected = false;
     try {
       const conn = await connectToDatabase();
       if (conn) {
+        dbConnected = true;
         const doc = await ProductModel.findOne({
+          isDeleted: { $ne: true },
           $or: [
             { slug: rawSlug },
             { slug: decodedSlug },
@@ -48,14 +51,17 @@ export async function GET(
           }
           const { _id, __v, ...rest } = doc as any;
           product = { ...rest, id: rest.id || String(_id) } as Product;
+        } else {
+          // Connected to DB and document does not exist in DB
+          return NextResponse.json({ success: false, error: 'Product not found' }, { status: 404 });
         }
       }
     } catch (dbErr) {
       console.warn('MongoDB single product fetch error, falling back to cache:', dbErr);
     }
 
-    // 2. Fallback to in-memory/JSON store
-    if (!product) {
+    // 2. ONLY fallback to in-memory store if DB completely failed to connect
+    if (!dbConnected && !product) {
       product = getProductBySlug(decodedSlug) || getProductBySlug(rawSlug);
     }
 

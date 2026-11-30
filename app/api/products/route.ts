@@ -11,6 +11,7 @@ import {
 import { getAuthenticatedAdmin, ADMIN_COOKIE_NAME, verifyAdminToken } from '@/lib/auth';
 import { connectToDatabase } from '@/lib/db/mongodb';
 import { ProductModel } from '@/lib/db/models/Product';
+import { DeletedProductModel } from '@/lib/db/models/DeletedProduct';
 import { Product } from '@/types';
 import { filterProductsByCategory } from '@/lib/categoryRules';
 import { checkPermission } from '@/lib/security/rbac';
@@ -35,11 +36,26 @@ export async function GET(req: NextRequest) {
 
     // 1. Fetch live products from MongoDB Atlas if available
     let products: Product[] = [];
+    let dbConnected = false;
     try {
       const conn = await connectToDatabase();
       if (conn) {
-        const dbDocs = await ProductModel.find({}).sort({ createdAt: -1 }).lean();
-        if (dbDocs && dbDocs.length > 0) {
+        dbConnected = true;
+
+        // Sync live deleted identifiers from MongoDB Atlas
+        try {
+          const dbDeletedDocs = await DeletedProductModel.find({}).lean();
+          if (dbDeletedDocs && dbDeletedDocs.length > 0) {
+            dbDeletedDocs.forEach((d: any) => {
+              if (d.identifier) deletedSet.add(String(d.identifier).toLowerCase().trim());
+            });
+          }
+        } catch (delErr) {
+          console.warn('DeletedProductModel fetch notice:', delErr);
+        }
+
+        const dbDocs = await ProductModel.find({ isDeleted: { $ne: true } }).sort({ createdAt: -1 }).lean();
+        if (dbDocs) {
           // Clean up any lingering deleted docs in DB
           const lingering = dbDocs.filter((doc: any) => isProductDeleted(doc, deletedSet));
           if (lingering.length > 0) {
@@ -62,8 +78,8 @@ export async function GET(req: NextRequest) {
       console.warn('MongoDB products fetch error, falling back to cache:', dbErr);
     }
 
-    // 2. Fallback to in-memory/JSON store if MongoDB returned 0 or failed
-    if (!products || products.length === 0) {
+    // 2. ONLY fallback to local store if MongoDB completely failed to connect
+    if (!dbConnected) {
       products = getAllProducts().filter((p) => !isProductDeleted(p, deletedSet));
     }
 

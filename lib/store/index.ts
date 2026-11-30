@@ -20,6 +20,7 @@ import { INITIAL_COUPONS } from '../data/coupons';
 import { INITIAL_SETTINGS } from '../data/settings';
 import { connectToDatabase } from '@/lib/db/mongodb';
 import { ProductModel } from '@/lib/db/models/Product';
+import { DeletedProductModel } from '@/lib/db/models/DeletedProduct';
 import { OrderModel } from '@/lib/db/models/Order';
 import { CategoryModel } from '@/lib/db/models/Category';
 import { CouponModel } from '@/lib/db/models/Coupon';
@@ -173,8 +174,7 @@ function loadPersistedProducts(): Product[] {
   } catch (err) {
     console.warn('Error reading persistedProducts.json:', err);
   }
-  const initial = JSON.parse(JSON.stringify(INITIAL_PRODUCTS)) as Product[];
-  return initial.filter((p: Product) => !isProductDeleted(p, deletedSet));
+  return [];
 }
 
 function savePersistedProducts(products: Product[]) {
@@ -375,7 +375,7 @@ export async function deleteProductFromDatabase(idOrSlug: string, additionalIden
       for (const val of allIdentifiers) {
         orClauses.push({ slug: val });
         orClauses.push({ slug: val.toLowerCase() });
-        orClauses.push({ slug: { $regex: new RegExp(`^${escapeRegex(val)}$`, 'i') } });
+        orClauses.push({ slug: { $regex: new RegExp('^' + escapeRegex(val) + '$', 'i') } });
         orClauses.push({ id: val });
         orClauses.push({ id: val.toLowerCase() });
         if (mongoose.Types.ObjectId.isValid(val)) {
@@ -384,7 +384,20 @@ export async function deleteProductFromDatabase(idOrSlug: string, additionalIden
       }
 
       if (orClauses.length > 0) {
+        // 1. Hard delete from Product collection
         await ProductModel.deleteMany({ $or: orClauses });
+        // 2. Also mark isDeleted: true
+        await ProductModel.updateMany({ $or: orClauses }, { $set: { isDeleted: true } }).catch(() => {});
+      }
+
+      // 3. Persist every identifier into DeletedProduct collection in MongoDB Atlas
+      for (const val of allIdentifiers) {
+        const clean = val.toLowerCase().trim();
+        await DeletedProductModel.findOneAndUpdate(
+          { identifier: clean },
+          { identifier: clean, deletedAt: new Date() },
+          { upsert: true }
+        ).catch(() => {});
       }
     }
   } catch (err) {
@@ -426,12 +439,25 @@ async function initDbSync() {
     const conn = await connectToDatabase();
     if (!conn) return;
 
-    // 1. Sync products with MongoDB Atlas (load live database products or seed initial)
+    // 1. Load all deleted product identifiers from MongoDB Atlas into memory
+    try {
+      const dbDeleted = await DeletedProductModel.find({}).lean();
+      if (dbDeleted && dbDeleted.length > 0) {
+        const currentSet = new Set(loadDeletedProductIdentifiers());
+        dbDeleted.forEach((d: any) => {
+          if (d.identifier) currentSet.add(String(d.identifier).toLowerCase().trim());
+        });
+        saveDeletedProductIdentifiers(Array.from(currentSet));
+      }
+    } catch (delErr) {
+      console.warn('MongoDB DeletedProductModel sync notice:', delErr);
+    }
+
     const deletedProductSet = new Set(loadDeletedProductIdentifiers());
-    const dbProducts = await ProductModel.find({}).sort({ createdAt: -1 }).lean();
+    const dbProducts = await ProductModel.find({ isDeleted: { $ne: true } }).sort({ createdAt: -1 }).lean();
     if (dbProducts && dbProducts.length > 0) {
       // Clean up any lingering deleted docs from DB
-            const toDeleteFromDb = dbProducts.filter((doc: any) => isProductDeleted(doc, deletedProductSet));
+      const toDeleteFromDb = dbProducts.filter((doc: any) => isProductDeleted(doc, deletedProductSet));
       if (toDeleteFromDb.length > 0) {
         for (const doc of toDeleteFromDb) {
           const orList: any[] = [{ slug: doc.slug }, { id: doc.id }];
@@ -448,13 +474,10 @@ async function initDbSync() {
         });
       store.products = formattedProducts;
       savePersistedProducts(formattedProducts);
-    } else if (store.products.length > 0) {
-      for (const p of store.products) {
-        if (!isProductDeleted(p, deletedProductSet)) {
-          const { _id, ...cleanProduct } = p as any;
-          await ProductModel.findOneAndUpdate({ slug: p.slug }, cleanProduct, { upsert: true });
-        }
-      }
+    } else {
+      // MongoDB has 0 active products - keep store empty, do NOT re-seed!
+      store.products = [];
+      savePersistedProducts([]);
     }
 
     // 2. Load orders from MongoDB if available
@@ -718,16 +741,13 @@ export async function fetchProductBySlug(slug: string): Promise<Product | null> 
   const clean = slug ? decodeURIComponent(slug).trim().toLowerCase() : '';
   if (!clean || isProductDeleted(clean)) return null;
 
-  // 1. Check in-memory store
-  const inMem = store.products.find(
-    (p) => !isProductDeleted(p) && (p.slug === slug || p.slug.toLowerCase() === clean || p.id === slug)
-  );
-
-  // 2. Query MongoDB Atlas directly for live real-time data
+  let dbConnected = false;
   try {
     const conn = await connectToDatabase();
     if (conn) {
+      dbConnected = true;
       const doc = await ProductModel.findOne({
+        isDeleted: { $ne: true },
         $or: [
           { slug },
           { slug: clean },
@@ -743,32 +763,45 @@ export async function fetchProductBySlug(slug: string): Promise<Product | null> 
         }
         const { _id, __v, ...rest } = doc as any;
         const product = { ...rest, id: rest.id || String(_id) } as Product;
-        // Keep in-memory store synchronized
-        const idx = store.products.findIndex((p) => p.slug === product.slug);
-        if (idx >= 0) {
-          store.products[idx] = product;
-        } else {
-          store.products.unshift(product);
-        }
-        savePersistedProducts(store.products);
         return product;
       }
+
+      // MongoDB connected and document does NOT exist - return null!
+      return null;
     }
   } catch (err) {
     console.warn('MongoDB fetchProductBySlug error:', err);
   }
 
-  return inMem || null;
+  // Only fallback to in-memory store if database could not be reached
+  if (!dbConnected) {
+    return getProductBySlug(clean);
+  }
+  return null;
 }
 
 export async function fetchLiveProducts(): Promise<Product[]> {
   const deletedSet = new Set(loadDeletedProductIdentifiers());
+  let dbConnected = false;
   try {
     const conn = await connectToDatabase();
     if (conn) {
-      const dbDocs = await ProductModel.find({}).sort({ createdAt: -1 }).lean();
-      if (dbDocs && dbDocs.length > 0) {
-        // Clean up any lingering deleted docs from DB
+      dbConnected = true;
+
+      // Sync live deleted identifiers from MongoDB Atlas
+      try {
+        const dbDeleted = await DeletedProductModel.find({}).lean();
+        if (dbDeleted && dbDeleted.length > 0) {
+          dbDeleted.forEach((d: any) => {
+            if (d.identifier) deletedSet.add(String(d.identifier).toLowerCase().trim());
+          });
+        }
+      } catch (delErr) {
+        console.warn('MongoDB DeletedProductModel sync notice:', delErr);
+      }
+
+      const dbDocs = await ProductModel.find({ isDeleted: { $ne: true } }).sort({ createdAt: -1 }).lean();
+      if (dbDocs) {
         const lingering = dbDocs.filter((doc: any) => isProductDeleted(doc, deletedSet));
         if (lingering.length > 0) {
           const ids = lingering.flatMap((d: any) => [d.slug, d.id, String(d._id)].filter(Boolean));
@@ -791,7 +824,11 @@ export async function fetchLiveProducts(): Promise<Product[]> {
   } catch (err) {
     console.warn('MongoDB fetchLiveProducts error:', err);
   }
-  return store.products.filter((p) => !isProductDeleted(p, deletedSet));
+
+  if (!dbConnected) {
+    return store.products.filter((p) => !isProductDeleted(p, deletedSet));
+  }
+  return [];
 }
 
 export function createProduct(productData: Omit<Product, 'id' | 'createdAt'>): Product {
