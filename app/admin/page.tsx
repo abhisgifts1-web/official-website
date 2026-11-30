@@ -62,8 +62,8 @@ export default function AdminDashboardPage() {
       try {
         setLoading(true);
         const [prodsRes, statsRes] = await Promise.all([
-          fetch('/api/products'),
-          fetch('/api/admin/stats'),
+          fetch(`/api/products?t=${Date.now()}`, { cache: 'no-store' }),
+          fetch(`/api/admin/stats?t=${Date.now()}`, { cache: 'no-store' }),
         ]);
 
         if (prodsRes.ok) {
@@ -98,8 +98,8 @@ export default function AdminDashboardPage() {
     }
   });
 
-  const ledCount = products.filter((p) => p.hasLedBacklight).length || 12;
-  const totalArtworkCount = products.length > 0 ? products.length : (stats?.totalProducts || 38);
+  const ledCount = products.filter((p) => p.hasLedBacklight).length;
+  const totalArtworkCount = products.length > 0 ? products.length : (stats?.totalProducts ?? 0);
 
   return (
     <AdminLayout>
@@ -319,17 +319,21 @@ export default function AdminDashboardPage() {
 
           <div className="bg-white p-5 rounded-2xl border border-stone-200 shadow-xs flex items-center justify-between">
             <div>
-              <p className="text-[11px] font-bold uppercase tracking-wider text-stone-500">Shipping Policy</p>
-              <p className="font-serif text-2xl font-extrabold text-emerald-700 mt-1">
-                Pan-India Transit
+              <p className="text-[11px] font-bold uppercase tracking-wider text-stone-500">Low Stock Alert</p>
+              <p className="font-serif text-2xl font-extrabold text-amber-700 mt-1">
+                {stats?.lowStockCount ?? 0}
               </p>
               <p className="text-[11px] text-stone-500 mt-0.5">
-                Multi-layer protective boxing
+                Variants under threshold
               </p>
             </div>
-            <div className="p-3 bg-stone-100 text-stone-700 rounded-xl border border-stone-200">
-              <ShieldCheck className="w-5 h-5 text-emerald-600" />
-            </div>
+            <Link
+              href="/admin/products"
+              className="p-3 bg-amber-50 hover:bg-amber-100 text-amber-800 rounded-xl border border-amber-200 transition-colors"
+              title="Inspect Product Catalog & Stock"
+            >
+              <Package className="w-5 h-5" />
+            </Link>
           </div>
         </div>
 

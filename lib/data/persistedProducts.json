@@ -1,5 +1,794 @@
 [
   {
+    "slug": "tirupati-balaji-divine-led-backlit-acrylic-wall-art",
+    "artStyle": "LED Backlit Acrylic",
+    "baseMrp": 2999,
+    "basePrice": 1499,
+    "categoryName": "God Photo Frames",
+    "categorySlug": "god-photo-frames",
+    "couponCode": "WELCOME10",
+    "createdAt": "2026-11-30T14:29:04.163Z",
+    "deity": "Lord Venkateswara",
+    "description": "Immerse your home in the sacred vibrations of Tirumala with our flagship Tirupati Balaji wall art. Rendered with museum-grade UV-curable inks on premium acrylic, the divine silhouette features Lord Venkateswara adorned with Shanku, Chakra, and the sacred Tilak/Namam. The hidden back-glow LED creates a heavenly golden halo around the deity, turning any living room or pooja mandir into a sanctum of serenity.",
+    "discountPercentage": 50,
+    "enableFrameOptions": true,
+    "hasLedBacklight": true,
+    "id": "6ae89187382113ccb9a541d3",
+    "images": [
+      "/images/mockups/tirupati-balaji-divine-led-backlit-acrylic-wall-art/primary-square.jpg",
+      "/images/mockups/tirupati-balaji-divine-led-backlit-acrylic-wall-art/mockup-living-room.jpg",
+      "/images/mockups/tirupati-balaji-divine-led-backlit-acrylic-wall-art/mockup-foyer.jpg",
+      "/images/mockups/tirupati-balaji-divine-led-backlit-acrylic-wall-art/mockup-interior.jpg",
+      "/images/mockups/tirupati-balaji-divine-led-backlit-acrylic-wall-art/mockup-detail.jpg",
+      "/images/mockups/tirupati-balaji-divine-led-backlit-acrylic-wall-art/mockup-artistic.jpg"
+    ],
+    "isBestseller": true,
+    "isFeatured": true,
+    "isNewArrival": false,
+    "materialAndCare": [
+      "Clean gently with dry microfiber cloth",
+      "Keep away from abrasive chemical cleaners"
+    ],
+    "models": [],
+    "orientation": "vertical",
+    "orientationVariants": {
+      "portrait": [
+        {
+          "id": "var-pt-1",
+          "size": "12 x 18 inches",
+          "dimensionsCm": "30 x 45 cm",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 2499,
+          "mrp": 4999,
+          "sku": "AG-TIRUPA-1",
+          "inStock": true,
+          "stockCount": 45,
+          "_id": "6aff29956c36f2bb2c8c5f98"
+        },
+        {
+          "id": "var-pt-2",
+          "size": "18 x 24 inches",
+          "dimensionsCm": "45 x 60 cm",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 3499,
+          "mrp": 6999,
+          "sku": "AG-TIRUPA-2",
+          "inStock": true,
+          "stockCount": 50,
+          "_id": "6aff29956c36f2bb2c8c5f99"
+        },
+        {
+          "id": "var-pt-3",
+          "size": "24 x 36 inches",
+          "dimensionsCm": "60 x 90 cm",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 5499,
+          "mrp": 9999,
+          "sku": "AG-TIRUPA-3",
+          "inStock": true,
+          "stockCount": 30,
+          "_id": "6aff29956c36f2bb2c8c5f9a"
+        },
+        {
+          "id": "var-pt-4",
+          "size": "30 x 48 inches (Grand Wall Size)",
+          "dimensionsCm": "75 x 120 cm",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 7999,
+          "mrp": 14999,
+          "sku": "AG-TIRUPA-4",
+          "inStock": true,
+          "stockCount": 15,
+          "_id": "6aff29956c36f2bb2c8c5f9b"
+        }
+      ],
+      "landscape": [
+        {
+          "id": "var-pt-1",
+          "size": "12 x 18 inches",
+          "dimensionsCm": "30 x 45 cm",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 2499,
+          "mrp": 4999,
+          "sku": "AG-TIRUPA-1",
+          "inStock": true,
+          "stockCount": 45,
+          "_id": "6aff29956c36f2bb2c8c5f94"
+        },
+        {
+          "id": "var-pt-2",
+          "size": "18 x 24 inches",
+          "dimensionsCm": "45 x 60 cm",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 3499,
+          "mrp": 6999,
+          "sku": "AG-TIRUPA-2",
+          "inStock": true,
+          "stockCount": 50,
+          "_id": "6aff29956c36f2bb2c8c5f95"
+        },
+        {
+          "id": "var-pt-3",
+          "size": "24 x 36 inches",
+          "dimensionsCm": "60 x 90 cm",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 5499,
+          "mrp": 9999,
+          "sku": "AG-TIRUPA-3",
+          "inStock": true,
+          "stockCount": 30,
+          "_id": "6aff29956c36f2bb2c8c5f96"
+        },
+        {
+          "id": "var-pt-4",
+          "size": "30 x 48 inches (Grand Wall Size)",
+          "dimensionsCm": "75 x 120 cm",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 7999,
+          "mrp": 14999,
+          "sku": "AG-TIRUPA-4",
+          "inStock": true,
+          "stockCount": 15,
+          "_id": "6aff29956c36f2bb2c8c5f97"
+        }
+      ],
+      "square": [
+        {
+          "id": "var-pt-1",
+          "size": "12 x 18 inches",
+          "dimensionsCm": "30 x 45 cm",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 2499,
+          "mrp": 4999,
+          "sku": "AG-TIRUPA-1",
+          "inStock": true,
+          "stockCount": 45,
+          "_id": "6aff29956c36f2bb2c8c5f90"
+        },
+        {
+          "id": "var-pt-2",
+          "size": "18 x 24 inches",
+          "dimensionsCm": "45 x 60 cm",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 3499,
+          "mrp": 6999,
+          "sku": "AG-TIRUPA-2",
+          "inStock": true,
+          "stockCount": 50,
+          "_id": "6aff29956c36f2bb2c8c5f91"
+        },
+        {
+          "id": "var-pt-3",
+          "size": "24 x 36 inches",
+          "dimensionsCm": "60 x 90 cm",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 5499,
+          "mrp": 9999,
+          "sku": "AG-TIRUPA-3",
+          "inStock": true,
+          "stockCount": 30,
+          "_id": "6aff29956c36f2bb2c8c5f92"
+        },
+        {
+          "id": "var-pt-4",
+          "size": "30 x 48 inches (Grand Wall Size)",
+          "dimensionsCm": "75 x 120 cm",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 7999,
+          "mrp": 14999,
+          "sku": "AG-TIRUPA-4",
+          "inStock": true,
+          "stockCount": 15,
+          "_id": "6aff29956c36f2bb2c8c5f93"
+        }
+      ]
+    },
+    "rating": 4.9,
+    "reviewCount": 48,
+    "reviews": [],
+    "shippingHighlights": [
+      "Safe multi-layer packaging standard",
+      "Zero transit damage guarantee"
+    ],
+    "shortDescription": "Magnificent Lord Venkateswara Balaji wall art with dual-layer acrylic and golden warm backlit LED aura.",
+    "specifications": [
+      {
+        "label": "Art Material",
+        "value": "Premium Acrylic with CNC Beveled Edges",
+        "_id": "6aff29956c36f2bb2c8c5f9c"
+      },
+      {
+        "label": "Lighting Technology",
+        "value": "Epistar Ambient Glow LED Perimeter (12V Safe)",
+        "_id": "6aff29956c36f2bb2c8c5f9d"
+      }
+    ],
+    "subtitle": "Sacred Sanctum 3D Gold Relief with Multi-Layer LED Halo Illumination",
+    "tags": [
+      "Balaji",
+      "Venkateswara",
+      "Tirupati",
+      "God Photo Frame",
+      "Devotional Art",
+      "3D LED"
+    ],
+    "title": "Tirupati Balaji 3D LED Divine Wall Art",
+    "updatedAt": "2026-11-30T14:29:04.163Z",
+    "variants": [
+      {
+        "id": "var-pt-1",
+        "size": "12 x 18 inches",
+        "dimensionsCm": "30 x 45 cm",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "LED Backlit (12V Adapter)",
+        "price": 2499,
+        "mrp": 4999,
+        "sku": "AG-TIRUPA-1",
+        "inStock": true,
+        "stockCount": 45,
+        "_id": "6aff29956c36f2bb2c8c5f8c"
+      },
+      {
+        "id": "var-pt-2",
+        "size": "18 x 24 inches",
+        "dimensionsCm": "45 x 60 cm",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "LED Backlit (12V Adapter)",
+        "price": 3499,
+        "mrp": 6999,
+        "sku": "AG-TIRUPA-2",
+        "inStock": true,
+        "stockCount": 50,
+        "_id": "6aff29956c36f2bb2c8c5f8d"
+      },
+      {
+        "id": "var-pt-3",
+        "size": "24 x 36 inches",
+        "dimensionsCm": "60 x 90 cm",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "LED Backlit (12V Adapter)",
+        "price": 5499,
+        "mrp": 9999,
+        "sku": "AG-TIRUPA-3",
+        "inStock": true,
+        "stockCount": 30,
+        "_id": "6aff29956c36f2bb2c8c5f8e"
+      },
+      {
+        "id": "var-pt-4",
+        "size": "30 x 48 inches (Grand Wall Size)",
+        "dimensionsCm": "75 x 120 cm",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "LED Backlit (12V Adapter)",
+        "price": 7999,
+        "mrp": 14999,
+        "sku": "AG-TIRUPA-4",
+        "inStock": true,
+        "stockCount": 15,
+        "_id": "6aff29956c36f2bb2c8c5f8f"
+      }
+    ]
+  },
+  {
+    "slug": "personalized-family-heirloom-gold-script-acrylic-frame",
+    "artStyle": "Custom Photo Frames",
+    "baseMrp": 1799,
+    "basePrice": 899,
+    "categoryName": "Family & Baby Frames",
+    "categorySlug": "family-baby-frames",
+    "createdAt": "2026-11-30T14:29:04.122Z",
+    "description": "Celebrate family heritage with our mastercrafted heirloom acrylic frame. Personalize with your family name or wedding vow in shining 24K gold foil script across the bottom of the crystal acrylic.",
+    "discountPercentage": 50,
+    "enableFrameOptions": true,
+    "hasLedBacklight": false,
+    "id": "6ae89187382113ccb9a5423a",
+    "images": [
+      "/images/mockups/personalized-family-heirloom-gold-script-acrylic-frame/primary-square.jpg",
+      "/images/mockups/personalized-family-heirloom-gold-script-acrylic-frame/mockup-living-room.jpg",
+      "/images/mockups/personalized-family-heirloom-gold-script-acrylic-frame/mockup-foyer.jpg",
+      "/images/mockups/personalized-family-heirloom-gold-script-acrylic-frame/mockup-interior.jpg",
+      "/images/mockups/personalized-family-heirloom-gold-script-acrylic-frame/mockup-detail.jpg",
+      "/images/mockups/personalized-family-heirloom-gold-script-acrylic-frame/mockup-artistic.jpg"
+    ],
+    "isBestseller": true,
+    "isFeatured": true,
+    "isNewArrival": false,
+    "materialAndCare": [
+      "Protected from UV and ambient humidity",
+      "Never fades or yellows"
+    ],
+    "models": [],
+    "orientation": "horizontal",
+    "orientationVariants": {
+      "landscape": [],
+      "portrait": [],
+      "round": [],
+      "square": []
+    },
+    "rating": 4.9,
+    "reviewCount": 48,
+    "reviews": [],
+    "shippingHighlights": [
+      "Dispatched in 48h after digital WhatsApp proof approval"
+    ],
+    "shortDescription": "Cherished family heirlooms printed with high-gloss depth and custom 24K gold foil surname inscriptions.",
+    "specifications": [
+      {
+        "label": "Personalization",
+        "value": "Custom Gold Foil Name & Established Year Script",
+        "_id": "6ae89187382113ccb9a5423e"
+      },
+      {
+        "label": "Clarity Rating",
+        "value": "99.2% Museum Optical Transparency",
+        "_id": "6ae89187382113ccb9a5423f"
+      },
+      {
+        "label": "Mounting Style",
+        "value": "Brushed gold standoff corner studs included",
+        "_id": "6ae89187382113ccb9a54240"
+      }
+    ],
+    "subtitle": "Custom Surname, Established Year & Multi-Photo Collage on 5MM Acrylic",
+    "tags": [
+      "Family Photo Frame",
+      "Baby Frame",
+      "Gold Script",
+      "Heirloom",
+      "Wall Decor"
+    ],
+    "title": "Personalized Family Heirloom Acrylic Wall Frame with Gold Foil Script",
+    "updatedAt": "2026-11-30T14:29:04.122Z",
+    "variants": [
+      {
+        "id": "var-fh1",
+        "size": "20 x 14 inches",
+        "dimensionsCm": "50 x 35 cm",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "No Lighting (Pure Art)",
+        "price": 2299,
+        "mrp": 4599,
+        "sku": "AG-FAM-2014",
+        "inStock": true,
+        "stockCount": 95,
+        "_id": "6ae89187382113ccb9a5423b"
+      },
+      {
+        "id": "var-fh2",
+        "size": "30 x 20 inches",
+        "dimensionsCm": "75 x 50 cm",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "No Lighting (Pure Art)",
+        "price": 3899,
+        "mrp": 7299,
+        "sku": "AG-FAM-3020",
+        "inStock": true,
+        "stockCount": 50,
+        "_id": "6ae89187382113ccb9a5423c"
+      },
+      {
+        "id": "var-fh3",
+        "size": "40 x 26 inches",
+        "dimensionsCm": "100 x 65 cm",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "No Lighting (Pure Art)",
+        "price": 5999,
+        "mrp": 10999,
+        "sku": "AG-FAM-4026",
+        "inStock": true,
+        "stockCount": 30,
+        "_id": "6ae89187382113ccb9a5423d"
+      }
+    ]
+  },
+  {
+    "slug": "custom-couple-wedding-vows-acrylic-keepsake-frame",
+    "artStyle": "Custom Wedding Acrylic",
+    "baseMrp": 1799,
+    "basePrice": 899,
+    "categoryName": "Couple & Wedding Frames",
+    "categorySlug": "couple-wedding-frames",
+    "createdAt": "2026-11-30T14:29:04.071Z",
+    "description": "Turn your sacred marriage ceremonies and romantic milestones into museum-quality heirlooms. We print your high-res photography with Swiss UV inks directly on 4mm cast acrylic with personalized gold script names and wedding dates.",
+    "discountPercentage": 50,
+    "enableFrameOptions": true,
+    "hasLedBacklight": false,
+    "id": "6ae89187382113ccb9a54290",
+    "images": [
+      "/images/mockups/custom-couple-wedding-vows-acrylic-keepsake-frame/primary-square.jpg",
+      "/images/mockups/custom-couple-wedding-vows-acrylic-keepsake-frame/mockup-living-room.jpg",
+      "/images/mockups/custom-couple-wedding-vows-acrylic-keepsake-frame/mockup-foyer.jpg",
+      "/images/mockups/custom-couple-wedding-vows-acrylic-keepsake-frame/mockup-interior.jpg",
+      "/images/mockups/custom-couple-wedding-vows-acrylic-keepsake-frame/mockup-detail.jpg",
+      "/images/mockups/custom-couple-wedding-vows-acrylic-keepsake-frame/mockup-artistic.jpg"
+    ],
+    "isBestseller": true,
+    "isFeatured": true,
+    "isNewArrival": false,
+    "materialAndCare": [
+      "Microfiber wipe only"
+    ],
+    "models": [],
+    "orientation": "vertical",
+    "orientationVariants": {
+      "landscape": [],
+      "portrait": [],
+      "round": [],
+      "square": []
+    },
+    "rating": 4.9,
+    "reviewCount": 48,
+    "reviews": [],
+    "shippingHighlights": [
+      "Insured 5-layer crate packaging"
+    ],
+    "shortDescription": "Immortalize your most cherished vows and bridal portraits on diamond-polished acrylic.",
+    "specifications": [
+      {
+        "label": "Customization",
+        "value": "WhatsApp Proof Approval Before Print",
+        "_id": "6ae89187382113ccb9a54293"
+      },
+      {
+        "label": "Lighting",
+        "value": "3000K Epistar Warm SMD LED with 12V 2A Adapter",
+        "_id": "6ae89187382113ccb9a54294"
+      }
+    ],
+    "subtitle": "Couple Names, Wedding Date & Vows Rendered in Crystal Optical Depth",
+    "tags": [
+      "Couple Frame",
+      "Wedding Keepsake",
+      "Anniversary Gift",
+      "Wedding Vows",
+      "Acrylic Frame"
+    ],
+    "title": "Customized Wedding Vows & Couple Acrylic Keepsake Frame",
+    "updatedAt": "2026-11-30T14:29:04.204Z",
+    "variants": [
+      {
+        "id": "var-wed1",
+        "size": "12 x 18 inches",
+        "dimensionsCm": "30 x 45 cm",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "Warm LED Backlit (12V Adapter)",
+        "price": 2499,
+        "mrp": 4999,
+        "sku": "AG-WED-1218",
+        "inStock": true,
+        "stockCount": 40,
+        "_id": "6ae89187382113ccb9a54291"
+      },
+      {
+        "id": "var-wed2",
+        "size": "18 x 24 inches",
+        "dimensionsCm": "45 x 60 cm",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "Warm LED Backlit (12V Adapter)",
+        "price": 3699,
+        "mrp": 6999,
+        "sku": "AG-WED-1824",
+        "inStock": true,
+        "stockCount": 30,
+        "_id": "6ae89187382113ccb9a54292"
+      }
+    ]
+  },
+  {
+    "slug": "luxury-beveled-floating-border-acrylic-masterpiece-frame",
+    "artStyle": "Museum Gallery Framing",
+    "baseMrp": 1999,
+    "basePrice": 999,
+    "categoryName": "Personalized Gifts",
+    "categorySlug": "personalized-gifts",
+    "createdAt": "2026-11-30T14:29:03.976Z",
+    "description": "Elevate your interiors with our flagship premium framing profile. Featuring optical-grade 4mm cast acrylic with diamond-cut 45-degree chamfered edges, an integrated floating wall-offset suspension system, and subtle gold-embossed accent liners that transform any photograph or artwork into a gallery centerpiece.",
+    "discountPercentage": 50,
+    "enableFrameOptions": true,
+    "hasLedBacklight": false,
+    "id": "6ae89187382113ccb9a542b3",
+    "images": [
+      "/images/mockups/luxury-beveled-floating-border-acrylic-masterpiece-frame/primary-square.jpg",
+      "/images/mockups/luxury-beveled-floating-border-acrylic-masterpiece-frame/mockup-living-room.jpg",
+      "/images/mockups/luxury-beveled-floating-border-acrylic-masterpiece-frame/mockup-foyer.jpg",
+      "/images/mockups/luxury-beveled-floating-border-acrylic-masterpiece-frame/mockup-interior.jpg",
+      "/images/mockups/luxury-beveled-floating-border-acrylic-masterpiece-frame/mockup-detail.jpg",
+      "/images/mockups/luxury-beveled-floating-border-acrylic-masterpiece-frame/mockup-artistic.jpg"
+    ],
+    "isBestseller": true,
+    "isFeatured": true,
+    "isNewArrival": false,
+    "materialAndCare": [
+      "Microfiber wipe only."
+    ],
+    "models": [],
+    "orientation": "vertical",
+    "orientationVariants": {
+      "landscape": [],
+      "portrait": [],
+      "round": [],
+      "square": []
+    },
+    "rating": 4.9,
+    "reviewCount": 48,
+    "reviews": [],
+    "shippingHighlights": [
+      "Transit Safe Guarantee"
+    ],
+    "shortDescription": "Museum-standard frameless floating acrylic design engineered for prestige family & sacred photography.",
+    "specifications": [
+      {
+        "label": "Finish",
+        "value": "Diamond Chamfered Cast Acrylic with Gold Perimeter Inlay",
+        "_id": "6ae89187382113ccb9a542b6"
+      },
+      {
+        "label": "Mounting",
+        "value": "Engineered Floating Standoff System",
+        "_id": "6ae89187382113ccb9a542b7"
+      }
+    ],
+    "subtitle": "Bespoke Milestone Dedication & Laser-Faceted Floating Bevels in Luxury Box",
+    "tags": [
+      "Personalized Gifts",
+      "Milestone Keepsake",
+      "Gift Plaque",
+      "Luxury Acrylic",
+      "Custom Gift"
+    ],
+    "title": "Personalized Luxury Milestone Keepsake & Acrylic Gift Plaque",
+    "updatedAt": "2026-11-30T14:29:04.186Z",
+    "variants": [
+      {
+        "id": "var-prem-frame1",
+        "size": "14 x 20 inches",
+        "dimensionsCm": "35 x 50 cm",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "No Lighting (Pure Art)",
+        "price": 2699,
+        "mrp": 5299,
+        "sku": "AG-PREM-1420",
+        "inStock": true,
+        "stockCount": 30,
+        "_id": "6ae89187382113ccb9a542b4"
+      },
+      {
+        "id": "var-prem-frame2",
+        "size": "20 x 28 inches",
+        "dimensionsCm": "50 x 70 cm",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "No Lighting (Pure Art)",
+        "price": 3999,
+        "mrp": 7699,
+        "sku": "AG-PREM-2028",
+        "inStock": true,
+        "stockCount": 22,
+        "_id": "6ae89187382113ccb9a542b5"
+      }
+    ]
+  },
+  {
+    "slug": "motorized-360-rotating-led-cylinder-photo-lamp",
+    "artStyle": "Motorized Illuminated Lamp",
+    "baseMrp": 4999,
+    "basePrice": 2499,
+    "categoryName": "360° Rotating Lamps",
+    "categorySlug": "360-rotating-photo-lamps",
+    "categorySlugs": [
+      "360-rotating-photo-lamps"
+    ],
+    "createdAt": "2026-11-30T14:29:03.053Z",
+    "description": "Watch your treasured memories gently revolve in warm golden light. Our signature motorized 360-degree rotating photo lamp features a continuous whisper-silent micro-gear motor that smoothly rotates a 4-to-5 photograph cylindrical acrylic collage. Emitting a soothing 3000K ambient glow with low-voltage 12V BIS certified power, it serves as an enchanting bedside lamp and a captivating conversation piece for any home.",
+    "discountPercentage": 50,
+    "enableFrameOptions": true,
+    "hasLedBacklight": true,
+    "id": "6ae89187382113ccb9a542ca",
+    "images": [
+      "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/primary-square.jpg",
+      "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-living-room.jpg",
+      "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-foyer.jpg",
+      "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-interior.jpg",
+      "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-detail.jpg",
+      "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-artistic.jpg"
+    ],
+    "isBestseller": true,
+    "isFeatured": true,
+    "isNewArrival": false,
+    "materialAndCare": [
+      "Clean gently with dry microfiber cloth",
+      "Keep away from abrasive chemical cleaners"
+    ],
+    "models": [
+      {
+        "id": "M-2",
+        "name": "M-2",
+        "image": "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-interior.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-interior.jpg"
+        ],
+        "_id": "6b09376b8a776122c05a9b80"
+      },
+      {
+        "id": "M-3",
+        "name": "M-3",
+        "image": "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-detail.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-detail.jpg"
+        ],
+        "_id": "6b09376b8a776122c05a9b81"
+      },
+      {
+        "id": "M-4",
+        "name": "M-4",
+        "image": "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-artistic.jpg",
+        "isPopular": false,
+        "mockups": [
+          "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-artistic.jpg"
+        ],
+        "_id": "6b09376b8a776122c05a9b82"
+      }
+    ],
+    "orientation": "vertical",
+    "orientationVariants": {
+      "portrait": [
+        {
+          "id": "var-rot-1",
+          "size": "4 x 4 inches Cylinder",
+          "dimensionsCm": "0.1 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 2499,
+          "mrp": 4999,
+          "sku": "AG-MOTORI-1",
+          "inStock": true,
+          "stockCount": 35,
+          "_id": "6b0937ab99a159bb28e10838"
+        },
+        {
+          "id": "var-rot-2",
+          "size": "4 x 6  inches Grand Cylinder",
+          "dimensionsCm": "0.2 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 3299,
+          "mrp": 6299,
+          "sku": "AG-MOTORI-2",
+          "inStock": true,
+          "stockCount": 40,
+          "_id": "6b0937ab99a159bb28e10839"
+        }
+      ],
+      "landscape": [
+        {
+          "id": "var-rot-1",
+          "size": "4 x 4 inches Cylinder",
+          "dimensionsCm": "0.1 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 2499,
+          "mrp": 4999,
+          "sku": "AG-MOTORI-1",
+          "inStock": true,
+          "stockCount": 35,
+          "_id": "6b0937ab99a159bb28e10836"
+        },
+        {
+          "id": "var-rot-2",
+          "size": "4 x 6  inches Grand Cylinder",
+          "dimensionsCm": "0.2 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 3299,
+          "mrp": 6299,
+          "sku": "AG-MOTORI-2",
+          "inStock": true,
+          "stockCount": 40,
+          "_id": "6b0937ab99a159bb28e10837"
+        }
+      ],
+      "square": [
+        {
+          "id": "var-rot-1",
+          "size": "4 x 4 inches Cylinder",
+          "dimensionsCm": "0.1 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 2499,
+          "mrp": 4999,
+          "sku": "AG-MOTORI-1",
+          "inStock": true,
+          "stockCount": 35,
+          "_id": "6b0937ab99a159bb28e10834"
+        },
+        {
+          "id": "var-rot-2",
+          "size": "4 x 6  inches Grand Cylinder",
+          "dimensionsCm": "0.2 sq.ft",
+          "finish": "Acrylic Ultra-Gloss",
+          "lighting": "LED Backlit (12V Adapter)",
+          "price": 3299,
+          "mrp": 6299,
+          "sku": "AG-MOTORI-2",
+          "inStock": true,
+          "stockCount": 40,
+          "_id": "6b0937ab99a159bb28e10835"
+        }
+      ]
+    },
+    "rating": 4.9,
+    "reviewCount": 48,
+    "reviews": [],
+    "shape": "portrait",
+    "shippingHighlights": [
+      "Safe multi-layer packaging standard",
+      "Zero transit damage guarantee"
+    ],
+    "shortDescription": "Motorized 360-degree cylindrical lamps glowing warmly with multiple cherished photographs.",
+    "specifications": [
+      {
+        "label": "Art Material",
+        "value": "Premium Acrylic with CNC Beveled Edges",
+        "_id": "6b0937ab99a159bb28e1082f"
+      },
+      {
+        "label": "Lighting Technology",
+        "value": "Epistar Ambient Glow LED Perimeter (12V Safe)",
+        "_id": "6b0937ab99a159bb28e10830"
+      }
+    ],
+    "subtitle": "Handcrafted Museum Grade Cast Acrylic",
+    "tags": [
+      "Rotating Photo Lamp",
+      "360 Rotating",
+      "Cylinder Lamp",
+      "LED Memory Lamp"
+    ],
+    "title": "Motorized 360° Rotating Cylindrical LED Photo Lamp",
+    "updatedAt": "2026-11-30T14:29:04.021Z",
+    "variants": [
+      {
+        "id": "var-rot-1",
+        "size": "4 x 4 inches Cylinder",
+        "dimensionsCm": "0.1 sq.ft",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "LED Backlit (12V Adapter)",
+        "price": 2499,
+        "mrp": 4999,
+        "sku": "AG-MOTORI-1",
+        "inStock": true,
+        "stockCount": 35,
+        "_id": "6b0937ab99a159bb28e1082d"
+      },
+      {
+        "id": "var-rot-2",
+        "size": "4 x 6  inches Grand Cylinder",
+        "dimensionsCm": "0.2 sq.ft",
+        "finish": "Acrylic Ultra-Gloss",
+        "lighting": "LED Backlit (12V Adapter)",
+        "price": 3299,
+        "mrp": 6299,
+        "sku": "AG-MOTORI-2",
+        "inStock": true,
+        "stockCount": 40,
+        "_id": "6b0937ab99a159bb28e1082e"
+      }
+    ]
+  },
+  {
     "slug": "enchanted-liquid-gold-glitter-acrylic-photo-frame",
     "artStyle": "Glitter Shimmer Acrylic",
     "baseMrp": 2499,
@@ -9,7 +798,7 @@
     "categorySlugs": [
       "glitter-photo-frames"
     ],
-    "createdAt": "2026-11-30T14:17:58.737Z",
+    "createdAt": "2026-11-30T14:29:02.240Z",
     "description": "Make your favourite memories shine with Premium Glitter Photo Frames from Abhi’s Gifts.\n\nOur Glitter Frames are specially crafted using high-quality photo paper, a separate glitter sheet lamination and a sturdy MDF backing for a beautiful and attractive finish.\n\nProduct Features:\n• High-Quality Photo Paper Printing\n• Separate Glitter Sheet Lamination\n• Attractive Colourful Glitter Effect\n• Strong MDF Back Support\n• Premium Moulding Frame Finish\n• Multiple Sizes Available\n• Carefully Prepared for Safe Delivery\n\nManufacturing Process:\n1. Customer photos are printed on photo paper.\n2. A separate glitter sheet is laminated over the printed photo.\n3. The laminated photo is pasted onto an MDF backing sheet.\n4. The finished product is fitted into an available frame moulding.\n\nSpecial Combo Offer:\n2 Glitter Frames – ₹999\n\nPerfect for:\n• Birthday Gifts\n• Anniversary Gifts\n• Wedding Memories\n• Couple Photos\n• Family Photos\n• Home Decoration\n\nMoulding Note: Frames are finished using the moulding designs currently available at Abhi’s Gifts.\n\nAbhi’s Gifts – Frame Your Memories.",
     "discountPercentage": 48,
     "enableFrameOptions": true,
@@ -531,7 +1320,7 @@
       "Couple Photos"
     ],
     "title": "Premium Glitter Photo Frames",
-    "updatedAt": "2026-11-30T14:17:58.737Z",
+    "updatedAt": "2026-11-30T14:29:02.201Z",
     "variants": [
       {
         "id": "var-glit-1",
@@ -584,795 +1373,6 @@
         "inStock": true,
         "stockCount": 25,
         "_id": "6b0a9d8f437e334ed0b54683"
-      }
-    ]
-  },
-  {
-    "slug": "motorized-360-rotating-led-cylinder-photo-lamp",
-    "artStyle": "Motorized Illuminated Lamp",
-    "baseMrp": 4999,
-    "basePrice": 2499,
-    "categoryName": "360° Rotating Lamps",
-    "categorySlug": "360-rotating-photo-lamps",
-    "categorySlugs": [
-      "360-rotating-photo-lamps"
-    ],
-    "createdAt": "2026-11-30T14:17:58.694Z",
-    "description": "Watch your treasured memories gently revolve in warm golden light. Our signature motorized 360-degree rotating photo lamp features a continuous whisper-silent micro-gear motor that smoothly rotates a 4-to-5 photograph cylindrical acrylic collage. Emitting a soothing 3000K ambient glow with low-voltage 12V BIS certified power, it serves as an enchanting bedside lamp and a captivating conversation piece for any home.",
-    "discountPercentage": 50,
-    "enableFrameOptions": true,
-    "hasLedBacklight": true,
-    "id": "6ae89187382113ccb9a542ca",
-    "images": [
-      "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/primary-square.jpg",
-      "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-living-room.jpg",
-      "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-foyer.jpg",
-      "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-interior.jpg",
-      "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-detail.jpg",
-      "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-artistic.jpg"
-    ],
-    "isBestseller": true,
-    "isFeatured": true,
-    "isNewArrival": false,
-    "materialAndCare": [
-      "Clean gently with dry microfiber cloth",
-      "Keep away from abrasive chemical cleaners"
-    ],
-    "models": [
-      {
-        "id": "M-2",
-        "name": "M-2",
-        "image": "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-interior.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-interior.jpg"
-        ],
-        "_id": "6b09376b8a776122c05a9b80"
-      },
-      {
-        "id": "M-3",
-        "name": "M-3",
-        "image": "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-detail.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-detail.jpg"
-        ],
-        "_id": "6b09376b8a776122c05a9b81"
-      },
-      {
-        "id": "M-4",
-        "name": "M-4",
-        "image": "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-artistic.jpg",
-        "isPopular": false,
-        "mockups": [
-          "/images/mockups/motorized-360-rotating-led-cylinder-photo-lamp/mockup-artistic.jpg"
-        ],
-        "_id": "6b09376b8a776122c05a9b82"
-      }
-    ],
-    "orientation": "vertical",
-    "orientationVariants": {
-      "portrait": [
-        {
-          "id": "var-rot-1",
-          "size": "4 x 4 inches Cylinder",
-          "dimensionsCm": "0.1 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 2499,
-          "mrp": 4999,
-          "sku": "AG-MOTORI-1",
-          "inStock": true,
-          "stockCount": 35,
-          "_id": "6b0937ab99a159bb28e10838"
-        },
-        {
-          "id": "var-rot-2",
-          "size": "4 x 6  inches Grand Cylinder",
-          "dimensionsCm": "0.2 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 3299,
-          "mrp": 6299,
-          "sku": "AG-MOTORI-2",
-          "inStock": true,
-          "stockCount": 40,
-          "_id": "6b0937ab99a159bb28e10839"
-        }
-      ],
-      "landscape": [
-        {
-          "id": "var-rot-1",
-          "size": "4 x 4 inches Cylinder",
-          "dimensionsCm": "0.1 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 2499,
-          "mrp": 4999,
-          "sku": "AG-MOTORI-1",
-          "inStock": true,
-          "stockCount": 35,
-          "_id": "6b0937ab99a159bb28e10836"
-        },
-        {
-          "id": "var-rot-2",
-          "size": "4 x 6  inches Grand Cylinder",
-          "dimensionsCm": "0.2 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 3299,
-          "mrp": 6299,
-          "sku": "AG-MOTORI-2",
-          "inStock": true,
-          "stockCount": 40,
-          "_id": "6b0937ab99a159bb28e10837"
-        }
-      ],
-      "square": [
-        {
-          "id": "var-rot-1",
-          "size": "4 x 4 inches Cylinder",
-          "dimensionsCm": "0.1 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 2499,
-          "mrp": 4999,
-          "sku": "AG-MOTORI-1",
-          "inStock": true,
-          "stockCount": 35,
-          "_id": "6b0937ab99a159bb28e10834"
-        },
-        {
-          "id": "var-rot-2",
-          "size": "4 x 6  inches Grand Cylinder",
-          "dimensionsCm": "0.2 sq.ft",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 3299,
-          "mrp": 6299,
-          "sku": "AG-MOTORI-2",
-          "inStock": true,
-          "stockCount": 40,
-          "_id": "6b0937ab99a159bb28e10835"
-        }
-      ]
-    },
-    "rating": 4.9,
-    "reviewCount": 48,
-    "reviews": [],
-    "shape": "portrait",
-    "shippingHighlights": [
-      "Safe multi-layer packaging standard",
-      "Zero transit damage guarantee"
-    ],
-    "shortDescription": "Motorized 360-degree cylindrical lamps glowing warmly with multiple cherished photographs.",
-    "specifications": [
-      {
-        "label": "Art Material",
-        "value": "Premium Acrylic with CNC Beveled Edges",
-        "_id": "6b0937ab99a159bb28e1082f"
-      },
-      {
-        "label": "Lighting Technology",
-        "value": "Epistar Ambient Glow LED Perimeter (12V Safe)",
-        "_id": "6b0937ab99a159bb28e10830"
-      }
-    ],
-    "subtitle": "Handcrafted Museum Grade Cast Acrylic",
-    "tags": [
-      "Rotating Photo Lamp",
-      "360 Rotating",
-      "Cylinder Lamp",
-      "LED Memory Lamp"
-    ],
-    "title": "Motorized 360° Rotating Cylindrical LED Photo Lamp",
-    "updatedAt": "2026-11-30T14:17:58.714Z",
-    "variants": [
-      {
-        "id": "var-rot-1",
-        "size": "4 x 4 inches Cylinder",
-        "dimensionsCm": "0.1 sq.ft",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "LED Backlit (12V Adapter)",
-        "price": 2499,
-        "mrp": 4999,
-        "sku": "AG-MOTORI-1",
-        "inStock": true,
-        "stockCount": 35,
-        "_id": "6b0937ab99a159bb28e1082d"
-      },
-      {
-        "id": "var-rot-2",
-        "size": "4 x 6  inches Grand Cylinder",
-        "dimensionsCm": "0.2 sq.ft",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "LED Backlit (12V Adapter)",
-        "price": 3299,
-        "mrp": 6299,
-        "sku": "AG-MOTORI-2",
-        "inStock": true,
-        "stockCount": 40,
-        "_id": "6b0937ab99a159bb28e1082e"
-      }
-    ]
-  },
-  {
-    "slug": "luxury-beveled-floating-border-acrylic-masterpiece-frame",
-    "artStyle": "Museum Gallery Framing",
-    "baseMrp": 1999,
-    "basePrice": 999,
-    "categoryName": "Personalized Gifts",
-    "categorySlug": "personalized-gifts",
-    "createdAt": "2026-11-30T14:17:58.668Z",
-    "description": "Elevate your interiors with our flagship premium framing profile. Featuring optical-grade 4mm cast acrylic with diamond-cut 45-degree chamfered edges, an integrated floating wall-offset suspension system, and subtle gold-embossed accent liners that transform any photograph or artwork into a gallery centerpiece.",
-    "discountPercentage": 50,
-    "enableFrameOptions": true,
-    "hasLedBacklight": false,
-    "id": "6ae89187382113ccb9a542b3",
-    "images": [
-      "/images/mockups/luxury-beveled-floating-border-acrylic-masterpiece-frame/primary-square.jpg",
-      "/images/mockups/luxury-beveled-floating-border-acrylic-masterpiece-frame/mockup-living-room.jpg",
-      "/images/mockups/luxury-beveled-floating-border-acrylic-masterpiece-frame/mockup-foyer.jpg",
-      "/images/mockups/luxury-beveled-floating-border-acrylic-masterpiece-frame/mockup-interior.jpg",
-      "/images/mockups/luxury-beveled-floating-border-acrylic-masterpiece-frame/mockup-detail.jpg",
-      "/images/mockups/luxury-beveled-floating-border-acrylic-masterpiece-frame/mockup-artistic.jpg"
-    ],
-    "isBestseller": true,
-    "isFeatured": true,
-    "isNewArrival": false,
-    "materialAndCare": [
-      "Microfiber wipe only."
-    ],
-    "models": [],
-    "orientation": "vertical",
-    "orientationVariants": {
-      "landscape": [],
-      "portrait": [],
-      "round": [],
-      "square": []
-    },
-    "rating": 4.9,
-    "reviewCount": 48,
-    "reviews": [],
-    "shippingHighlights": [
-      "Transit Safe Guarantee"
-    ],
-    "shortDescription": "Museum-standard frameless floating acrylic design engineered for prestige family & sacred photography.",
-    "specifications": [
-      {
-        "label": "Finish",
-        "value": "Diamond Chamfered Cast Acrylic with Gold Perimeter Inlay",
-        "_id": "6ae89187382113ccb9a542b6"
-      },
-      {
-        "label": "Mounting",
-        "value": "Engineered Floating Standoff System",
-        "_id": "6ae89187382113ccb9a542b7"
-      }
-    ],
-    "subtitle": "Bespoke Milestone Dedication & Laser-Faceted Floating Bevels in Luxury Box",
-    "tags": [
-      "Personalized Gifts",
-      "Milestone Keepsake",
-      "Gift Plaque",
-      "Luxury Acrylic",
-      "Custom Gift"
-    ],
-    "title": "Personalized Luxury Milestone Keepsake & Acrylic Gift Plaque",
-    "updatedAt": "2026-11-30T14:17:58.692Z",
-    "variants": [
-      {
-        "id": "var-prem-frame1",
-        "size": "14 x 20 inches",
-        "dimensionsCm": "35 x 50 cm",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "No Lighting (Pure Art)",
-        "price": 2699,
-        "mrp": 5299,
-        "sku": "AG-PREM-1420",
-        "inStock": true,
-        "stockCount": 30,
-        "_id": "6ae89187382113ccb9a542b4"
-      },
-      {
-        "id": "var-prem-frame2",
-        "size": "20 x 28 inches",
-        "dimensionsCm": "50 x 70 cm",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "No Lighting (Pure Art)",
-        "price": 3999,
-        "mrp": 7699,
-        "sku": "AG-PREM-2028",
-        "inStock": true,
-        "stockCount": 22,
-        "_id": "6ae89187382113ccb9a542b5"
-      }
-    ]
-  },
-  {
-    "slug": "custom-couple-wedding-vows-acrylic-keepsake-frame",
-    "artStyle": "Custom Wedding Acrylic",
-    "baseMrp": 1799,
-    "basePrice": 899,
-    "categoryName": "Couple & Wedding Frames",
-    "categorySlug": "couple-wedding-frames",
-    "createdAt": "2026-11-30T14:17:57.695Z",
-    "description": "Turn your sacred marriage ceremonies and romantic milestones into museum-quality heirlooms. We print your high-res photography with Swiss UV inks directly on 4mm cast acrylic with personalized gold script names and wedding dates.",
-    "discountPercentage": 50,
-    "enableFrameOptions": true,
-    "hasLedBacklight": false,
-    "id": "6ae89187382113ccb9a54290",
-    "images": [
-      "/images/mockups/custom-couple-wedding-vows-acrylic-keepsake-frame/primary-square.jpg",
-      "/images/mockups/custom-couple-wedding-vows-acrylic-keepsake-frame/mockup-living-room.jpg",
-      "/images/mockups/custom-couple-wedding-vows-acrylic-keepsake-frame/mockup-foyer.jpg",
-      "/images/mockups/custom-couple-wedding-vows-acrylic-keepsake-frame/mockup-interior.jpg",
-      "/images/mockups/custom-couple-wedding-vows-acrylic-keepsake-frame/mockup-detail.jpg",
-      "/images/mockups/custom-couple-wedding-vows-acrylic-keepsake-frame/mockup-artistic.jpg"
-    ],
-    "isBestseller": true,
-    "isFeatured": true,
-    "isNewArrival": false,
-    "materialAndCare": [
-      "Microfiber wipe only"
-    ],
-    "models": [],
-    "orientation": "vertical",
-    "orientationVariants": {
-      "landscape": [],
-      "portrait": [],
-      "round": [],
-      "square": []
-    },
-    "rating": 4.9,
-    "reviewCount": 48,
-    "reviews": [],
-    "shippingHighlights": [
-      "Insured 5-layer crate packaging"
-    ],
-    "shortDescription": "Immortalize your most cherished vows and bridal portraits on diamond-polished acrylic.",
-    "specifications": [
-      {
-        "label": "Customization",
-        "value": "WhatsApp Proof Approval Before Print",
-        "_id": "6ae89187382113ccb9a54293"
-      },
-      {
-        "label": "Lighting",
-        "value": "3000K Epistar Warm SMD LED with 12V 2A Adapter",
-        "_id": "6ae89187382113ccb9a54294"
-      }
-    ],
-    "subtitle": "Couple Names, Wedding Date & Vows Rendered in Crystal Optical Depth",
-    "tags": [
-      "Couple Frame",
-      "Wedding Keepsake",
-      "Anniversary Gift",
-      "Wedding Vows",
-      "Acrylic Frame"
-    ],
-    "title": "Customized Wedding Vows & Couple Acrylic Keepsake Frame",
-    "updatedAt": "2026-11-30T14:17:58.706Z",
-    "variants": [
-      {
-        "id": "var-wed1",
-        "size": "12 x 18 inches",
-        "dimensionsCm": "30 x 45 cm",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "Warm LED Backlit (12V Adapter)",
-        "price": 2499,
-        "mrp": 4999,
-        "sku": "AG-WED-1218",
-        "inStock": true,
-        "stockCount": 40,
-        "_id": "6ae89187382113ccb9a54291"
-      },
-      {
-        "id": "var-wed2",
-        "size": "18 x 24 inches",
-        "dimensionsCm": "45 x 60 cm",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "Warm LED Backlit (12V Adapter)",
-        "price": 3699,
-        "mrp": 6999,
-        "sku": "AG-WED-1824",
-        "inStock": true,
-        "stockCount": 30,
-        "_id": "6ae89187382113ccb9a54292"
-      }
-    ]
-  },
-  {
-    "slug": "personalized-family-heirloom-gold-script-acrylic-frame",
-    "artStyle": "Custom Photo Frames",
-    "baseMrp": 1799,
-    "basePrice": 899,
-    "categoryName": "Family & Baby Frames",
-    "categorySlug": "family-baby-frames",
-    "createdAt": "2026-11-30T14:17:57.659Z",
-    "description": "Celebrate family heritage with our mastercrafted heirloom acrylic frame. Personalize with your family name or wedding vow in shining 24K gold foil script across the bottom of the crystal acrylic.",
-    "discountPercentage": 50,
-    "enableFrameOptions": true,
-    "hasLedBacklight": false,
-    "id": "6ae89187382113ccb9a5423a",
-    "images": [
-      "/images/mockups/personalized-family-heirloom-gold-script-acrylic-frame/primary-square.jpg",
-      "/images/mockups/personalized-family-heirloom-gold-script-acrylic-frame/mockup-living-room.jpg",
-      "/images/mockups/personalized-family-heirloom-gold-script-acrylic-frame/mockup-foyer.jpg",
-      "/images/mockups/personalized-family-heirloom-gold-script-acrylic-frame/mockup-interior.jpg",
-      "/images/mockups/personalized-family-heirloom-gold-script-acrylic-frame/mockup-detail.jpg",
-      "/images/mockups/personalized-family-heirloom-gold-script-acrylic-frame/mockup-artistic.jpg"
-    ],
-    "isBestseller": true,
-    "isFeatured": true,
-    "isNewArrival": false,
-    "materialAndCare": [
-      "Protected from UV and ambient humidity",
-      "Never fades or yellows"
-    ],
-    "models": [],
-    "orientation": "horizontal",
-    "orientationVariants": {
-      "landscape": [],
-      "portrait": [],
-      "round": [],
-      "square": []
-    },
-    "rating": 4.9,
-    "reviewCount": 48,
-    "reviews": [],
-    "shippingHighlights": [
-      "Dispatched in 48h after digital WhatsApp proof approval"
-    ],
-    "shortDescription": "Cherished family heirlooms printed with high-gloss depth and custom 24K gold foil surname inscriptions.",
-    "specifications": [
-      {
-        "label": "Personalization",
-        "value": "Custom Gold Foil Name & Established Year Script",
-        "_id": "6ae89187382113ccb9a5423e"
-      },
-      {
-        "label": "Clarity Rating",
-        "value": "99.2% Museum Optical Transparency",
-        "_id": "6ae89187382113ccb9a5423f"
-      },
-      {
-        "label": "Mounting Style",
-        "value": "Brushed gold standoff corner studs included",
-        "_id": "6ae89187382113ccb9a54240"
-      }
-    ],
-    "subtitle": "Custom Surname, Established Year & Multi-Photo Collage on 5MM Acrylic",
-    "tags": [
-      "Family Photo Frame",
-      "Baby Frame",
-      "Gold Script",
-      "Heirloom",
-      "Wall Decor"
-    ],
-    "title": "Personalized Family Heirloom Acrylic Wall Frame with Gold Foil Script",
-    "updatedAt": "2026-11-30T14:17:58.711Z",
-    "variants": [
-      {
-        "id": "var-fh1",
-        "size": "20 x 14 inches",
-        "dimensionsCm": "50 x 35 cm",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "No Lighting (Pure Art)",
-        "price": 2299,
-        "mrp": 4599,
-        "sku": "AG-FAM-2014",
-        "inStock": true,
-        "stockCount": 95,
-        "_id": "6ae89187382113ccb9a5423b"
-      },
-      {
-        "id": "var-fh2",
-        "size": "30 x 20 inches",
-        "dimensionsCm": "75 x 50 cm",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "No Lighting (Pure Art)",
-        "price": 3899,
-        "mrp": 7299,
-        "sku": "AG-FAM-3020",
-        "inStock": true,
-        "stockCount": 50,
-        "_id": "6ae89187382113ccb9a5423c"
-      },
-      {
-        "id": "var-fh3",
-        "size": "40 x 26 inches",
-        "dimensionsCm": "100 x 65 cm",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "No Lighting (Pure Art)",
-        "price": 5999,
-        "mrp": 10999,
-        "sku": "AG-FAM-4026",
-        "inStock": true,
-        "stockCount": 30,
-        "_id": "6ae89187382113ccb9a5423d"
-      }
-    ]
-  },
-  {
-    "slug": "tirupati-balaji-divine-led-backlit-acrylic-wall-art",
-    "artStyle": "LED Backlit Acrylic",
-    "baseMrp": 2999,
-    "basePrice": 1499,
-    "categoryName": "God Photo Frames",
-    "categorySlug": "god-photo-frames",
-    "couponCode": "WELCOME10",
-    "createdAt": "2026-11-30T14:17:56.912Z",
-    "deity": "Lord Venkateswara",
-    "description": "Immerse your home in the sacred vibrations of Tirumala with our flagship Tirupati Balaji wall art. Rendered with museum-grade UV-curable inks on premium acrylic, the divine silhouette features Lord Venkateswara adorned with Shanku, Chakra, and the sacred Tilak/Namam. The hidden back-glow LED creates a heavenly golden halo around the deity, turning any living room or pooja mandir into a sanctum of serenity.",
-    "discountPercentage": 50,
-    "enableFrameOptions": true,
-    "hasLedBacklight": true,
-    "id": "6ae89187382113ccb9a541d3",
-    "images": [
-      "/images/mockups/tirupati-balaji-divine-led-backlit-acrylic-wall-art/primary-square.jpg",
-      "/images/mockups/tirupati-balaji-divine-led-backlit-acrylic-wall-art/mockup-living-room.jpg",
-      "/images/mockups/tirupati-balaji-divine-led-backlit-acrylic-wall-art/mockup-foyer.jpg",
-      "/images/mockups/tirupati-balaji-divine-led-backlit-acrylic-wall-art/mockup-interior.jpg",
-      "/images/mockups/tirupati-balaji-divine-led-backlit-acrylic-wall-art/mockup-detail.jpg",
-      "/images/mockups/tirupati-balaji-divine-led-backlit-acrylic-wall-art/mockup-artistic.jpg"
-    ],
-    "isBestseller": true,
-    "isFeatured": true,
-    "isNewArrival": false,
-    "materialAndCare": [
-      "Clean gently with dry microfiber cloth",
-      "Keep away from abrasive chemical cleaners"
-    ],
-    "models": [],
-    "orientation": "vertical",
-    "orientationVariants": {
-      "portrait": [
-        {
-          "id": "var-pt-1",
-          "size": "12 x 18 inches",
-          "dimensionsCm": "30 x 45 cm",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 2499,
-          "mrp": 4999,
-          "sku": "AG-TIRUPA-1",
-          "inStock": true,
-          "stockCount": 45,
-          "_id": "6aff29956c36f2bb2c8c5f98"
-        },
-        {
-          "id": "var-pt-2",
-          "size": "18 x 24 inches",
-          "dimensionsCm": "45 x 60 cm",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 3499,
-          "mrp": 6999,
-          "sku": "AG-TIRUPA-2",
-          "inStock": true,
-          "stockCount": 50,
-          "_id": "6aff29956c36f2bb2c8c5f99"
-        },
-        {
-          "id": "var-pt-3",
-          "size": "24 x 36 inches",
-          "dimensionsCm": "60 x 90 cm",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 5499,
-          "mrp": 9999,
-          "sku": "AG-TIRUPA-3",
-          "inStock": true,
-          "stockCount": 30,
-          "_id": "6aff29956c36f2bb2c8c5f9a"
-        },
-        {
-          "id": "var-pt-4",
-          "size": "30 x 48 inches (Grand Wall Size)",
-          "dimensionsCm": "75 x 120 cm",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 7999,
-          "mrp": 14999,
-          "sku": "AG-TIRUPA-4",
-          "inStock": true,
-          "stockCount": 15,
-          "_id": "6aff29956c36f2bb2c8c5f9b"
-        }
-      ],
-      "landscape": [
-        {
-          "id": "var-pt-1",
-          "size": "12 x 18 inches",
-          "dimensionsCm": "30 x 45 cm",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 2499,
-          "mrp": 4999,
-          "sku": "AG-TIRUPA-1",
-          "inStock": true,
-          "stockCount": 45,
-          "_id": "6aff29956c36f2bb2c8c5f94"
-        },
-        {
-          "id": "var-pt-2",
-          "size": "18 x 24 inches",
-          "dimensionsCm": "45 x 60 cm",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 3499,
-          "mrp": 6999,
-          "sku": "AG-TIRUPA-2",
-          "inStock": true,
-          "stockCount": 50,
-          "_id": "6aff29956c36f2bb2c8c5f95"
-        },
-        {
-          "id": "var-pt-3",
-          "size": "24 x 36 inches",
-          "dimensionsCm": "60 x 90 cm",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 5499,
-          "mrp": 9999,
-          "sku": "AG-TIRUPA-3",
-          "inStock": true,
-          "stockCount": 30,
-          "_id": "6aff29956c36f2bb2c8c5f96"
-        },
-        {
-          "id": "var-pt-4",
-          "size": "30 x 48 inches (Grand Wall Size)",
-          "dimensionsCm": "75 x 120 cm",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 7999,
-          "mrp": 14999,
-          "sku": "AG-TIRUPA-4",
-          "inStock": true,
-          "stockCount": 15,
-          "_id": "6aff29956c36f2bb2c8c5f97"
-        }
-      ],
-      "square": [
-        {
-          "id": "var-pt-1",
-          "size": "12 x 18 inches",
-          "dimensionsCm": "30 x 45 cm",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 2499,
-          "mrp": 4999,
-          "sku": "AG-TIRUPA-1",
-          "inStock": true,
-          "stockCount": 45,
-          "_id": "6aff29956c36f2bb2c8c5f90"
-        },
-        {
-          "id": "var-pt-2",
-          "size": "18 x 24 inches",
-          "dimensionsCm": "45 x 60 cm",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 3499,
-          "mrp": 6999,
-          "sku": "AG-TIRUPA-2",
-          "inStock": true,
-          "stockCount": 50,
-          "_id": "6aff29956c36f2bb2c8c5f91"
-        },
-        {
-          "id": "var-pt-3",
-          "size": "24 x 36 inches",
-          "dimensionsCm": "60 x 90 cm",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 5499,
-          "mrp": 9999,
-          "sku": "AG-TIRUPA-3",
-          "inStock": true,
-          "stockCount": 30,
-          "_id": "6aff29956c36f2bb2c8c5f92"
-        },
-        {
-          "id": "var-pt-4",
-          "size": "30 x 48 inches (Grand Wall Size)",
-          "dimensionsCm": "75 x 120 cm",
-          "finish": "Acrylic Ultra-Gloss",
-          "lighting": "LED Backlit (12V Adapter)",
-          "price": 7999,
-          "mrp": 14999,
-          "sku": "AG-TIRUPA-4",
-          "inStock": true,
-          "stockCount": 15,
-          "_id": "6aff29956c36f2bb2c8c5f93"
-        }
-      ]
-    },
-    "rating": 4.9,
-    "reviewCount": 48,
-    "reviews": [],
-    "shippingHighlights": [
-      "Safe multi-layer packaging standard",
-      "Zero transit damage guarantee"
-    ],
-    "shortDescription": "Magnificent Lord Venkateswara Balaji wall art with dual-layer acrylic and golden warm backlit LED aura.",
-    "specifications": [
-      {
-        "label": "Art Material",
-        "value": "Premium Acrylic with CNC Beveled Edges",
-        "_id": "6aff29956c36f2bb2c8c5f9c"
-      },
-      {
-        "label": "Lighting Technology",
-        "value": "Epistar Ambient Glow LED Perimeter (12V Safe)",
-        "_id": "6aff29956c36f2bb2c8c5f9d"
-      }
-    ],
-    "subtitle": "Sacred Sanctum 3D Gold Relief with Multi-Layer LED Halo Illumination",
-    "tags": [
-      "Balaji",
-      "Venkateswara",
-      "Tirupati",
-      "God Photo Frame",
-      "Devotional Art",
-      "3D LED"
-    ],
-    "title": "Tirupati Balaji 3D LED Divine Wall Art",
-    "updatedAt": "2026-11-30T14:17:57.651Z",
-    "variants": [
-      {
-        "id": "var-pt-1",
-        "size": "12 x 18 inches",
-        "dimensionsCm": "30 x 45 cm",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "LED Backlit (12V Adapter)",
-        "price": 2499,
-        "mrp": 4999,
-        "sku": "AG-TIRUPA-1",
-        "inStock": true,
-        "stockCount": 45,
-        "_id": "6aff29956c36f2bb2c8c5f8c"
-      },
-      {
-        "id": "var-pt-2",
-        "size": "18 x 24 inches",
-        "dimensionsCm": "45 x 60 cm",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "LED Backlit (12V Adapter)",
-        "price": 3499,
-        "mrp": 6999,
-        "sku": "AG-TIRUPA-2",
-        "inStock": true,
-        "stockCount": 50,
-        "_id": "6aff29956c36f2bb2c8c5f8d"
-      },
-      {
-        "id": "var-pt-3",
-        "size": "24 x 36 inches",
-        "dimensionsCm": "60 x 90 cm",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "LED Backlit (12V Adapter)",
-        "price": 5499,
-        "mrp": 9999,
-        "sku": "AG-TIRUPA-3",
-        "inStock": true,
-        "stockCount": 30,
-        "_id": "6aff29956c36f2bb2c8c5f8e"
-      },
-      {
-        "id": "var-pt-4",
-        "size": "30 x 48 inches (Grand Wall Size)",
-        "dimensionsCm": "75 x 120 cm",
-        "finish": "Acrylic Ultra-Gloss",
-        "lighting": "LED Backlit (12V Adapter)",
-        "price": 7999,
-        "mrp": 14999,
-        "sku": "AG-TIRUPA-4",
-        "inStock": true,
-        "stockCount": 15,
-        "_id": "6aff29956c36f2bb2c8c5f8f"
       }
     ]
   }

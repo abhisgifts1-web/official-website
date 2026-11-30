@@ -10,6 +10,7 @@ import {
   ContactEnquiry,
   ProductReview,
   OrderStatus,
+  PaymentStatus,
 } from '@/types';
 import { INITIAL_PRODUCTS } from '../data/mockProducts';
 import { INITIAL_CATEGORIES, CATEGORY_SLUG_ALIASES } from '../data/categories';
@@ -524,10 +525,10 @@ async function initDbSync() {
         const { _id, __v, settingKey, ...settings } = dbSettings as any;
         store.settings = { ...store.settings, ...settings };
         if (store.settings) {
-          store.settings.supportPhone = '+91 90323 72782';
-          store.settings.supportEmail = 'abhisgifts@gmail.com';
-          store.settings.whatsappNumber = '+919032372782';
-          store.settings.businessAddress = "Abhi's Gifts, West Prasanth Nagar, Moosarambagh, Dilsukhnagar, Hyderabad, Telangana – 500036, India";
+          store.settings.supportPhone = settings.supportPhone || store.settings.supportPhone || '+91 90323 72782';
+          store.settings.supportEmail = settings.supportEmail || store.settings.supportEmail || 'abhisgifts@gmail.com';
+          store.settings.whatsappNumber = settings.whatsappNumber || store.settings.whatsappNumber || '+919032372782';
+          store.settings.businessAddress = settings.businessAddress || store.settings.businessAddress || "Abhi's Gifts, West Prasanth Nagar, Moosarambagh, Dilsukhnagar, Hyderabad, Telangana – 500036, India";
         }
         if (store.settings.frameStock) {
           if (!store.settings.frameStock.gold) {
@@ -1023,15 +1024,34 @@ export function updateOrderStatus(
   orderId: string,
   orderStatus: OrderStatus,
   trackingNumber?: string,
-  courierPartner?: string
+  courierPartner?: string,
+  paymentStatus?: PaymentStatus
 ): Order | null {
   const order = store.orders.find((o) => o.id === orderId);
   if (!order) return null;
 
+  const prevStatus = order.orderStatus;
   order.orderStatus = orderStatus;
-  if (trackingNumber) order.trackingNumber = trackingNumber;
-  if (courierPartner) order.courierPartner = courierPartner;
+  if (trackingNumber !== undefined) order.trackingNumber = trackingNumber;
+  if (courierPartner !== undefined) order.courierPartner = courierPartner;
+  if (paymentStatus) order.paymentStatus = paymentStatus;
   order.updatedAt = new Date().toISOString();
+
+  // If order is cancelled and items were not previously restocked, return items to inventory
+  if (orderStatus === 'Cancelled' && prevStatus !== 'Cancelled' && !(order as any).isRestocked) {
+    (order.items || []).forEach((item) => {
+      const product = store.products.find((p) => p.id === item.productId || p.slug === item.slug);
+      if (product) {
+        const variant = product.variants.find((v) => v.id === item.variantId);
+        if (variant) {
+          variant.stockCount = (variant.stockCount || 0) + (item.quantity || 1);
+          variant.inStock = variant.stockCount > 0;
+        }
+      }
+    });
+    (order as any).isRestocked = true;
+    savePersistedProducts(store.products);
+  }
 
   savePersistedOrders(store.orders);
   syncOrderToDatabase(order).catch(() => {});
@@ -1041,7 +1061,7 @@ export function updateOrderStatus(
 export function updateOrderPayment(
   orderId: string,
   data: {
-    paymentStatus: 'Paid' | 'Pending' | 'Failed';
+    paymentStatus: 'Paid' | 'Pending' | 'Failed' | 'Refunded';
     paymentMethod?: 'Razorpay' | 'Online' | 'WhatsApp' | 'COD';
     razorpayPaymentId?: string;
     razorpayOrderId?: string;

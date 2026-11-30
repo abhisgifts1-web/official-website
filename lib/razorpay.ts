@@ -106,3 +106,20 @@ export function verifyRazorpaySignature({
 
   return generatedSignature === razorpaySignature;
 }
+
+/**
+ * Validates Razorpay Webhook Signature
+ */
+export function verifyRazorpayWebhookSignature(rawBody: string, signature: string): boolean {
+  const secret = process.env.RAZORPAY_WEBHOOK_SECRET || process.env.RAZORPAY_KEY_SECRET;
+  if (!secret) return false;
+  if (!signature) return false;
+
+  try {
+    const expected = crypto.createHmac('sha256', secret).update(rawBody).digest('hex');
+    return expected === signature;
+  } catch (err) {
+    console.error('Error verifying Razorpay webhook signature:', err);
+    return false;
+  }
+}

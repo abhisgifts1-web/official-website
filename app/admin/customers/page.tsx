@@ -98,7 +98,7 @@ export default function AdminCustomersPage() {
       try {
         setLoading(true);
         // 1. Try dedicated customers endpoint
-        const res = await fetch('/api/admin/customers');
+        const res = await fetch(`/api/admin/customers?t=${Date.now()}`, { cache: 'no-store' });
         const data = await res.json();
         if (res.ok && data.success && Array.isArray(data.customers)) {
           setCustomers(data.customers);
@@ -106,7 +106,7 @@ export default function AdminCustomersPage() {
         }
 
         // 2. Fallback to /api/orders and aggregate on client
-        const ordersRes = await fetch('/api/orders');
+        const ordersRes = await fetch(`/api/orders?t=${Date.now()}`, { cache: 'no-store' });
         const ordersData = await ordersRes.json();
         if (ordersRes.ok && ordersData.success && Array.isArray(ordersData.orders)) {
           const map = new Map<string, CustomerAggregated>();

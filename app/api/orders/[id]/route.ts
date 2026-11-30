@@ -80,7 +80,7 @@ export async function PUT(
     const { orderStatus, trackingNumber, courierPartner, paymentStatus } = body;
 
     // 1. Update in-memory store
-    const updated = updateOrderStatus(params.id, orderStatus, trackingNumber, courierPartner);
+    const updated = updateOrderStatus(params.id, orderStatus, trackingNumber, courierPartner, paymentStatus);
 
     // 2. Persist directly to MongoDB Atlas
     let dbUpdated = null;

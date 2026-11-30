@@ -19,7 +19,7 @@ import {
   AlertTriangle,
 } from 'lucide-react';
 import AdminLayout from '@/components/admin/AdminLayout';
-import { Order, OrderStatus } from '@/types';
+import { Order, OrderStatus, PaymentStatus } from '@/types';
 import { getAdminOrderNotificationUrl } from '@/lib/whatsapp';
 import { formatSizeWithSqFt } from '@/lib/utils/sizeFormat';
 
@@ -31,6 +31,7 @@ export default function AdminOrdersPage() {
 
   // Status update states
   const [updatingStatus, setUpdatingStatus] = useState<OrderStatus>('Confirmed');
+  const [updatingPaymentStatus, setUpdatingPaymentStatus] = useState<PaymentStatus>('Pending');
   const [courierPartner, setCourierPartner] = useState('');
   const [trackingNumber, setTrackingNumber] = useState('');
   const [savingStatus, setSavingStatus] = useState(false);
@@ -65,7 +66,7 @@ export default function AdminOrdersPage() {
 
   const fetchOrders = async () => {
     try {
-      const res = await fetch('/api/orders');
+      const res = await fetch(`/api/orders?t=${Date.now()}`, { cache: 'no-store' });
       const data = await res.json();
       if (res.ok && data.success) {
         setOrders(data.orders);
@@ -87,6 +88,7 @@ export default function AdminOrdersPage() {
   const handleOpenDetail = (order: Order) => {
     setSelectedOrder(order);
     setUpdatingStatus(order.orderStatus);
+    setUpdatingPaymentStatus(order.paymentStatus || 'Pending');
     setCourierPartner(order.courierPartner || 'Direct Workshop Dispatch');
     setTrackingNumber(order.trackingNumber || '');
   };
