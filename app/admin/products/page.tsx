@@ -446,7 +446,7 @@ function AdminProductsContent() {
       '/images/promo-aluminium-frames-clean.png',
       '/images/print-size-options-clean.jpg',
       '/images/trust-badges-clean.png',
-      '/images/frames/gold-border-ref.jpg',
+      '/images/frames/copper-rose-gold-border-ref.jpg',
       '/images/frames/black-border-ref.jpg',
       '/images/frames/acrylic-border-ref.jpg',
     ];
@@ -1316,7 +1316,7 @@ function AdminProductsContent() {
         </div>
 
 
-        {/* Frame Options & Stock Availability Card (Gold, Black & Stock Count) */}
+        {/* Frame Options & Stock Availability Card (Copper Rose Gold, Black & Stock Count) */}
         <div className="bg-white border border-stone-200 rounded-2xl p-4 sm:p-5 shadow-xs space-y-4">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-stone-100">
             <div className="flex items-center gap-3">
@@ -1333,7 +1333,7 @@ function AdminProductsContent() {
                   </span>
                 </div>
                 <p className="text-xs text-stone-500 mt-0.5">
-                  Configure live customer availability and real-time inventory counts for Gold and Black frame choices.
+                  Configure live customer availability and real-time inventory counts for Copper Rose Gold and Black frame choices.
                 </p>
               </div>
             </div>
@@ -1361,7 +1361,7 @@ function AdminProductsContent() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {/* 1. Rose Gold */}
+            {/* 1. Copper Rose Gold */}
             {(() => {
               const isGoldInStock = Boolean(frameStock.gold.inStock && frameStock.gold.stockCount > 0);
               return (
@@ -1372,8 +1372,12 @@ function AdminProductsContent() {
                 }`}>
                   <div className="flex items-start justify-between gap-3">
                     <div className="flex items-center gap-3">
-                      <div className="relative w-12 h-12 rounded-xl bg-gradient-to-tr from-[#99772B] via-[#E6CA65] to-[#FEE815] border-2 border-amber-400 shadow-md flex items-center justify-center shrink-0">
-                        <span className="w-5 h-5 rounded-md bg-stone-900/20 border border-white/40 shadow-inner" />
+                      <div className="relative w-12 h-12 rounded-xl bg-white border-2 border-[#b87a68]/60 shadow-md flex items-center justify-center shrink-0 overflow-hidden p-0.5">
+                        <img
+                          src="/images/frames/copper-rose-gold-border-ref.jpg"
+                          alt="Copper Rose Gold"
+                          className="w-full h-full object-contain rounded-lg"
+                        />
                       </div>
                       <div>
                         <div className="flex items-center gap-2">
@@ -1576,7 +1580,7 @@ function AdminProductsContent() {
                   </span>
                 </div>
                 <p className="text-xs text-stone-500">
-                  Choose separately for each category whether to display Frame Options (Gold &amp; Black) on the live website. Stock counts above remain unified for the entire store.
+                  Choose separately for each category whether to display Frame Options (Copper Rose Gold &amp; Black) on the live website. Stock counts above remain unified for the entire store.
                 </p>
               </div>
 
@@ -1685,14 +1689,14 @@ function AdminProductsContent() {
                           <button
                             type="button"
                             onClick={() => toggleCategoryFrameOption(cat.slug, 'gold')}
-                            title={showGold ? 'Gold frame displayed in live store' : 'Gold frame hidden for this category'}
+                            title={showGold ? 'Copper Rose Gold frame displayed in live store' : 'Copper Rose Gold frame hidden for this category'}
                             className={`px-1.5 py-0.5 rounded text-[9px] font-bold border transition-colors cursor-pointer ${
                               showGold
-                                ? 'bg-amber-100 text-amber-900 border-amber-300'
+                                ? 'bg-[#b87a68]/15 text-[#8a4a36] border-[#b87a68]/40'
                                 : 'bg-stone-100 text-stone-400 border-stone-200 line-through'
                             }`}
                           >
-                            Gold
+                            Copper Rose Gold
                           </button>
                           <button
                             type="button"

@@ -213,7 +213,7 @@ export default function AdminCategoriesPage() {
                               <span>Frame Options</span>
                             </div>
                             <span className="text-[9.5px] text-stone-500">
-                              {isFrameEnabled ? 'Gold & Black enabled' : 'Hidden on live site'}
+                              {isFrameEnabled ? 'Copper Rose Gold & Black enabled' : 'Hidden on live site'}
                             </span>
                           </div>
 
