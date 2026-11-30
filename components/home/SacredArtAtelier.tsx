@@ -78,7 +78,7 @@ const ARTWORKS: DivineArtwork[] = [
     id: 'krishna',
     deityName: 'Lord Krishna',
     subtitle: 'Radha Krishna • Vrindavan Melody',
-    editorialTitle: 'Radha Krishna Divine Bansuri & Kamadhenu 3D LED Art',
+    editorialTitle: 'Radha Krishna Divine Bansuri & Kamadhenu LED Art',
     description:
       'Celebrate eternal divine harmony with delicate emerald tones, gentle cow companion (Kamadhenu), and golden flute accents. An enchanting nocturnal artwork that glows softly with warm sacred serenity.',
     heroImage: '/images/atelier/hero-krishna-legacy.jpg',
@@ -93,7 +93,7 @@ const ARTWORKS: DivineArtwork[] = [
     id: 'ram',
     deityName: 'Lord Ram',
     subtitle: 'Ayodhya Mandir • Nagara Architecture',
-    editorialTitle: 'Ayodhya Ram Mandir Architectural 3D LED Wall Art',
+    editorialTitle: 'Ayodhya Ram Mandir Architectural LED Wall Art',
     description:
       'Commemorate the historic Shri Ram Janmabhoomi Mandir with majestic Nagara-style stone carvings, towering Shikhara spires, and consecrated saffron flag illuminated by warm amber temple lighting.',
     heroImage: '/images/atelier/hero-ram-legacy.jpg',
@@ -485,7 +485,7 @@ export default function SacredArtAtelier() {
                 <div className="bg-white/95 backdrop-blur-md border border-stone-200 px-4 py-1.5 rounded-full shadow-lg flex items-center gap-2">
                   <span className="text-sm animate-pulse">🪔</span>
                   <span className="text-xs font-serif font-bold text-stone-900 tracking-wide">
-                    {selectedArtwork.deityName} • Consecrated 3D LED Frame
+                    {selectedArtwork.deityName} • Consecrated LED Frame
                   </span>
                 </div>
               </div>

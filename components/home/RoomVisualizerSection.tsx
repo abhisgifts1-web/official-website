@@ -52,7 +52,7 @@ interface WallEnvironment {
 const ARTWORKS: VisualizerArtwork[] = [
   {
     id: 'balaji-led',
-    name: 'Divine Tirupati Balaji 3D LED Backlit Art',
+    name: 'Divine Tirupati Balaji LED Backlit Art',
     shortName: 'Tirupati Balaji',
     category: 'Sacred Devotional',
     image: '/images/mockups/tirupati-balaji-divine-led-backlit-acrylic-wall-art/primary-square.jpg',
@@ -66,7 +66,7 @@ const ARTWORKS: VisualizerArtwork[] = [
   },
   {
     id: 'radha-krishna-led',
-    name: 'Radha Krishna Divine Bansuri 3D LED Art',
+    name: 'Radha Krishna Divine Bansuri LED Art',
     shortName: 'Radha Krishna',
     category: 'Divine Harmony',
     image: '/images/mockups/radha-krishna-divine-bansuri-3d-led-acrylic-wall-art/primary-square.jpg',
@@ -80,7 +80,7 @@ const ARTWORKS: VisualizerArtwork[] = [
   },
   {
     id: 'ram-mandir-led',
-    name: 'Ayodhya Ram Mandir Architectural 3D LED Art',
+    name: 'Ayodhya Ram Mandir Architectural LED Art',
     shortName: 'Ram Mandir',
     category: 'Sanctum Heritage',
     image: '/images/mockups/ayodhya-ram-janmabhoomi-mandir-3d-led-wall-decor/primary-square.jpg',
@@ -266,7 +266,7 @@ export default function RoomVisualizerSection() {
             </h2>
 
             <p className="text-xs sm:text-sm text-[#D1D5DB] leading-relaxed font-sans">
-              Test-fit sacred 3D acrylic art, customize dimensions against real furniture scale, switch between Day and warm Warm Nocturnal LED illumination, and discover recommended Vastu cardinal directions for your home.
+              Test-fit sacred acrylic art, customize dimensions against real furniture scale, switch between Day and warm Warm Nocturnal LED illumination, and discover recommended Vastu cardinal directions for your home.
             </p>
           </div>
 

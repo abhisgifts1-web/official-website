@@ -98,7 +98,7 @@ const FILM_SCENES: SceneData[] = [
     id: 4,
     timeRange: '0:16 – 0:25',
     badge: 'SCENE 04: LAYER-BY-LAYER ASSEMBLY',
-    title: '3D Exploded-View Vertical Alignment',
+    title: 'Exploded-View Vertical Alignment',
     subtitle: 'Hovering 5-layer convergence into a unified sacred masterpiece',
     voiceover:
       'All five engineering tiers align vertically in precision space: the acrylic panel shield, hand-embellished gold foil foil halos, the archival Ganesha print, the LED light-guide, and the moisture-armor backing plate, snapping into microscopic register with stainless studs.',
@@ -196,7 +196,7 @@ export default function ManufacturingFilmModal({ isOpen, onClose, defaultScene =
   if (!isOpen) return null;
 
   const whatsappInquiryUrl = `https://wa.me/919032372782?text=${encodeURIComponent(
-    `Hi Abhi's Gifts! I watched your 4K Manufacturing Film for the Lord Ganesha 3D LED Backlit Frame. The 5-layer craftsmanship and LED lighting look exceptional. Can you share available sizes and pricing?`
+    `Hi Abhi's Gifts! I watched your 4K Manufacturing Film for the Lord Ganesha LED Backlit Frame. The 5-layer craftsmanship and LED lighting look exceptional. Can you share available sizes and pricing?`
   )}`;
 
   return (
@@ -213,7 +213,7 @@ export default function ManufacturingFilmModal({ isOpen, onClose, defaultScene =
                 ABHI&apos;S GIFTS ATELIER • 4K MANUFACTURING FILM
               </span>
               <h3 className="font-serif font-bold text-sm sm:text-base text-[#FFFFFF] tracking-wide">
-                Lord Ganesha Vighnaharta 3D LED Frame: Behind The Craft
+                Lord Ganesha Vighnaharta LED Frame: Behind The Craft
               </h3>
             </div>
           </div>

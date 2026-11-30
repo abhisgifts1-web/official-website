@@ -212,7 +212,7 @@ export default function HeroExplodedLayersShowcase() {
             className="inline-flex items-center gap-1.5 bg-stone-900/90 hover:bg-stone-800 text-amber-300 hover:text-amber-200 border border-amber-500/40 px-3.5 py-1 rounded-full text-xs font-semibold shadow-xs transition-all hover:scale-105 cursor-pointer"
           >
             <Move3d className="w-3.5 h-3.5 text-amber-400" />
-            <span>Orbit &amp; Explode in 3D</span>
+            <span>Orbit &amp; Explode View</span>
           </button>
         </div>
 
@@ -293,7 +293,7 @@ export default function HeroExplodedLayersShowcase() {
                   type="button"
                   onClick={handleReplayBreakdown}
                   className="p-1.5 rounded-lg bg-stone-900 hover:bg-stone-800 text-stone-200 hover:text-amber-300 border border-stone-800 transition-colors cursor-pointer"
-                  title="Replay 3D Layer Breakdown"
+                  title="Replay Layer Breakdown"
                 >
                   <RotateCcw className="w-3.5 h-3.5" />
                 </button>
@@ -403,11 +403,11 @@ export default function HeroExplodedLayersShowcase() {
                 <div className="flex items-center gap-2">
                   <span className="w-2 h-2 rounded-full bg-[#C8A96B] animate-pulse" />
                   <span className="text-xs uppercase font-bold tracking-widest text-amber-400">
-                    Real-Time 3D Engine
+                    Real-Time Layer Engine
                   </span>
                 </div>
                 <h3 className="font-serif font-bold text-lg sm:text-xl text-white mt-0.5">
-                  5-Layer Exploded 3D Inspection
+                  5-Layer Exploded Inspection
                 </h3>
               </div>
               <button

@@ -53,7 +53,7 @@ const ARTWORKS: ArtItem[] = [
   {
     id: 'balaji',
     name: 'Divine Tirupati Balaji',
-    tagline: '3D Embossed Lord Venkateswara with Sanctum warm Golden Halo',
+    tagline: 'Embossed Lord Venkateswara with Sanctum warm Golden Halo',
     image: '/images/wall-decor/categories/led-backlight/balaji-led-category.jpg',
     slug: 'tirupati-balaji-divine-led-backlit-acrylic-wall-art',
   },

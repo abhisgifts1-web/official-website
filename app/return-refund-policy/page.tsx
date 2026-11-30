@@ -30,17 +30,17 @@ export default function ReturnRefundPolicyPage() {
           </p>
         </div>
 
-        {/* Highlight Cards */}
+        {/* Policy Summary Cards */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-          <div className="bg-amber-50/60 border border-amber-200/60 rounded-xl p-4 flex items-start gap-3">
-            <AlertTriangle className="w-5 h-5 text-amber-700 shrink-0 mt-0.5" />
+          <div className="bg-stone-50 border border-stone-200 rounded-xl p-4 flex items-start gap-3">
+            <AlertTriangle className="w-5 h-5 text-stone-700 shrink-0 mt-0.5" />
             <div>
               <h3 className="font-medium text-stone-900 text-sm">Report Within 24 Hours</h3>
               <p className="text-xs text-stone-600 mt-1">Contact us within 24 hours of delivery for damage or defects.</p>
             </div>
           </div>
-          <div className="bg-emerald-50/60 border border-emerald-200/60 rounded-xl p-4 flex items-start gap-3">
-            <ShieldCheck className="w-5 h-5 text-emerald-700 shrink-0 mt-0.5" />
+          <div className="bg-stone-50 border border-stone-200 rounded-xl p-4 flex items-start gap-3">
+            <ShieldCheck className="w-5 h-5 text-stone-700 shrink-0 mt-0.5" />
             <div>
               <h3 className="font-medium text-stone-900 text-sm">Free Replacement</h3>
               <p className="text-xs text-stone-600 mt-1">If the issue is our responsibility, replacement shipping is free.</p>

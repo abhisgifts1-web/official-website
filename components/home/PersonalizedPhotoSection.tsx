@@ -598,7 +598,7 @@ export default function PersonalizedPhotoSection() {
                 <span>Test Reference Sacred Artworks from Our Catalog:</span>
               </span>
               <span className="text-[11px] text-[#FEE815]">
-                Click any art below to see it inside the 3D frame
+                Click any art below to see it inside the frame
               </span>
             </div>
 
@@ -697,7 +697,7 @@ export default function PersonalizedPhotoSection() {
               </p>
               <div className="pt-2 text-[11px] font-bold text-[#FEE815] flex items-center gap-1">
                 <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
-                <span>Instant 3D Wall Preview</span>
+                <span>Instant Wall Preview</span>
               </div>
             </div>
 

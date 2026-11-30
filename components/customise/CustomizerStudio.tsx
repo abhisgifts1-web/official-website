@@ -426,14 +426,14 @@ export const GALLERY_PRODUCTS: GalleryProductItem[] = [
   },
   {
     id: 'gal-devotional',
-    title: 'Sacred Mandir 3D LED Backlit Devotional Frame',
+    title: 'Sacred Mandir LED Backlit Devotional Frame',
     subtitle: 'Divine Sanctum & Pooja Room Wall Art',
     category: 'Devotional Wall Art',
     image: '/images/mockups/tirupati-balaji-divine-led-backlit-acrylic-wall-art/primary-square.jpg',
     startingPrice: 2899,
     mrp: 5499,
     badge: 'Pooja Sanctum Decor',
-    description: 'Consecrate your pooja mandir with luminous 3D divine deity artwork with a warm golden backlight halo and temple brass-finish hardware.',
+    description: 'Consecrate your pooja mandir with luminous divine deity artwork with a warm golden backlight halo and temple brass-finish hardware.',
     preset: {
       category: 'led-backlit',
       orientation: 'vertical',
@@ -944,7 +944,7 @@ export default function CustomizerStudio() {
             Craft Your Custom Acrylic &amp; LED Frame
           </h2>
           <p className="text-xs sm:text-sm text-stone-600">
-            Choose orientation, category, dimensions, hardware finish, and ambient lighting with real-time 3D wall simulation.
+            Choose orientation, category, dimensions, hardware finish, and ambient lighting with real-time wall simulation.
           </p>
         </div>
 
@@ -1603,11 +1603,11 @@ export default function CustomizerStudio() {
                 Upload Your Memory
               </h3>
               <p className="text-xs text-stone-600 leading-relaxed">
-                Upload your favorite photograph from your phone or desktop. View an instant real-time 3D simulation on realistic wall backgrounds.
+                Upload your favorite photograph from your phone or desktop. View an instant real-time simulation on realistic wall backgrounds.
               </p>
               <div className="text-[11px] font-bold text-amber-700 flex items-center gap-1 pt-1">
                 <Check className="w-3.5 h-3.5 text-emerald-600" />
-                <span>Instant 3D Preview</span>
+                <span>Instant Wall Preview</span>
               </div>
             </div>
 

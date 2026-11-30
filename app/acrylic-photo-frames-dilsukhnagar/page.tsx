@@ -33,7 +33,7 @@ export default function AcrylicPhotoFramesDilsukhnagarPage() {
       metaDescription="Looking for 5MM acrylic photo frames in Dilsukhnagar? Abhi's Gifts crafts 5MM crystal clear acrylic photo frames with precision square-cut edges and metal installation studs included."
       introParagraphs={[
         "Modern home interiors demand sleek, frameless aesthetics that let the artwork and memories speak for themselves. At Abhi's Gifts in Dilsukhnagar, our acrylic photo frames are engineered from imported premium high-density cast acrylic that offers 99.2% optical transparency—surpassing standard window glass while being 17 times stronger and completely shatterproof.",
-        "We employ industrial-grade high-definition flatbed UV printing that cures microscopic ink droplets directly onto the acrylic substrate. The result is ultra-deep blacks, vibrant lifelike skin tones, and specular reflections that give photos an astonishing 3D depth effect. Whether for wedding vows, vacation memories, or corporate milestones, our Dilsukhnagar workshop delivers uncompromising quality.",
+        "We employ industrial-grade high-definition flatbed UV printing that cures microscopic ink droplets directly onto the acrylic substrate. The result is ultra-deep blacks, vibrant lifelike skin tones, and specular reflections that give photos an astonishing depth effect. Whether for wedding vows, vacation memories, or corporate milestones, our Dilsukhnagar workshop delivers uncompromising quality.",
       ]}
       whyChoosePoints={[
         {

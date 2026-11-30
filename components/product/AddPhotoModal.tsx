@@ -1335,7 +1335,7 @@ export default function AddPhotoModal({
               className="text-[#D1D5DB] hover:text-[#FFFFFF] font-semibold flex items-center gap-1"
             >
               <Sparkles className="w-3 h-3 text-[#FEE815]" />
-              <span>Open in Full 3D Customizer</span>
+              <span>Open in Full Customizer</span>
             </Link>
           </div>
 

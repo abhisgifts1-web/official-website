@@ -49,7 +49,7 @@ export default function SplashScreen() {
 
     // Loading progress simulation
     const startTime = Date.now();
-    const duration = 900; // Reduced to 0.9s for a snappy, fast experience
+    const duration = 2000; // 2 seconds duration as requested
 
     const interval = setInterval(() => {
       const elapsed = Date.now() - startTime;

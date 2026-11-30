@@ -19,7 +19,7 @@ export const INITIAL_ORDERS: Order[] = [
         id: 'ci-1',
         productId: 'prod-balaji-divine-led',
         slug: 'tirupati-balaji-divine-led-backlit-acrylic-wall-art',
-        title: 'Divine Tirupati Balaji 3D Acrylic LED Backlit Wall Art',
+        title: 'Divine Tirupati Balaji Acrylic LED Backlit Wall Art',
         image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80',
         variantId: 'var-b2',
         size: '18 x 24 inches',

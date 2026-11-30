@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "The Sacred Art Atelier • Artisanal Craftsmanship | Abhi's Gifts",
     description:
-      'Immerse in the luxury craftsmanship of consecrated Lord Ganesha, Tirupati Balaji, Lord Krishna, and Ayodhya Ram Mandir 3D LED photo frames.',
+      'Immerse in the luxury craftsmanship of consecrated Lord Ganesha, Tirupati Balaji, Lord Krishna, and Ayodhya Ram Mandir LED photo frames.',
     url: 'https://abhigifts.com/atelier',
     images: [
       {

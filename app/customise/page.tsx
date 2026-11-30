@@ -5,7 +5,7 @@ import CustomizerStudio from '@/components/customise/CustomizerStudio';
 export const metadata: Metadata = {
   title: 'Custom Acrylic Photo Frames & LED Backlit Designer | Abhi\'s Gifts',
   description:
-    'Design custom acrylic photo frames, LED backlit night-glow frames, personalized wedding & family wall art at Abhi\'s Gifts. Upload your photo for instant 3D wall preview. Handcrafted in Hyderabad with express delivery.',
+    'Design custom acrylic photo frames, LED backlit night-glow frames, personalized wedding & family wall art at Abhi\'s Gifts. Upload your photo for instant wall preview. Handcrafted in Hyderabad with express delivery.',
   keywords: [
     'Custom Acrylic Photo Frames',
     'LED Backlit Photo Frames',
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     canonical: 'https://abhisgifts.com/customise',
   },
   openGraph: {
-    title: 'Custom Photo Frame Designer & 3D Wall Preview | Abhi\'s Gifts',
+    title: 'Custom Photo Frame Designer & Wall Preview | Abhi\'s Gifts',
     description:
       'Turn your precious memories into timeless art. Create personalized acrylic photo frames, LED backlit frames, and floating wall displays with your own photographs.',
     url: 'https://abhisgifts.com/customise',

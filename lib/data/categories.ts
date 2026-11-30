@@ -57,7 +57,7 @@ export const INITIAL_CATEGORIES: Category[] = [
     id: 'cat-god-photo-frames',
     name: 'God Photo Frames',
     slug: 'god-photo-frames',
-    description: 'Divine 3D crystal acrylic & LED backlit sacred wall art of Tirupati Balaji, Lord Shiva, Ganesha, Hanuman, Rama & Lakshmi.',
+    description: 'Divine crystal acrylic & LED backlit sacred wall art of Tirupati Balaji, Lord Shiva, Ganesha, Hanuman, Rama & Lakshmi.',
     image: '/images/categories/circle-showcase/god-photo-frames.jpg',
     parentType: 'devotional',
     group: 'god-wall-art',

@@ -913,8 +913,8 @@ export const INITIAL_PRODUCTS: Product[] = [
   },
   {
     "slug": "tirupati-balaji-divine-led-backlit-acrylic-wall-art",
-    "title": "Tirupati Balaji 3D LED Divine Wall Art",
-    "subtitle": "Sacred Sanctum 3D Gold Relief with Multi-Layer LED Halo Illumination",
+    "title": "Tirupati Balaji LED Divine Wall Art",
+    "subtitle": "Sacred Sanctum Gold Relief with Multi-Layer LED Halo Illumination",
     "shortDescription": "Magnificent Lord Venkateswara Balaji wall art with dual-layer acrylic and golden warm backlit LED aura.",
     "description": "Immerse your home in the sacred vibrations of Tirumala with our flagship Tirupati Balaji wall art. Rendered with museum-grade UV-curable inks on premium acrylic, the divine silhouette features Lord Venkateswara adorned with Shanku, Chakra, and the sacred Tilak/Namam. The hidden back-glow LED creates a heavenly golden halo around the deity, turning any living room or pooja mandir into a sanctum of serenity.",
     "categorySlug": "god-photo-frames",
@@ -936,7 +936,7 @@ export const INITIAL_PRODUCTS: Product[] = [
       "Tirupati",
       "God Photo Frame",
       "Devotional Art",
-      "3D LED"
+      "LED Backlit"
     ],
     "isFeatured": true,
     "isBestseller": true,

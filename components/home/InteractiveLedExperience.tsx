@@ -27,7 +27,7 @@ const COMPARISON_ITEMS: LedComparisonItem[] = [
   {
     id: 'balaji',
     name: 'Divine Tirupati Balaji',
-    tagline: '3D Gold Detailing with Sacred Sanctum warm ambient Halo',
+    tagline: 'Gold Detailing with Sacred Sanctum warm ambient Halo',
     dayImage: '/images/wall-decor/products/balaji/balaji-daylight-unlit.jpg',
     ledImage: '/images/wall-decor/categories/led-backlight/balaji-led-category.jpg',
     slug: 'tirupati-balaji-divine-led-backlit-acrylic-wall-art',

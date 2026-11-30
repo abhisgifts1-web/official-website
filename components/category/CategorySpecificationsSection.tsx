@@ -379,15 +379,15 @@ export const CATEGORY_PROFILES: Record<string, CategoryProfile> = {
   },
 
   'god-photo-frames': {
-    techBadge: 'Sanctum 3D Embossed Art',
+    techBadge: 'Sanctum Embossed Art',
     specBadge: 'Divine Halo Glow • 5MM Cast Acrylic',
-    techTitle: 'Sacred Temple 3D Relief & Sanctum Halo Engineering',
+    techTitle: 'Sacred Temple Relief & Sanctum Halo Engineering',
     techIntro1:
-      'Our God Photo Frames are crafted with sacred reverence at our Hyderabad workshop. Featuring 3D embossed deity relief artwork of Tirupati Balaji, Lord Shiva, Ganesha, Hanuman, Rama, and Lakshmi.',
+      'Our God Photo Frames are crafted with sacred reverence at our Hyderabad workshop. Featuring embossed deity relief artwork of Tirupati Balaji, Lord Shiva, Ganesha, Hanuman, Rama, and Lakshmi.',
     techIntro2:
       'Layered over virgin optical acrylic and illuminated by divine warm & cool white LED halo backlighting, recreating the sacred ambiance of an authentic temple sanctum.',
     benefits: [
-      'Sacred 3D embossed deity relief with authentic temple iconography & Vastu orientation.',
+      'Sacred embossed deity relief with authentic temple iconography & Vastu orientation.',
       'Direct UV printing with sacred metallic gold pigments that never fade or discolor.',
       'Dual-tone sanctum halo LED backlighting for celestial pooja room ambiance.',
       '5MM premium optical cast acrylic resistant to incense smoke and moisture.',
@@ -395,9 +395,9 @@ export const CATEGORY_PROFILES: Record<string, CategoryProfile> = {
       'Energy-efficient 12V power supply tested for continuous 24/7 pooja room operation.',
       'Traditional Vastu Shastra compliant dimensions and sacred proportion geometry.',
     ],
-    card1Title: 'Sacred 3D Embossed Relief',
+    card1Title: 'Sacred Embossed Relief',
     card1Desc:
-      'Multi-layer optical cast acrylic creates authentic three-dimensional depth for temple mandirs and pooja rooms.',
+      'Multi-layer optical cast acrylic creates authentic visual depth for temple mandirs and pooja rooms.',
     card2Title: 'Sanctum Wall Mounting Included',
     card2Points: [
       'Heavy-duty metal standoffs and anchors included.',
@@ -407,19 +407,19 @@ export const CATEGORY_PROFILES: Record<string, CategoryProfile> = {
     ],
     sectionTitle: 'God Photo Frame Specifications & Vastu Guide',
     storyHeading: 'Divine Mandir Description & Iconography',
-    storySubheading: 'Authentic 3D embossed sacred deity relief with celestial LED sanctum halo',
-    storyCardTitle: 'Sanctum 3D LED Sacred Temple Wall Art',
+    storySubheading: 'Authentic embossed sacred deity relief with celestial LED sanctum halo',
+    storyCardTitle: 'Sanctum LED Sacred Temple Wall Art',
     storyParagraphs: [
       'Bring divine blessings and positive spiritual energy into your home with our Sacred God Photo Frames. Handcrafted in Hyderabad following traditional temple iconography.',
-      'The multi-layer 3D gold relief reflects light with sacred radiance, while the halo LED backlighting creates the peaceful atmosphere of an illuminated temple sanctum.',
+      'The multi-layer gold relief reflects light with sacred radiance, while the halo LED backlighting creates the peaceful atmosphere of an illuminated temple sanctum.',
     ],
-    storyBannerText: 'Sacred 3D Relief • Temple Sanctum Halo • Vastu Shastra Compliant • 12V BIS Adapter Included',
+    storyBannerText: 'Sacred Relief • Temple Sanctum Halo • Vastu Shastra Compliant • 12V BIS Adapter Included',
     placementTitle: 'Vastu Shastra & Mandir Placement Guidance',
     placementText:
       'Best installed on the East or North wall of your Pooja Room, living room, or home foyer to invite spiritual harmony, peace, and prosperity.',
     specs: [
       { label: 'Deity Iconography', value: 'Authentic Traditional Temple Relief (Balaji, Shiva, Ganesha, Rama)' },
-      { label: 'Craft Technique', value: '3D Embossed Gold Relief on Optical Cast Acrylic' },
+      { label: 'Craft Technique', value: 'Embossed Gold Relief on Optical Cast Acrylic' },
       { label: 'Acrylic Thickness', value: '5MM Rigid Clear Cast Acrylic Face' },
       { label: 'Illumination', value: 'Celestial Sanctum Halo LED Backlight (Warm & Cool)' },
       { label: 'Vastu Alignment', value: 'East / North Wall Compliant Sacred Geometry' },
@@ -434,7 +434,7 @@ export const CATEGORY_PROFILES: Record<string, CategoryProfile> = {
       { size: '24 × 36 In', sqft: '6.0 sq.ft', placement: 'Temple Hall & Spiritual Centerpiece', w: 'w-16', h: 'h-22' },
     ],
     craftHighlights: [
-      { title: '3D Embossed Sacred Relief', desc: 'Intricate crown, jewelry, and shanka-chakra details raised above the acrylic plane.' },
+      { title: 'Embossed Sacred Relief', desc: 'Intricate crown, jewelry, and shanka-chakra details raised above the acrylic plane.' },
       { title: 'Non-Fading Gold Pigments', desc: 'UV-cured metallic gold inks that never tarnish or oxidize over years of pooja display.' },
       { title: 'Incense & Smoke Resistant', desc: 'Optical cast acrylic cleans effortlessly and withstands pooja room lamp emissions.' },
       { title: '24/7 Tested Electronics', desc: 'Engineered with low-draw LEDs tested for continuous day-and-night pooja room lighting.' },
@@ -447,7 +447,7 @@ export const CATEGORY_PROFILES: Record<string, CategoryProfile> = {
     faqs: [
       { q: 'Can I keep the light on 24 hours in the pooja room?', a: 'Yes! The LED system runs on low-voltage 12V power and is specifically engineered for continuous 24/7 pooja room illumination.' },
       { q: 'Will the colours fade from pooja dhoop/deepam smoke?', a: 'No. The UV-cured pigments are bonded beneath optical-grade acrylic, which wipes clean easily with a soft cloth and does not absorb smoke.' },
-      { q: 'Is it appropriate as a housewarming gift?', a: 'Absolutely! Our Balaji and Ganesha 3D LED frames are the #1 most gifted sacred heirloom for Gruhapravesam in Hyderabad.' },
+      { q: 'Is it appropriate as a housewarming gift?', a: 'Absolutely! Our Balaji and Ganesha LED frames are the #1 most gifted sacred heirloom for Gruhapravesam in Hyderabad.' },
     ],
   },
 
@@ -716,19 +716,19 @@ export default function CategorySpecificationsSection({
 
   return (
     <div className="w-full space-y-12 sm:space-y-16 pt-8 pb-4">
-      {/* 1. TOP HIGHLIGHT CARD: TECHNOLOGY & CRAFTSMANSHIP (Yellow Border Box) */}
-      <div className="border border-[#FEE815] rounded-3xl p-6 sm:p-9 bg-gradient-to-br from-[#FEFCE8]/60 via-white to-[#FEFCE8]/40 shadow-xs space-y-6">
+      {/* 1. TOP CARD: TECHNOLOGY & CRAFTSMANSHIP */}
+      <div className="border border-stone-200 rounded-3xl p-6 sm:p-9 bg-white shadow-xs space-y-6">
         {/* Top Badges & Heading */}
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-amber-200/80 pb-4">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-stone-200 pb-4">
           <div>
-            <span className="text-[11px] font-extrabold uppercase tracking-wider text-amber-900 bg-[#FEE815]/40 border border-[#FEE815] px-3 py-1 rounded-full inline-block mb-1.5">
+            <span className="text-[11px] font-bold uppercase tracking-wider text-stone-700 bg-stone-100 border border-stone-200 px-3 py-1 rounded-full inline-block mb-1.5">
               {profile.techBadge}
             </span>
             <h3 className="text-xl sm:text-2xl lg:text-3xl font-serif font-bold text-stone-900 tracking-tight">
               {profile.techTitle}
             </h3>
           </div>
-          <span className="text-xs font-bold text-emerald-800 bg-emerald-50 border border-emerald-300 px-3.5 py-1.5 rounded-full self-start sm:self-auto shadow-2xs">
+          <span className="text-xs font-semibold text-stone-700 bg-stone-100 border border-stone-200 px-3.5 py-1.5 rounded-full self-start sm:self-auto shadow-2xs">
             {profile.specBadge}
           </span>
         </div>
@@ -791,7 +791,7 @@ export default function CategorySpecificationsSection({
       <div className="space-y-6">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto space-y-2">
-          <span className="text-[10.5px] font-extrabold uppercase tracking-widest text-amber-900 bg-[#FEE815]/30 border border-[#FEE815] px-3.5 py-1 rounded-full inline-block shadow-2xs">
+          <span className="text-[10.5px] font-bold uppercase tracking-widest text-stone-600 bg-stone-100 border border-stone-200 px-3.5 py-1 rounded-full inline-block shadow-2xs">
             Everything You Need to Know
           </span>
           <h3 className="font-serif font-bold text-2xl sm:text-3xl text-stone-900 tracking-tight">
@@ -860,14 +860,14 @@ export default function CategorySpecificationsSection({
               </div>
 
               {/* Story Description Card */}
-              <div className="p-4 sm:p-6 rounded-2xl bg-amber-50/40 border border-amber-200/80 space-y-3">
+              <div className="p-4 sm:p-6 rounded-2xl bg-stone-50 border border-stone-200 space-y-3">
                 <h5 className="font-serif font-bold text-base text-stone-900">{profile.storyCardTitle}</h5>
                 {profile.storyParagraphs.map((par, pIdx) => (
                   <p key={pIdx} className="text-xs sm:text-sm text-stone-700 leading-relaxed font-sans">
                     {par}
                   </p>
                 ))}
-                <div className="pt-2 text-xs font-bold text-amber-950 flex items-center gap-2 border-t border-amber-200/60">
+                <div className="pt-2 text-xs font-semibold text-stone-800 flex items-center gap-2 border-t border-stone-200">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
                   <span>{profile.storyBannerText}</span>
                 </div>
@@ -1021,10 +1021,8 @@ export default function CategorySpecificationsSection({
                     <span>Protected with heavy-duty corner guards prior to courier dispatch.</span>
                   </li>
                   <li className="flex items-center gap-2">
-                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                    <span>
-                      <strong>100% Free Pan-India Replacement Guarantee</strong> in the rare event of transit damage.
-                    </span>
+                    <CheckCircle2 className="w-3.5 h-3.5 text-stone-500 shrink-0" />
+                    <span>Free Pan-India replacement in the rare event of transit damage.</span>
                   </li>
                 </ul>
               </div>

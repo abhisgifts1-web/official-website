@@ -154,7 +154,7 @@ export const CRAFTING_LAYERS: CraftingLayer[] = [
     num: '01',
     title: 'Premium Crystal Acrylic',
     tagline: 'PRECISION POLISHED • SHATTERPROOF • ULTRA HD',
-    description: 'Museum-grade optical cast acrylic with precision beveled edges. Completely eliminates heavy glass breakage hazards while delivering deep 3D optical clarity.',
+    description: 'Museum-grade optical cast acrylic with precision beveled edges. Completely eliminates heavy glass breakage hazards while delivering deep optical clarity.',
     icon: '💎',
     thickness: '4.0 mm',
   },
@@ -515,7 +515,7 @@ export default function HeroRotatingFrames() {
             type="button"
             onClick={() => setShowInspectModal(true)}
             className="flex items-center gap-1.5 bg-gradient-to-r from-[#181818] to-[#222222] hover:from-[#222222] hover:to-[#181818] text-[#FFF04B] border border-[#FEE815]/70 px-2.5 sm:px-3 py-1.5 rounded-full text-[10.5px] sm:text-[11px] font-bold shadow-xs transition-all hover:scale-[1.03] cursor-pointer group"
-            title="Open 3D craftsmanship inspection"
+            title="Open craftsmanship inspection"
           >
             <Layers className="w-3 h-3 text-[#FEE815] group-hover:rotate-45 transition-transform" />
             <span className="hidden xs:inline">Inspect Craft</span>
@@ -811,7 +811,7 @@ export default function HeroRotatingFrames() {
                 </div>
                 <div>
                   <h3 className="font-serif font-bold text-base sm:text-lg text-[#FFF04B]">
-                    3D Craftsmanship &amp; Layer Architecture
+                    Craftsmanship &amp; Layer Architecture
                   </h3>
                   <p className="text-[11px] text-[#E5E7EB]/80">
                     Precision engineering behind Abhi Gifts Premium Crystal Acrylic Heirlooms
@@ -835,7 +835,7 @@ export default function HeroRotatingFrames() {
               <div className="flex items-center justify-between gap-4 mb-4 bg-white/5 p-2.5 rounded-2xl border border-white/10">
                 <div className="flex items-center gap-2 text-xs text-[#FFF04B] font-bold">
                   <Sliders className="w-3.5 h-3.5 text-[#FEE815]" />
-                  <span>3D Layer Explosion:</span>
+                  <span>Layer Explosion:</span>
                 </div>
                 <input
                   type="range"

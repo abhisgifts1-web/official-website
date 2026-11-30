@@ -26,7 +26,7 @@ export const FEATURED_ARTWORKS: FeaturedArtwork[] = [
   {
     id: 'radha-krishna',
     name: 'Radha Krishna — Divine Vrindavan',
-    subtitle: 'Celestial Flute • 3D LED Backlit Acrylic',
+    subtitle: 'Celestial Flute • LED Backlit Acrylic',
     tagline: 'Infuses unconditional affection, emotional healing & joyful tranquility into your home.',
     image: '/images/divine/radha-krishna.jpg',
     frameMockup: '/images/mockups/radha-krishna-divine-bansuri-3d-led-acrylic-wall-art/primary-square.jpg',
@@ -39,7 +39,7 @@ export const FEATURED_ARTWORKS: FeaturedArtwork[] = [
   {
     id: 'lord-balaji',
     name: 'Lord Balaji — Tirupati Blessings',
-    subtitle: 'Kaliyuga Varada • Flagship 3D Gold Heirloom',
+    subtitle: 'Kaliyuga Varada • Flagship Gold Heirloom',
     tagline: 'Shields family against negativity & welcomes Vaikuntha abundance.',
     image: '/images/divine/lord-balaji.jpg',
     frameMockup: '/images/divine/lord-balaji.jpg',

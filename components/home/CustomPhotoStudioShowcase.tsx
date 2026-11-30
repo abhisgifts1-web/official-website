@@ -95,7 +95,7 @@ export default function CustomPhotoStudioShowcase() {
     },
     {
       num: 2,
-      title: 'Interactive 3D Preview',
+      title: 'Interactive Preview',
       subtitle: 'Simulate your photo on living room or mandir walls in real time.',
       icon: <Eye className="w-4 h-4 text-[#FEE815]" />,
     },
