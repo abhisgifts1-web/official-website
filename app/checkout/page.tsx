@@ -30,6 +30,7 @@ import { useCart } from '@/context/CartContext';
 import { ShippingAddress, FrameStockSettings } from '@/types';
 import { INITIAL_SETTINGS } from '@/lib/data/settings';
 import { compressImageToDataUrl } from '@/lib/utils/imageCompress';
+import { sendWeb3FormsOrderNotification } from '@/lib/email-client';
 
 type PaymentOption = 'razorpay';
 
@@ -602,6 +603,34 @@ export default function CheckoutPage() {
                 });
                 const verifyData = await verifyRes.json();
                 if (verifyData.success) {
+                  // Instant Web3Forms notification directly from customer browser to Admin inbox
+                  try {
+                    await sendWeb3FormsOrderNotification(verifyData.order || {
+                      id: createdOrderId,
+                      orderId: createdOrderId,
+                      customer: {
+                        fullName: formData.fullName,
+                        mobile: formData.mobile,
+                        secondaryMobile: formData.secondaryMobile,
+                        email: formData.email,
+                        streetAddress: formData.streetAddress,
+                        apartment: formData.apartment,
+                        landmark: formData.landmark,
+                        city: formData.city,
+                        state: formData.state,
+                        pincode: formData.pincode,
+                      },
+                      items,
+                      totalAmount: finalPayable,
+                      paymentStatus: 'Paid',
+                      paymentMethod: 'Razorpay',
+                      razorpayPaymentId: resp.razorpay_payment_id,
+                      notes: orderNotes,
+                    });
+                  } catch (mailErr) {
+                    console.warn('Web3Forms dispatch warning:', mailErr);
+                  }
+
                   clearCart();
                   router.push(`/order-confirmation/${createdOrderId}`);
                 } else {
@@ -655,6 +684,34 @@ export default function CheckoutPage() {
       });
       const data = await res.json();
       if (data.success) {
+        // Instant Web3Forms notification directly from customer browser to Admin inbox
+        try {
+          await sendWeb3FormsOrderNotification(data.order || {
+            id: simOrderInfo.orderId,
+            orderId: simOrderInfo.orderId,
+            customer: {
+              fullName: formData.fullName,
+              mobile: formData.mobile,
+              secondaryMobile: formData.secondaryMobile,
+              email: formData.email,
+              streetAddress: formData.streetAddress,
+              apartment: formData.apartment,
+              landmark: formData.landmark,
+              city: formData.city,
+              state: formData.state,
+              pincode: formData.pincode,
+            },
+            items,
+            totalAmount: simOrderInfo.amount || finalPayable,
+            paymentStatus: 'Paid',
+            paymentMethod: `Simulator (${methodLabel})`,
+            razorpayPaymentId: simPaymentId,
+            notes: orderNotes,
+          });
+        } catch (mailErr) {
+          console.warn('Web3Forms dispatch warning:', mailErr);
+        }
+
         clearCart();
         setShowSimModal(false);
         router.push(`/order-confirmation/${simOrderInfo.orderId}`);

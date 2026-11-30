@@ -63,11 +63,40 @@ export default function AdminSettingsPage() {
   const handleTestEmail = async () => {
     setTestingEmail(true);
     setTestEmailResult(null);
+    const targetEmail = settings.supportEmail || 'admin@abhigifts.com';
     try {
+      // 1. Dispatch test via Web3Forms using the configured access key
+      const web3FormsRes = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          access_key: process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY || '3d2df2fa-199a-4de2-bd42-e6b9686a8ade',
+          subject: "✅ Test Alert: Abhi's Gifts Order Notification System",
+          from_name: "Abhi's Gifts Storefront",
+          email: targetEmail,
+          message:
+            `🎉 Web3Forms integration test successful!\n\n` +
+            `Your Web3Forms access key is active and connected. Whenever a customer finishes payment for an order on Abhi's Gifts, you will receive full customer details, phone number, shipping address, and photo links directly in your email.\n\n` +
+            `Timestamp: ${new Date().toLocaleString('en-IN')}`,
+        }),
+      });
+      const web3Data = await web3FormsRes.json();
+      if (web3Data.success) {
+        setTestEmailResult({
+          success: true,
+          message: `Test email successfully dispatched via Web3Forms! Please check your inbox at ${targetEmail}.`,
+        });
+        return;
+      }
+
+      // 2. Fallback to server route if Web3Forms returned an error
       const res = await fetch('/api/admin/test-email', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email: settings.supportEmail || 'admin@abhigifts.com' }),
+        body: JSON.stringify({ email: targetEmail }),
       });
       const data = await res.json();
       setTestEmailResult({

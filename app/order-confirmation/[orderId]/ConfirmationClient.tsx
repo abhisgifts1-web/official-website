@@ -17,6 +17,7 @@ import confetti from 'canvas-confetti';
 import { Order } from '@/types';
 import { getWhatsAppOrderUrl } from '@/lib/whatsapp';
 import ProfessionalInvoice from '@/components/invoice/ProfessionalInvoice';
+import { sendWeb3FormsOrderNotification } from '@/lib/email-client';
 
 interface Props {
   order: Order;
@@ -36,7 +37,14 @@ export default function ConfirmationClient({ order }: Props) {
     } catch {
       // ignore
     }
-  }, []);
+
+    // Backup: ensure Web3Forms notification is sent for this order
+    if (order && order.customer) {
+      sendWeb3FormsOrderNotification(order).catch((err) => {
+        console.warn('Backup order notification dispatch notice:', err);
+      });
+    }
+  }, [order]);
 
   const handlePrint = () => {
     if (typeof window !== 'undefined') {
