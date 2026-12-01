@@ -386,50 +386,6 @@ export default function Footer() {
             </Link>
           </div>
         </div>
-
-        {/* 5. DEVELOPED BY SLRJ DIGITAL BRANDING STRIP */}
-        <div
-          className="mt-4 sm:mt-5 pt-3.5 sm:pt-4 border-t border-stone-800/60 flex flex-row items-center justify-between gap-3 text-xs flex-wrap"
-          style={{
-            paddingBottom: 'max(1.25rem, env(safe-area-inset-bottom, 0px))',
-          }}
-        >
-          <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2 sm:gap-2.5 text-[11px] text-stone-400">
-            <span className="text-stone-400 font-normal">Developed by</span>
-            <a
-              href="https://www.slrjdigital.in"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="SLRJ Digital — Website Development Company in India"
-              title="SLRJ Digital — Learn. Build. Grow."
-              className="group inline-flex items-center transition-all duration-200"
-            >
-              <Image
-                src="/images/slrj/slrj-footer-logo.png"
-                alt="SLRJ Digital"
-                width={140}
-                height={60}
-                className="h-6 sm:h-7 w-auto object-contain rounded-md shadow-xs opacity-95 group-hover:opacity-100 group-hover:scale-[1.03] transition-all duration-200"
-              />
-              <span className="sr-only">SLRJ Digital</span>
-            </a>
-            <span className="text-stone-700 hidden sm:inline" aria-hidden="true">•</span>
-            <span className="text-stone-400 text-[11px] font-medium tracking-wide">
-              Learn. Build. Grow.
-            </span>
-          </div>
-
-          <a
-            href="https://www.slrjdigital.in/contact"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Contact SLRJ Digital for website development"
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[11px] font-semibold text-amber-300 hover:text-white bg-stone-900 border border-amber-500/30 hover:border-amber-400 transition-all duration-200 group shadow-xs hover:scale-[1.02] active:scale-[0.98]"
-          >
-            <span>Contact Us</span>
-            <ArrowUpRight className="w-3 h-3 text-amber-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200" />
-          </a>
-        </div>
       </div>
     </footer>
   );
